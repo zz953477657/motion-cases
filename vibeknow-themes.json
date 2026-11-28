@@ -1,0 +1,3416 @@
+{
+ "source": "vibeknow.com theme catalog",
+ "fetched": "2026-11-28",
+ "modes": {
+  "freeform": {
+   "count": 46,
+   "themes": [
+    {
+     "desc": "深蓝青蓝 · 冷峻克制",
+     "id": "serious-dark",
+     "name": "严肃深色",
+     "source": "official",
+     "tags": [
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "浅灰亮蓝 · 清亮规整",
+     "id": "serious-light",
+     "name": "严肃浅色",
+     "source": "official",
+     "tags": [
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "深紫电光 · 冷光未来",
+     "id": "arc-blue",
+     "name": "电光蓝",
+     "source": "official",
+     "tags": [
+      "科技未来",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "暖米暖橙 · 温润柔和",
+     "id": "warm",
+     "name": "温暖自然",
+     "source": "official",
+     "tags": [
+      "自然清新"
+     ]
+    },
+    {
+     "desc": "蓝橙撞色 · 强烈冲击",
+     "id": "bold",
+     "name": "大胆鲜明",
+     "source": "official",
+     "tags": [
+      "活泼营销"
+     ]
+    },
+    {
+     "desc": "深蓝明黄 · 沉静书卷",
+     "id": "deep-serene",
+     "name": "沉静雅致",
+     "source": "official",
+     "tags": [
+      "文艺杂志",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "宣纸朱砂 · 水墨古韵",
+     "id": "ink-wash",
+     "name": "水墨丹青",
+     "source": "official",
+     "tags": [
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "墨绿嫩绿 · 静谧影调",
+     "id": "forest-shade",
+     "name": "深林影调",
+     "source": "official",
+     "tags": [
+      "自然清新",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "浅紫圆润 · 活泼明快",
+     "id": "bright-pop",
+     "name": "明快跃动",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "胶片米黄 · 怀旧暖调",
+     "id": "retro-film",
+     "name": "复古胶片",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "紫黑霓虹 · 数字未来",
+     "id": "cyber-neon",
+     "name": "算法朋克",
+     "source": "official",
+     "tags": [
+      "科技未来",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "黑红对比 · 戏剧浓烈",
+     "id": "noir-drama",
+     "name": "暗夜戏剧",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "复古怀旧"
+     ]
+    },
+    {
+     "desc": "羊皮米黄 · 课本温润",
+     "id": "paper-amber",
+     "name": "教科暖",
+     "source": "official",
+     "tags": [
+      "教育知识",
+      "复古怀旧"
+     ]
+    },
+    {
+     "desc": "奶油赭石 · 含蓄克制",
+     "id": "wabi-sabi",
+     "name": "侘寂",
+     "source": "official",
+     "tags": [
+      "极简留白",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "纯白薄荷 · 洁净通透",
+     "id": "mint",
+     "name": "薄荷",
+     "source": "official",
+     "tags": [
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "钢灰警黄 · 冷峻硬挺",
+     "id": "steel-amber",
+     "name": "钢灰警黄",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "黑底鎏金 · 奢华贵气",
+     "id": "black-gold",
+     "name": "黑金",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "深绿粉笔 · 手写知识",
+     "id": "verdant-script",
+     "name": "苍翠手书",
+     "source": "official",
+     "tags": [
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "白底粉紫 · 明亮鲜活",
+     "id": "neon-glass",
+     "name": "霓虹渐变",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "深蓝电青 · 沉思远观",
+     "id": "deep-blue",
+     "name": "深海",
+     "source": "official",
+     "tags": [
+      "商务汇报",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "钛灰电青 · 冷峻精密",
+     "id": "titan-cyan",
+     "name": "青钛",
+     "source": "official",
+     "tags": [
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "深靛米黄 · 清雅冷峻",
+     "id": "ink-indigo",
+     "name": "静雅墨蓝",
+     "source": "official",
+     "tags": [
+      "文艺杂志",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "深蓝暖橘 · 沉稳温情",
+     "id": "orange-navy",
+     "name": "橘子海",
+     "source": "official",
+     "tags": [
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "米黄深蓝 · 克制理性",
+     "id": "pale-haze",
+     "name": "薄雾",
+     "source": "official",
+     "tags": [
+      "极简留白"
+     ]
+    },
+    {
+     "desc": "米白朱红 · 古风典雅",
+     "id": "neo-chinese",
+     "name": "新中式",
+     "source": "official",
+     "tags": [
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "奶油米黄 · 温馨暖调",
+     "id": "amber-cream",
+     "name": "暖橘奶油",
+     "source": "official",
+     "tags": [
+      "自然清新",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "沙黄海蓝 · 旷野气息",
+     "id": "sand-blue",
+     "name": "沙黄深蓝",
+     "source": "official",
+     "tags": [
+      "自然清新",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "燕麦米白 · 内观疗愈",
+     "id": "serene-sage",
+     "name": "米绿静观",
+     "source": "official",
+     "tags": [
+      "自然清新"
+     ]
+    },
+    {
+     "desc": "暖米正红 · 端庄严谨",
+     "id": "solemn-cream",
+     "name": "端庄严谨",
+     "source": "official",
+     "tags": [
+      "商务汇报",
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "深紫星空 · 深邃辽远",
+     "id": "starry-violet",
+     "name": "星辰深紫",
+     "source": "official",
+     "tags": [
+      "科技未来",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "热粉炸色 · 狂热躁动",
+     "id": "hot-neon",
+     "name": "热粉霓虹",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "奶白粉黄 · 童趣可爱",
+     "id": "sugar-pink",
+     "name": "俏皮粉黄",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "樱粉梦幻 · 甜美少女",
+     "id": "sakura-mauve",
+     "name": "樱花粉紫",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "浓墨朱砂 · 武侠沉郁",
+     "id": "ink-cinnabar",
+     "name": "老墨朱砂",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "深空蓝橙 · 高空开阔",
+     "id": "altitude-blue",
+     "name": "高空云霄",
+     "source": "official",
+     "tags": [
+      "商务汇报",
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "暖米墨青 · 学者笔意",
+     "id": "jardin-cream",
+     "name": "儒雅清宋",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "灰白素简 · 中性公正",
+     "id": "plain-grey",
+     "name": "素简灰白",
+     "source": "official",
+     "tags": [
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "白米砖红 · 老报刊气",
+     "id": "crimson-paper",
+     "name": "丹砂旧档",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "蓝黑鎏金 · 港片夜色",
+     "id": "noir-gold",
+     "name": "夜墨鎏金",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "浅杏绿黛 · 春日诗意",
+     "id": "blush-prose",
+     "name": "杏意文心",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "暖白朱绿 · 怀旧市井",
+     "id": "warm-jade",
+     "name": "暖玉市井",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "灰白热粉 · 戏谑潮酷",
+     "id": "pop-burst",
+     "name": "粉酷潮",
+     "source": "official",
+     "tags": [
+      "活泼营销"
+     ]
+    },
+    {
+     "desc": "奶黄撞色 · 明快俏皮",
+     "id": "color-clash",
+     "name": "撞色构成",
+     "source": "official",
+     "tags": [
+      "活泼营销"
+     ]
+    },
+    {
+     "desc": "深棕琥珀 · 学术夜读",
+     "id": "amber-night",
+     "name": "琥珀夜读",
+     "source": "official",
+     "tags": [
+      "教育知识",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "灰绿釉色 · 东方静谧",
+     "id": "celadon",
+     "name": "青瓷",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "自然清新"
+     ]
+    },
+    {
+     "desc": "极黑冰蓝 · 冷峻空旷",
+     "id": "void-black",
+     "name": "曜黑",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "科技未来",
+      "极简留白"
+     ]
+    }
+   ]
+  },
+  "replica": {
+   "count": 50,
+   "themes": [
+    {
+     "desc": "深蓝青蓝 · 冷峻克制",
+     "id": "serious-dark",
+     "name": "严肃深色",
+     "source": "official",
+     "tags": [
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "浅灰亮蓝 · 清亮规整",
+     "id": "serious-light",
+     "name": "严肃浅色",
+     "source": "official",
+     "tags": [
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "深紫电光 · 冷光未来",
+     "id": "arc-blue",
+     "name": "电光蓝",
+     "source": "official",
+     "tags": [
+      "科技未来",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "暖米暖橙 · 温润柔和",
+     "id": "warm",
+     "name": "温暖自然",
+     "source": "official",
+     "tags": [
+      "自然清新"
+     ]
+    },
+    {
+     "desc": "蓝橙撞色 · 强烈冲击",
+     "id": "bold",
+     "name": "大胆鲜明",
+     "source": "official",
+     "tags": [
+      "活泼营销"
+     ]
+    },
+    {
+     "desc": "深蓝明黄 · 沉静书卷",
+     "id": "deep-serene",
+     "name": "沉静雅致",
+     "source": "official",
+     "tags": [
+      "文艺杂志",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "宣纸朱砂 · 水墨古韵",
+     "id": "ink-wash",
+     "name": "水墨丹青",
+     "source": "official",
+     "tags": [
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "墨绿嫩绿 · 静谧影调",
+     "id": "forest-shade",
+     "name": "深林影调",
+     "source": "official",
+     "tags": [
+      "自然清新",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "浅紫圆润 · 活泼明快",
+     "id": "bright-pop",
+     "name": "明快跃动",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "胶片米黄 · 怀旧暖调",
+     "id": "retro-film",
+     "name": "复古胶片",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "紫黑霓虹 · 数字未来",
+     "id": "cyber-neon",
+     "name": "算法朋克",
+     "source": "official",
+     "tags": [
+      "科技未来",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "黑红对比 · 戏剧浓烈",
+     "id": "noir-drama",
+     "name": "暗夜戏剧",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "复古怀旧"
+     ]
+    },
+    {
+     "desc": "羊皮米黄 · 课本温润",
+     "id": "paper-amber",
+     "name": "教科暖",
+     "source": "official",
+     "tags": [
+      "教育知识",
+      "复古怀旧"
+     ]
+    },
+    {
+     "desc": "奶油赭石 · 含蓄克制",
+     "id": "wabi-sabi",
+     "name": "侘寂",
+     "source": "official",
+     "tags": [
+      "极简留白",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "纯白薄荷 · 洁净通透",
+     "id": "mint",
+     "name": "薄荷",
+     "source": "official",
+     "tags": [
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "钢灰警黄 · 冷峻硬挺",
+     "id": "steel-amber",
+     "name": "钢灰警黄",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "黑底鎏金 · 奢华贵气",
+     "id": "black-gold",
+     "name": "黑金",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "深绿粉笔 · 手写知识",
+     "id": "verdant-script",
+     "name": "苍翠手书",
+     "source": "official",
+     "tags": [
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "白底粉紫 · 明亮鲜活",
+     "id": "neon-glass",
+     "name": "霓虹渐变",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "深蓝电青 · 沉思远观",
+     "id": "deep-blue",
+     "name": "深海",
+     "source": "official",
+     "tags": [
+      "商务汇报",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "钛灰电青 · 冷峻精密",
+     "id": "titan-cyan",
+     "name": "青钛",
+     "source": "official",
+     "tags": [
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "深靛米黄 · 清雅冷峻",
+     "id": "ink-indigo",
+     "name": "静雅墨蓝",
+     "source": "official",
+     "tags": [
+      "文艺杂志",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "深蓝暖橘 · 沉稳温情",
+     "id": "orange-navy",
+     "name": "橘子海",
+     "source": "official",
+     "tags": [
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "米黄深蓝 · 克制理性",
+     "id": "pale-haze",
+     "name": "薄雾",
+     "source": "official",
+     "tags": [
+      "极简留白"
+     ]
+    },
+    {
+     "desc": "米白朱红 · 古风典雅",
+     "id": "neo-chinese",
+     "name": "新中式",
+     "source": "official",
+     "tags": [
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "奶油米黄 · 温馨暖调",
+     "id": "amber-cream",
+     "name": "暖橘奶油",
+     "source": "official",
+     "tags": [
+      "自然清新",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "沙黄海蓝 · 旷野气息",
+     "id": "sand-blue",
+     "name": "沙黄深蓝",
+     "source": "official",
+     "tags": [
+      "自然清新",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "燕麦米白 · 内观疗愈",
+     "id": "serene-sage",
+     "name": "米绿静观",
+     "source": "official",
+     "tags": [
+      "自然清新"
+     ]
+    },
+    {
+     "desc": "暖米正红 · 端庄严谨",
+     "id": "solemn-cream",
+     "name": "端庄严谨",
+     "source": "official",
+     "tags": [
+      "商务汇报",
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "深紫星空 · 深邃辽远",
+     "id": "starry-violet",
+     "name": "星辰深紫",
+     "source": "official",
+     "tags": [
+      "科技未来",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "热粉炸色 · 狂热躁动",
+     "id": "hot-neon",
+     "name": "热粉霓虹",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "奶白粉黄 · 童趣可爱",
+     "id": "sugar-pink",
+     "name": "俏皮粉黄",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "樱粉梦幻 · 甜美少女",
+     "id": "sakura-mauve",
+     "name": "樱花粉紫",
+     "source": "official",
+     "tags": [
+      "活泼营销",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "浓墨朱砂 · 武侠沉郁",
+     "id": "ink-cinnabar",
+     "name": "老墨朱砂",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "深空蓝橙 · 高空开阔",
+     "id": "altitude-blue",
+     "name": "高空云霄",
+     "source": "official",
+     "tags": [
+      "商务汇报",
+      "科技未来"
+     ]
+    },
+    {
+     "desc": "深棕琥珀 · 温润流光",
+     "id": "flow-light",
+     "name": "流光",
+     "source": "official",
+     "tags": [
+      "极简留白"
+     ]
+    },
+    {
+     "desc": "深炭古铜 · 金属沉光",
+     "id": "ember-bronze",
+     "name": "炭金",
+     "source": "official",
+     "tags": [
+      "极简留白"
+     ]
+    },
+    {
+     "desc": "米白苔绿 · 林荫古静",
+     "id": "moss-mist",
+     "name": "苔痕",
+     "source": "official",
+     "tags": [
+      "极简留白"
+     ]
+    },
+    {
+     "desc": "雾灰紫红 · 暮色诗意",
+     "id": "moonlight",
+     "name": "烟霞",
+     "source": "official",
+     "tags": [
+      "极简留白"
+     ]
+    },
+    {
+     "desc": "暖米墨青 · 学者笔意",
+     "id": "jardin-cream",
+     "name": "儒雅清宋",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "教育知识"
+     ]
+    },
+    {
+     "desc": "灰白素简 · 中性公正",
+     "id": "plain-grey",
+     "name": "素简灰白",
+     "source": "official",
+     "tags": [
+      "商务汇报"
+     ]
+    },
+    {
+     "desc": "白米砖红 · 老报刊气",
+     "id": "crimson-paper",
+     "name": "丹砂旧档",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "蓝黑鎏金 · 港片夜色",
+     "id": "noir-gold",
+     "name": "夜墨鎏金",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "浅杏绿黛 · 春日诗意",
+     "id": "blush-prose",
+     "name": "杏意文心",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "文艺杂志"
+     ]
+    },
+    {
+     "desc": "暖白朱绿 · 怀旧市井",
+     "id": "warm-jade",
+     "name": "暖玉市井",
+     "source": "official",
+     "tags": [
+      "复古怀旧",
+      "文化国风"
+     ]
+    },
+    {
+     "desc": "灰白热粉 · 戏谑潮酷",
+     "id": "pop-burst",
+     "name": "粉酷潮",
+     "source": "official",
+     "tags": [
+      "活泼营销"
+     ]
+    },
+    {
+     "desc": "奶黄撞色 · 明快俏皮",
+     "id": "color-clash",
+     "name": "撞色构成",
+     "source": "official",
+     "tags": [
+      "活泼营销"
+     ]
+    },
+    {
+     "desc": "深棕琥珀 · 学术夜读",
+     "id": "amber-night",
+     "name": "琥珀夜读",
+     "source": "official",
+     "tags": [
+      "教育知识",
+      "暗夜质感"
+     ]
+    },
+    {
+     "desc": "灰绿釉色 · 东方静谧",
+     "id": "celadon",
+     "name": "青瓷",
+     "source": "official",
+     "tags": [
+      "文化国风",
+      "自然清新"
+     ]
+    },
+    {
+     "desc": "极黑冰蓝 · 冷峻空旷",
+     "id": "void-black",
+     "name": "曜黑",
+     "source": "official",
+     "tags": [
+      "暗夜质感",
+      "科技未来",
+      "极简留白"
+     ]
+    }
+   ]
+  },
+  "image": {
+   "count": 71,
+   "themes": [
+    {
+     "desc": "淡彩手绘 · 图鉴雅致",
+     "id": "botanical",
+     "name": "博物手绘",
+     "scenes": [
+      {
+       "name": "自然地理",
+       "slug": "geography"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "黑线涂鸦 · 圆润亲和",
+     "id": "doodle",
+     "name": "随手涂鸦",
+     "scenes": [
+      {
+       "name": "轻松科普",
+       "slug": "light-explainer"
+      },
+      {
+       "name": "安全教育",
+       "slug": "safety-education-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "牛皮纸底 · 放射拆解",
+     "id": "mindmap",
+     "name": "思维导图",
+     "scenes": [
+      {
+       "name": "学习方法",
+       "slug": "study-method"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "墨绿板书 · 亲切清楚",
+     "id": "chalkboard",
+     "name": "粉笔黑板",
+     "scenes": [
+      {
+       "name": "课堂板书",
+       "slug": "blackboard-notes"
+      },
+      {
+       "name": "英语启蒙",
+       "slug": "english-starter-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "球球裂变 · 链式扩散",
+     "id": "cascade",
+     "name": "裂变星图",
+     "scenes": [
+      {
+       "name": "原理讲解",
+       "slug": "how-it-works"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "写实纪录 · 科普高级",
+     "id": "scene",
+     "name": "纪实图鉴",
+     "scenes": [
+      {
+       "name": "自然地理",
+       "slug": "geography"
+      },
+      {
+       "name": "种植养殖技术",
+       "slug": "farming-tech"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "豆豆出镜 · 品牌讲解",
+     "id": "doodleh",
+     "name": "豆豆讲堂",
+     "scenes": [
+      {
+       "name": "轻松科普",
+       "slug": "light-explainer"
+      },
+      {
+       "name": "童话故事",
+       "slug": "fairy-tale-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "多彩卡通 · 活泼专业",
+     "id": "cartoon",
+     "name": "缤纷讲解",
+     "scenes": [
+      {
+       "name": "产品发布",
+       "slug": "product-launch"
+      },
+      {
+       "name": "产品培训",
+       "slug": "product-training"
+      },
+      {
+       "name": "幼儿启蒙",
+       "slug": "preschool-basics"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "奶油衬线 · 安静沉思",
+     "id": "minimal",
+     "name": "极简哲学",
+     "scenes": [
+      {
+       "name": "人生感悟",
+       "slug": "life-reflections"
+      },
+      {
+       "name": "认知方法论",
+       "slug": "cognition-method-v2"
+      },
+      {
+       "name": "心理疏导",
+       "slug": "counseling-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "蓝笔手绘 · 条理板报",
+     "id": "poster",
+     "name": "蓝笔板报",
+     "scenes": [
+      {
+       "name": "学习方法",
+       "slug": "study-method-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "竖栏分类 · 清爽理性",
+     "id": "sanlan",
+     "name": "三栏图表",
+     "scenes": [
+      {
+       "name": "方案对比分析",
+       "slug": "option-comparison-v2"
+      },
+      {
+       "name": "法律咨询",
+       "slug": "legal-consultation-b"
+      },
+      {
+       "name": "志愿填报",
+       "slug": "college-application"
+      },
+      {
+       "name": "保险配置",
+       "slug": "insurance-planning"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "暖黄彩卡 · 亲切专业",
+     "id": "kapian",
+     "name": "卡片网格",
+     "scenes": [
+      {
+       "name": "政策解读",
+       "slug": "policy-explainer-v2"
+      },
+      {
+       "name": "社区通知",
+       "slug": "community-notice-v2"
+      },
+      {
+       "name": "班会课件",
+       "slug": "class-meeting-v2"
+      },
+      {
+       "name": "制度解读",
+       "slug": "policy-interpretation"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "暖棕移轴 · 戏剧叙事",
+     "id": "weisuo",
+     "name": "微缩场景",
+     "scenes": [
+      {
+       "name": "普法宣传",
+       "slug": "legal-publicity-v2"
+      },
+      {
+       "name": "案例说法",
+       "slug": "case-study-law-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "文化历史",
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "暖棕移轴 · 干净通用",
+     "id": "weisuo-general",
+     "name": "微缩世界",
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "蓝色线圈 · 清新笔记",
+     "id": "biji",
+     "name": "线圈笔记",
+     "scenes": [
+      {
+       "name": "用药指导",
+       "slug": "medication-guide-v2"
+      },
+      {
+       "name": "护理指导",
+       "slug": "nursing-guide-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "健康医疗"
+     ]
+    },
+    {
+     "desc": "蓝白配色 · 专业可信",
+     "id": "shangwu",
+     "name": "蓝白商务",
+     "scenes": [
+      {
+       "name": "方案汇报",
+       "slug": "proposal-briefing"
+      },
+      {
+       "name": "科室介绍",
+       "slug": "department-intro"
+      },
+      {
+       "name": "保险配置",
+       "slug": "insurance-planning"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "政务商务",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "桌面实物 · 稳重高级",
+     "id": "zhuomian",
+     "name": "商务桌面",
+     "scenes": [
+      {
+       "name": "职场经验分享",
+       "slug": "career-insights-v2"
+      },
+      {
+       "name": "企业介绍",
+       "slug": "company-intro-v2"
+      },
+      {
+       "name": "理财原则",
+       "slug": "real-estate-invest-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "政务商务",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "递增柱图 · 励志向上",
+     "id": "zhuzhuang",
+     "name": "成长柱图",
+     "scenes": [
+      {
+       "name": "述职报告",
+       "slug": "performance-review-b"
+      },
+      {
+       "name": "中高考冲刺",
+       "slug": "exam-sprint"
+      },
+      {
+       "name": "基金定投",
+       "slug": "fund-investing"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "数据盘点"
+     ]
+    },
+    {
+     "desc": "卡通循环 · 活泼清楚",
+     "id": "xunhuan",
+     "name": "卡通循环",
+     "scenes": [
+      {
+       "name": "习惯养成",
+       "slug": "habit-building"
+      },
+      {
+       "name": "流程闭环讲解",
+       "slug": "process-loop"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "写实车间 · 大气科技",
+     "id": "quanjing",
+     "name": "写实工厂",
+     "scenes": [
+      {
+       "name": "生产工艺",
+       "slug": "production-process"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "工业科技"
+     ]
+    },
+    {
+     "desc": "等距三维 · 干净现代",
+     "id": "isometric",
+     "name": "等距3D",
+     "scenes": [
+      {
+       "name": "数码硬件",
+       "slug": "digital-hardware"
+      },
+      {
+       "name": "智慧农业",
+       "slug": "smart-agriculture"
+      },
+      {
+       "name": "系统操作教程",
+       "slug": "system-tutorial-b"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "工业科技",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "灰蓝金属 · 硬朗厚重",
+     "id": "jinshu",
+     "name": "金属工业",
+     "scenes": [
+      {
+       "name": "生产工艺",
+       "slug": "production-process"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "工业科技"
+     ]
+    },
+    {
+     "desc": "深木看板 · 复古条理",
+     "id": "kanban",
+     "name": "复古看板",
+     "scenes": [
+      {
+       "name": "单元复习",
+       "slug": "unit-review-v2"
+      },
+      {
+       "name": "考研备考",
+       "slug": "postgrad-prep-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "分区框架 · 理性清晰",
+     "id": "jiegou",
+     "name": "结构总览",
+     "scenes": [
+      {
+       "name": "商业模式讲解",
+       "slug": "business-model-v2"
+      },
+      {
+       "name": "审计与合规",
+       "slug": "audit-compliance-v2"
+      },
+      {
+       "name": "职称与资格证",
+       "slug": "certification"
+      },
+      {
+       "name": "合规培训",
+       "slug": "compliance-training-b"
+      },
+      {
+       "name": "资产配置",
+       "slug": "asset-allocation-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "蓝底实物拼贴 · 政务办事",
+     "id": "gov_service",
+     "name": "政企服务",
+     "scenes": [
+      {
+       "name": "办事指南",
+       "slug": "gov-service-guide"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "政务商务"
+     ]
+    },
+    {
+     "desc": "水墨山水+题诗 · 中式古典",
+     "id": "ink_poem",
+     "name": "水墨诗词",
+     "scenes": [
+      {
+       "name": "诗词赏析",
+       "slug": "poetry-appreciation"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "文化历史"
+     ]
+    },
+    {
+     "desc": "黑白线描+和风 · 日式",
+     "id": "ukiyoe",
+     "name": "和风线描",
+     "scenes": [
+      {
+       "name": "传统文化",
+       "slug": "traditional-culture"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "文化历史"
+     ]
+    },
+    {
+     "desc": "柔和水彩+人体 · 治愈科普",
+     "id": "health_watercolor",
+     "name": "健康水彩",
+     "scenes": [
+      {
+       "name": "健康养生",
+       "slug": "wellness-v2"
+      },
+      {
+       "name": "患者教育",
+       "slug": "patient-education-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "健康医疗",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "扁平图标+人物 · 医学安全",
+     "id": "med_flat",
+     "name": "医学图解",
+     "scenes": [
+      {
+       "name": "疾病科普",
+       "slug": "disease-explainer"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "健康医疗"
+     ]
+    },
+    {
+     "desc": "米底绿橙线描 · 技术解剖",
+     "id": "blueprint",
+     "name": "线描图鉴",
+     "scenes": [
+      {
+       "name": "产品测评",
+       "slug": "product-review-v2"
+      },
+      {
+       "name": "实验演示",
+       "slug": "lab-demo-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "工业科技",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "横格纸+铅笔素描 · 学习笔记",
+     "id": "pencil_note",
+     "name": "铅笔笔记",
+     "scenes": [
+      {
+       "name": "习题精讲",
+       "slug": "problem-drill"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "双人对话+环绕图标 · 访谈",
+     "id": "interview",
+     "name": "访谈对话",
+     "scenes": [
+      {
+       "name": "访谈实录",
+       "slug": "interview-record-v2"
+      },
+      {
+       "name": "医患沟通",
+       "slug": "doctor-patient-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "政务商务"
+     ]
+    },
+    {
+     "desc": "中心词+紫卡放射 · 涂鸦",
+     "id": "flow_purple",
+     "name": "发散卡片",
+     "scenes": [
+      {
+       "name": "头脑风暴分享",
+       "slug": "brainstorming"
+      },
+      {
+       "name": "睡前故事",
+       "slug": "bedtime-story-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "编号横条+圆图标 · 干净清单",
+     "id": "step_list",
+     "name": "清单步骤",
+     "scenes": [
+      {
+       "name": "报税与个税",
+       "slug": "tax-filing-v2"
+      },
+      {
+       "name": "职业规划",
+       "slug": "career-planning-v2"
+      },
+      {
+       "name": "中高考冲刺",
+       "slug": "exam-sprint"
+      },
+      {
+       "name": "新人入职",
+       "slug": "new-hire-onboarding-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "手绘虚线路径+火柴人 · 旅程",
+     "id": "doodle_map",
+     "name": "涂鸦地图",
+     "scenes": [
+      {
+       "name": "旅行攻略",
+       "slug": "travel-guide"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "旧剪报+图钉照片+红线时间脉络 · 历史事件",
+     "id": "news_clip",
+     "name": "剪报拼贴",
+     "scenes": [
+      {
+       "name": "历史故事",
+       "slug": "history-story"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "文化历史"
+     ]
+    },
+    {
+     "desc": "红色KPI卡+编号要点 · 述职汇报",
+     "id": "gov_report",
+     "name": "党政汇报",
+     "scenes": [
+      {
+       "name": "党课学习",
+       "slug": "party-lesson-b"
+      },
+      {
+       "name": "政务工作汇报",
+       "slug": "gov-work-report-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "政务商务",
+      "数据盘点"
+     ]
+    },
+    {
+     "desc": "竖向编号时间轴+色块标签 · 步骤顺序",
+     "id": "linear_flow",
+     "name": "线性流程",
+     "scenes": [
+      {
+       "name": "项目进度同步",
+       "slug": "project-status-v2"
+      },
+      {
+       "name": "流程闭环讲解",
+       "slug": "process-loop-b"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "四宫格大数字+线描插画 · 年度报告",
+     "id": "data_illus",
+     "name": "数据插画",
+     "scenes": [
+      {
+       "name": "数据复盘",
+       "slug": "data-review"
+      },
+      {
+       "name": "宏观经济",
+       "slug": "macro-economy-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "数据盘点"
+     ]
+    },
+    {
+     "desc": "戏剧性大图表+冲击标题 · 暗色hook",
+     "id": "data_hook",
+     "name": "数据金句",
+     "scenes": [
+      {
+       "name": "行业分析",
+       "slug": "industry-analysis"
+      },
+      {
+       "name": "大盘复盘",
+       "slug": "market-recap"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "数据盘点",
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "曲线节点轴+大衬线字母 · 方法论",
+     "id": "serif_timeline",
+     "name": "时间轴",
+     "scenes": [
+      {
+       "name": "企业介绍",
+       "slug": "company-intro-b-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "米格底+粗体高亮金句 · 钩子",
+     "id": "bold_type",
+     "name": "粗体大字",
+     "scenes": [
+      {
+       "name": "金句短片",
+       "slug": "quote-shorts"
+      },
+      {
+       "name": "行情快评",
+       "slug": "market-commentary-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "蓝底+大数字磁贴+线描图标 · 年度盘点",
+     "id": "data_flat",
+     "name": "数据磁贴",
+     "scenes": [
+      {
+       "name": "财务报表解读",
+       "slug": "financial-statement-v2"
+      },
+      {
+       "name": "体检报告解读",
+       "slug": "checkup-report-v2"
+      },
+      {
+       "name": "财报解读",
+       "slug": "earnings-report-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "数据盘点"
+     ]
+    },
+    {
+     "desc": "毡布板+黄色便利贴 · 待办",
+     "id": "felt_notes",
+     "name": "毡板便签",
+     "scenes": [
+      {
+       "name": "项目进度同步",
+       "slug": "project-sync-board"
+      },
+      {
+       "name": "复盘总结",
+       "slug": "retrospective-b-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "米底扁平人物+流程卡 · 中文知识",
+     "id": "flat_knowledge",
+     "name": "扁平图解",
+     "scenes": [
+      {
+       "name": "知识点讲解",
+       "slug": "concept-explainer"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "分步线描演示 · 复古攻略",
+     "id": "howto_retro",
+     "name": "复古教程",
+     "scenes": [
+      {
+       "name": "平台运营规则",
+       "slug": "platform-rules"
+      },
+      {
+       "name": "SOP 操作规范",
+       "slug": "sop-standard"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "巨型3D挤出字+引线要点 · 科技营销",
+     "id": "letters3d",
+     "name": "立体大字",
+     "scenes": [
+      {
+       "name": "关键词解读",
+       "slug": "keyword-explainer-v2"
+      },
+      {
+       "name": "天文宇宙",
+       "slug": "astronomy-v2"
+      },
+      {
+       "name": "公开课导入",
+       "slug": "lecture-opening-v2"
+      },
+      {
+       "name": "新资产观察",
+       "slug": "new-asset-watch-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "工业科技",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "衬线+真实食物照 · 精致营养",
+     "id": "nutrition",
+     "name": "营养图鉴",
+     "scenes": [
+      {
+       "name": "美食教程",
+       "slug": "cooking-guide"
+      },
+      {
+       "name": "营养饮食",
+       "slug": "nutrition-diet"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "健康医疗",
+      "信息图表"
+     ]
+    },
+    {
+     "desc": "水彩装备+编号清单 · 户外",
+     "id": "outdoor",
+     "name": "户外清单",
+     "scenes": [
+      {
+       "name": "户外装备",
+       "slug": "outdoor-gear"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "3D图钉便签卡 · 现代SaaS",
+     "id": "pin_cards",
+     "name": "图钉卡片",
+     "scenes": [
+      {
+       "name": "项目进度同步",
+       "slug": "project-status-v2"
+      },
+      {
+       "name": "岗位技能",
+       "slug": "job-skills"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "信息图表",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "粗衬线+黑白版画 · 思想金句",
+     "id": "us_editorial",
+     "name": "美式复古",
+     "scenes": [
+      {
+       "name": "公益倡导",
+       "slug": "public-welfare"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "金句观点",
+      "文化历史"
+     ]
+    },
+    {
+     "desc": "微缩移轴 · 创意出片",
+     "id": "miniature",
+     "name": "微缩世界",
+     "scenes": [
+      {
+       "name": "跨境选品",
+       "slug": "cross-border-sourcing"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "水彩晕染 · 清新手作",
+     "id": "watercolor",
+     "name": "水彩手作",
+     "scenes": [
+      {
+       "name": "产品发布",
+       "slug": "product-launch"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "扁平矢量 · 清爽现代",
+     "id": "flattravel",
+     "name": "扁平海报",
+     "scenes": [
+      {
+       "name": "活动宣传",
+       "slug": "event-promotion"
+      },
+      {
+       "name": "外贸实操",
+       "slug": "cross-border-trade"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "米纸红签 · 经典书评",
+     "id": "hongqian",
+     "name": "红便签",
+     "scenes": [
+      {
+       "name": "单本书评",
+       "slug": "book-review"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "衬线跨页 · 杂志质感",
+     "id": "chenxianping",
+     "name": "衬线书评",
+     "scenes": [
+      {
+       "name": "单本书评",
+       "slug": "book-review"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "粗体金句 · 干练有力",
+     "id": "jinjuping",
+     "name": "金句书评",
+     "scenes": [
+      {
+       "name": "拆书笔记",
+       "slug": "book-notes-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "环绕要点 · 知识密集",
+     "id": "shenchai",
+     "name": "单书深拆",
+     "scenes": [
+      {
+       "name": "书单推荐",
+       "slug": "reading-list"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "产品图书"
+     ]
+    },
+    {
+     "desc": "荧光绿HUD+暗黑机房 · 风险预警",
+     "id": "risk_alert",
+     "name": "暗黑警示",
+     "scenes": [
+      {
+       "name": "合同风险提示",
+       "slug": "contract-risk-v2"
+      },
+      {
+       "name": "安全警示",
+       "slug": "safety-alert"
+      },
+      {
+       "name": "投资避坑",
+       "slug": "investment-pitfalls"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "工业科技",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "实景+撕纸涂鸦 · 轻松解压",
+     "id": "brain_break",
+     "name": "轻松有趣",
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "蓝白通透+未来建筑 · 清爽",
+     "id": "learning",
+     "name": "清爽科普",
+     "scenes": [
+      {
+       "name": "行业科普",
+       "slug": "industry-explainer-v2"
+      },
+      {
+       "name": "技术趋势",
+       "slug": "tech-trends-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "工业科技"
+     ]
+    },
+    {
+     "desc": "米灰底+黑白科研影像 · 冷静学术",
+     "id": "sleep_memory",
+     "name": "理性严谨",
+     "scenes": [
+      {
+       "name": "医学研究解读",
+       "slug": "medical-research-v2"
+      },
+      {
+       "name": "学术讲座",
+       "slug": "academic-lecture-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "健康医疗",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "云海逆光+书法大字 · 史诗抒情",
+     "id": "cinematic",
+     "name": "诗意电影",
+     "source": "official",
+     "tags": [
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "撕纸波普+黑白抠图 · 街头杂志",
+     "id": "ai_skill",
+     "name": "潮流拼贴",
+     "source": "official",
+     "tags": [
+      "工业科技",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "蓝色剪纸+微立体图标 · 理财",
+     "id": "wealth",
+     "name": "清新商务",
+     "scenes": [
+      {
+       "name": "养老规划",
+       "slug": "retirement-planning-v2"
+      },
+      {
+       "name": "理财入门",
+       "slug": "finance-basics-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "政务商务",
+      "数据盘点"
+     ]
+    },
+    {
+     "desc": "3D软胶场景+膨胀大字 · 治愈",
+     "id": "life_entry",
+     "name": "童趣极简",
+     "scenes": [
+      {
+       "name": "生活常识",
+       "slug": "life-tips-v2"
+      },
+      {
+       "name": "学科启蒙",
+       "slug": "subject-intro-v2"
+      },
+      {
+       "name": "亲子科普",
+       "slug": "family-science-v2"
+      }
+     ],
+     "source": "official",
+     "tags": [
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "荧光撕纸+网点球鞋 · 街头运动",
+     "id": "urban_sport",
+     "name": "街头潮酷",
+     "source": "official",
+     "tags": [
+      "健康医疗",
+      "金句观点"
+     ]
+    },
+    {
+     "desc": "黑白硬光+薄荷像素块 · 冷峻",
+     "id": "focus",
+     "name": "冷峻反思",
+     "source": "official",
+     "tags": [
+      "金句观点",
+      "知识科普"
+     ]
+    },
+    {
+     "desc": "牛皮纸拼贴+线描山林 · 自然手作",
+     "id": "nature_plan",
+     "name": "自然拼贴",
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "流程步骤"
+     ]
+    },
+    {
+     "desc": "荧光黄绿+撕纸闪电 · 高能钩子",
+     "id": "energy",
+     "name": "高能醒目",
+     "source": "official",
+     "tags": [
+      "金句观点",
+      "健康医疗"
+     ]
+    },
+    {
+     "desc": "实景抠图贴纸+毛笔标题 · 户外种草",
+     "id": "outdoor_active",
+     "name": "户外活力",
+     "source": "official",
+     "tags": [
+      "知识科普",
+      "产品图书"
+     ]
+    }
+   ]
+  },
+  "handdraw": {
+   "count": 51,
+   "themes": [
+    {
+     "desc": "中国传统",
+     "id": "shuimo",
+     "name": "水墨写意",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/shuimo.5fcf6fe18c.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/shuimo.a3af73306a.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/shuimo.139eb53eee.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/shuimo.fb2195c0f5.webp"
+     },
+     "source": "official",
+     "tags": [
+      "诗词意境",
+      "禅意/茶文化",
+      "书法配图",
+      "长卷"
+     ]
+    },
+    {
+     "desc": "中国传统",
+     "id": "gongbi",
+     "name": "工笔重彩",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/gongbi.66b74672b9.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/gongbi.1712b3caa7.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/gongbi.0efa8f3d3a.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/gongbi.bd33c9ae81.webp"
+     },
+     "source": "official",
+     "tags": [
+      "高端国风",
+      "非遗文创",
+      "封面"
+     ]
+    },
+    {
+     "desc": "中国传统",
+     "id": "qinglu",
+     "name": "青绿山水",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/qinglu.5b6f91000f.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/qinglu.c6c33e3aae.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/qinglu.5e75158e56.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/qinglu.a570deda8b.webp"
+     },
+     "source": "official",
+     "tags": [
+      "文旅",
+      "山水长卷",
+      "古风"
+     ]
+    },
+    {
+     "desc": "中国传统",
+     "id": "baimiao",
+     "name": "白描线描",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/baimiao.fcc69fa8bb.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/baimiao.68be33ffc0.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/baimiao.68215e745f.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/baimiao.3c1d2c7309.webp"
+     },
+     "source": "official",
+     "tags": [
+      "线稿/教学",
+      "封面",
+      "扫掠绘制"
+     ]
+    },
+    {
+     "desc": "中国传统",
+     "id": "jianzhi",
+     "name": "民间剪纸",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/jianzhi.2ede4e4146.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/jianzhi.82369aae45.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/jianzhi.ef8def08fc.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/jianzhi.b949a5eb42.webp"
+     },
+     "source": "official",
+     "tags": [
+      "生肖/节庆",
+      "非遗",
+      "传播海报"
+     ]
+    },
+    {
+     "desc": "中国传统",
+     "id": "guochao",
+     "name": "国潮插画",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/guochao.1dfa83a256.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/guochao.2c2ae67149.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/guochao.47d08e7724.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/guochao.7b266e5fb9.webp"
+     },
+     "source": "official",
+     "tags": [
+      "品牌国潮",
+      "营销",
+      "潮流"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "flatheal",
+     "name": "暖心扁平",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/flatheal.4c4c8d2e05.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/flatheal.d320bb475e.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/flatheal.db3f6c49cf.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/flatheal.c577bdfa01.webp"
+     },
+     "source": "official",
+     "tags": [
+      "绘本/故事",
+      "情感号",
+      "睡前"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "kidsbook",
+     "name": "儿童绘本",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/kidsbook.759eb9b53c.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/kidsbook.e38805e44b.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/kidsbook.2c111056ee.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/kidsbook.3832918f48.webp"
+     },
+     "source": "official",
+     "tags": [
+      "亲子",
+      "教育",
+      "早教"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "watercolor",
+     "name": "水彩绘本",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/watercolor.8b594e3a56.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/watercolor.1c72dcac47.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/watercolor.5e973b1bef.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/watercolor.bf8d9176c0.webp"
+     },
+     "source": "official",
+     "tags": [
+      "文艺",
+      "贺卡",
+      "治愈"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "crayon",
+     "name": "蜡笔手绘",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/crayon.5e235231ef.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/crayon.1bb6a1d0d9.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/crayon.b38c1ce0de.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/crayon.263aec8cb0.webp"
+     },
+     "source": "official",
+     "tags": [
+      "童趣",
+      "教育",
+      "亲子"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "mbe",
+     "name": "MBE描边",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/mbe.35bf044a68.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/mbe.92a9b72696.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/mbe.bec0638f4b.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/mbe.a66c069f8a.webp"
+     },
+     "source": "official",
+     "tags": [
+      "UI/图标",
+      "运营",
+      "贴纸"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "grainy",
+     "name": "噪点扁平",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/grainy.e5ffd3857b.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/grainy.649cd2a6cc.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/grainy.f9af0937bc.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/grainy.b00b8ca5a7.webp"
+     },
+     "source": "official",
+     "tags": [
+      "品牌海报",
+      "封面"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "thickatmo",
+     "name": "厚涂氛围",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/thickatmo.211003cbe2.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/thickatmo.eea4a7ba73.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/thickatmo.f1b52d30bb.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/thickatmo.fda405b8e3.webp"
+     },
+     "source": "official",
+     "tags": [
+      "故事",
+      "游戏CG",
+      "氛围"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "pop",
+     "name": "波普撞色",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/pop.00e04d905e.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/pop.4e450009a5.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/pop.e71d3d056b.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/pop.de7739c372.webp"
+     },
+     "source": "official",
+     "tags": [
+      "餐饮",
+      "潮流",
+      "电商"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "iso",
+     "name": "等距2.5D",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/iso.5d34c14dac.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/iso.9ca1a28df6.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/iso.4554d5930a.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/iso.88a60e2a2b.webp"
+     },
+     "source": "official",
+     "tags": [
+      "SaaS/科技",
+      "产品说明",
+      "科普"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "minline",
+     "name": "极简单线",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/minline.af197f3ee5.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/minline.a18689ec40.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/minline.15e67bb24b.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/minline.24dbffd309.webp"
+     },
+     "source": "official",
+     "tags": [
+      "logo",
+      "高端封面",
+      "片头"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "gradient",
+     "name": "弥散渐变",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/gradient.71d5357fa2.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/gradient.6265e09a52.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/gradient.3d6e5365d0.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/gradient.ddaa44b808.webp"
+     },
+     "source": "official",
+     "tags": [
+      "科技APP",
+      "banner",
+      "背景"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "neon",
+     "name": "霓虹赛博",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/neon.83e66b4209.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/neon.f4e4633c98.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/neon.d7fe541629.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/neon.d455c00efa.webp"
+     },
+     "source": "official",
+     "tags": [
+      "科技",
+      "游戏",
+      "夜店"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "linecolor",
+     "name": "线稿淡彩",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/linecolor.5d7da8f5e1.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/linecolor.c8f6b2b451.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/linecolor.33baf1b2d7.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/linecolor.26da399b48.webp"
+     },
+     "source": "official",
+     "tags": [
+      "角色",
+      "同人",
+      "插画"
+     ]
+    },
+    {
+     "desc": "卡通动漫",
+     "id": "anime",
+     "name": "日系动漫",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/anime.accd4c2f07.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/anime.e893fab8db.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/anime.74e288e809.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/anime.0a0341a17e.webp"
+     },
+     "source": "official",
+     "tags": [
+      "角色",
+      "二次元",
+      "同人"
+     ]
+    },
+    {
+     "desc": "卡通动漫",
+     "id": "uscartoon",
+     "name": "美式卡通",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/uscartoon.b96e6d74ea.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/uscartoon.a09fb420a7.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/uscartoon.7bc5c4d054.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/uscartoon.4188791488.webp"
+     },
+     "source": "official",
+     "tags": [
+      "表情/吉祥物",
+      "广告",
+      "IP"
+     ]
+    },
+    {
+     "desc": "卡通动漫",
+     "id": "chibi",
+     "name": "Q版萌系",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/chibi.218d51de11.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/chibi.f79dc8c473.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/chibi.91ec0009ec.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/chibi.72a786b4d6.webp"
+     },
+     "source": "official",
+     "tags": [
+      "IP",
+      "表情包",
+      "周边"
+     ]
+    },
+    {
+     "desc": "卡通动漫",
+     "id": "pixel",
+     "name": "像素艺术",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/pixel.2039df4b22.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/pixel.921ed5b68c.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/pixel.83435c178d.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/pixel.98a1ac11ad.webp"
+     },
+     "source": "official",
+     "tags": [
+      "游戏",
+      "怀旧",
+      "NFT"
+     ]
+    },
+    {
+     "desc": "卡通动漫",
+     "id": "lowpoly",
+     "name": "低多边形",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/lowpoly.05ba6fcf58.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/lowpoly.41bf30506c.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/lowpoly.6a438d97c0.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/lowpoly.f332006f48.webp"
+     },
+     "source": "official",
+     "tags": [
+      "科技",
+      "游戏",
+      "壁纸"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "monet",
+     "name": "印象派",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/monet.64aeb9e059.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/monet.a8ad2e1b76.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/monet.f9429f9908.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/monet.65c6870e9f.webp"
+     },
+     "source": "official",
+     "tags": [
+      "文艺",
+      "展览",
+      "治愈"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "cubism",
+     "name": "立体主义",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/cubism.dcb425c17a.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/cubism.1575c477cf.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/cubism.11f5cbd036.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/cubism.1da7568665.webp"
+     },
+     "source": "official",
+     "tags": [
+      "艺术",
+      "封面",
+      "创意"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "ukiyoe",
+     "name": "浮世绘",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/ukiyoe.21d9cd75ca.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/ukiyoe.b11298263f.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/ukiyoe.619a5b762f.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/ukiyoe.2c96fb4c2b.webp"
+     },
+     "source": "official",
+     "tags": [
+      "日系",
+      "文化",
+      "潮牌"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "artdeco",
+     "name": "装饰艺术",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/artdeco.550f304f2c.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/artdeco.b485b9e837.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/artdeco.44d74110f9.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/artdeco.ac93551039.webp"
+     },
+     "source": "official",
+     "tags": [
+      "奢华",
+      "复古海报",
+      "包装"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "artnouveau",
+     "name": "新艺术",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/artnouveau.b2d669b572.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/artnouveau.d7d1c7e82e.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/artnouveau.b70b0ed67e.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/artnouveau.dfa9f99e81.webp"
+     },
+     "source": "official",
+     "tags": [
+      "海报",
+      "包装",
+      "装饰"
+     ]
+    },
+    {
+     "desc": "版画手工",
+     "id": "woodcut",
+     "name": "黑白木刻",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/woodcut.3f7a44540f.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/woodcut.50c794b982.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/woodcut.dd199b7fee.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/woodcut.cf1dc72047.webp"
+     },
+     "source": "official",
+     "tags": [
+      "文艺",
+      "书籍",
+      "品牌"
+     ]
+    },
+    {
+     "desc": "版画手工",
+     "id": "riso",
+     "name": "丝网印刷",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/riso.46c205be7e.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/riso.9d461259d2.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/riso.d88af5d5eb.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/riso.86326c82e4.webp"
+     },
+     "source": "official",
+     "tags": [
+      "海报",
+      "潮流",
+      "文创"
+     ]
+    },
+    {
+     "desc": "版画手工",
+     "id": "collage",
+     "name": "撕纸拼贴",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/collage.776288048c.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/collage.b3b15b1863.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/collage.668746b2c2.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/collage.aa41c8592c.webp"
+     },
+     "source": "official",
+     "tags": [
+      "创意海报",
+      "儿童",
+      "文艺"
+     ]
+    },
+    {
+     "desc": "版画手工",
+     "id": "papercraft",
+     "name": "立体纸艺",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/papercraft.0c142dd180.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/papercraft.4e86627cec.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/papercraft.082caaf021.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/papercraft.1db1623b80.webp"
+     },
+     "source": "official",
+     "tags": [
+      "装饰",
+      "儿童",
+      "展示"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "fairytale",
+     "name": "童话梦幻",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/fairytale.84a0478930.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/fairytale.afe4594e50.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/fairytale.bab69c16c9.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/fairytale.66169e66c1.webp"
+     },
+     "source": "official",
+     "tags": [
+      "童话",
+      "游戏",
+      "儿童"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "scifi",
+     "name": "科幻概念",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/scifi.a2109f985d.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/scifi.79f31d32bb.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/scifi.92873329ca.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/scifi.e49a6d9c49.webp"
+     },
+     "source": "official",
+     "tags": [
+      "科技",
+      "游戏",
+      "科普"
+     ]
+    },
+    {
+     "desc": "中国传统",
+     "id": "lianhuanhua",
+     "name": "连环画",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/lianhuanhua.09d6ed20d7.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/lianhuanhua.d075af9c09.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/lianhuanhua.1ac17ec5a5.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/lianhuanhua.d4f28e282f.webp"
+     },
+     "source": "official",
+     "tags": [
+      "怀旧",
+      "故事",
+      "封面"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "nordic",
+     "name": "北欧装饰",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/nordic.50b6f46278.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/nordic.58f2c40f08.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/nordic.721cbca9a8.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/nordic.2d2e34d2a5.webp"
+     },
+     "source": "official",
+     "tags": [
+      "节日",
+      "家居",
+      "包装"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "munch",
+     "name": "表现主义",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/munch.8368324957.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/munch.f3d31c1b9a.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/munch.d79f1e0ce8.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/munch.1f1809bc97.webp"
+     },
+     "source": "official",
+     "tags": [
+      "艺术",
+      "情绪",
+      "海报"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "seurat",
+     "name": "点彩派",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/seurat.623879c82c.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/seurat.6e09d712fe.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/seurat.9357a12323.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/seurat.f27bdae54e.webp"
+     },
+     "source": "official",
+     "tags": [
+      "艺术",
+      "文创"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "matisse",
+     "name": "野兽派剪纸",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/matisse.d1bba1410a.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/matisse.f72436e808.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/matisse.9d54428d45.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/matisse.fbd9be39f0.webp"
+     },
+     "source": "official",
+     "tags": [
+      "现代艺术",
+      "品牌",
+      "封面"
+     ]
+    },
+    {
+     "desc": "艺术流派",
+     "id": "haring",
+     "name": "线条涂鸦",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/haring.80a2dfb7e4.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/haring.93b922a243.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/haring.567f156883.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/haring.039b99f386.webp"
+     },
+     "source": "official",
+     "tags": [
+      "潮流",
+      "活力",
+      "公益"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "ghibli",
+     "name": "治愈动画",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/ghibli.67dbd587df.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/ghibli.684bfffd12.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/ghibli.fc849f1479.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/ghibli.27def45c83.webp"
+     },
+     "source": "official",
+     "tags": [
+      "治愈",
+      "故事",
+      "旅行"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "silhouette",
+     "name": "剪影童书",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/silhouette.16e1473dd2.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/silhouette.2d56ae7268.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/silhouette.22ca07b4fa.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/silhouette.d0bd1c9034.webp"
+     },
+     "source": "official",
+     "tags": [
+      "绘本",
+      "睡前",
+      "封面"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "botanical",
+     "name": "植物科学绘",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/botanical.e29dce447f.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/botanical.65aa205889.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/botanical.d0190651dc.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/botanical.310c3d865a.webp"
+     },
+     "source": "official",
+     "tags": [
+      "科普",
+      "文艺",
+      "家居"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "foodillu",
+     "name": "美食手绘",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/foodillu.e6f6b6dabc.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/foodillu.735bba0b4e.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/foodillu.e8220dada6.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/foodillu.30c56ab415.webp"
+     },
+     "source": "official",
+     "tags": [
+      "餐饮",
+      "菜谱",
+      "生活"
+     ]
+    },
+    {
+     "desc": "插画绘本",
+     "id": "doodle",
+     "name": "涂鸦手账",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/doodle.0cee391e9f.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/doodle.45053c5a3c.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/doodle.1e0dd8b770.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/doodle.09c56cbfa6.webp"
+     },
+     "source": "official",
+     "tags": [
+      "手账",
+      "教育",
+      "可爱"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "vintageposter",
+     "name": "复古宣传画",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/vintageposter.a4e4d43745.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/vintageposter.27163d5d3f.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/vintageposter.e33058df78.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/vintageposter.b8ec30a782.webp"
+     },
+     "source": "official",
+     "tags": [
+      "复古",
+      "品牌",
+      "海报"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "infographic",
+     "name": "信息图扁平",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/infographic.ab95159850.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/infographic.3cc5d2b941.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/infographic.2bfb7c21a4.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/infographic.a4bcc068ab.webp"
+     },
+     "source": "official",
+     "tags": [
+      "商务",
+      "科普",
+      "报告"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "mapillu",
+     "name": "手绘地图",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/mapillu.eb10cf733c.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/mapillu.9c48bded8d.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/mapillu.6f325cf834.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/mapillu.21eb9d622a.webp"
+     },
+     "source": "official",
+     "tags": [
+      "旅行",
+      "城市",
+      "导览"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "emblem",
+     "name": "矢量徽章",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/emblem.9660181d67.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/emblem.0e520eae81.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/emblem.85967426ed.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/emblem.a9127e2be0.webp"
+     },
+     "source": "official",
+     "tags": [
+      "品牌",
+      "logo",
+      "户外"
+     ]
+    },
+    {
+     "desc": "现代设计",
+     "id": "flatvector",
+     "name": "扁平矢量",
+     "preview": {
+      "poster": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/flatvector.3595b129a7.jpg",
+      "poster_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/flatvector.e301da05bc.jpg",
+      "webp": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw/flatvector.2b980f63e0.webp",
+      "webp_vertical": "https://tx-bj-image-cdn.vibeknow.com/static/vibeknow/style-templates/hand-draw-v/flatvector.33432c5edc.webp"
+     },
+     "source": "official",
+     "tags": [
+      "品牌",
+      "运营",
+      "科技",
+      "通用",
+      "矢量"
+     ]
+    }
+   ]
+  },
+  "canvas": {
+   "count": 12,
+   "themes": [
+    {
+     "desc": "泛黄纸片的拼贴，四角露出旧报纸和线描山水。标题和说明写在撕口纸条上，强调是朱红撕纸块配白字，特粗黑体，截图贴胶带，箭头是红色手绘弧线。元素是一张张拍上去的。",
+     "id": "scrapbook",
+     "name": "剪贴簿",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "scrap-vermilion",
+       "name": "泛黄报纸"
+      },
+      {
+       "id": "scrap-navy",
+       "name": "牛皮纸墨蓝"
+      },
+      {
+       "id": "scrap-brick",
+       "name": "灰白剪报"
+      }
+     ]
+    },
+    {
+     "desc": "深色底上的加法混合光：霓虹描边、扫描线、网格透视、字符雨。元素上浮进场并从虚化中收敛，强调靠辉光。",
+     "id": "cyber-hud",
+     "name": "赛博 HUD",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "hud-cyan",
+       "name": "冷青 HUD"
+      },
+      {
+       "id": "hud-magenta",
+       "name": "品红霓虹"
+      },
+      {
+       "id": "hud-amber",
+       "name": "琥珀警戒"
+      },
+      {
+       "id": "hud-violet",
+       "name": "深空霓虹"
+      },
+      {
+       "id": "hud-abyss",
+       "name": "深海霓虹"
+      },
+      {
+       "id": "hud-aurora",
+       "name": "极光霓虹"
+      }
+     ]
+    },
+    {
+     "desc": "浅色纸张上的减法混合墨：打字机字、纤维噪点、霉斑与折痕、盖印批注。纸片落定带微倾，强调靠压深与落纸投影。",
+     "id": "archive",
+     "name": "档案纸张",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "paper-manila",
+       "name": "牛皮卷宗"
+      },
+      {
+       "id": "paper-blueprint",
+       "name": "蓝晒图纸"
+      },
+      {
+       "id": "paper-kraft",
+       "name": "毛边纸"
+      },
+      {
+       "id": "paper-slate",
+       "name": "灰卡纸"
+      },
+      {
+       "id": "paper-crimson",
+       "name": "朱批"
+      }
+     ]
+    },
+    {
+     "desc": "米黄纸上的高饱和专色油墨：网点半调、套印错位、实地永远不到 100% 让纸白透出来。元素硬起如盖章，没有渐变与发光，叠色一律正片叠底。",
+     "id": "riso",
+     "name": "印刷网点",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "riso-pink",
+       "name": "荧光粉"
+      },
+      {
+       "id": "riso-aqua",
+       "name": "孔版青"
+      },
+      {
+       "id": "riso-marigold",
+       "name": "万寿菊"
+      },
+      {
+       "id": "riso-violet",
+       "name": "紫罗兰"
+      }
+     ]
+    },
+    {
+     "desc": "十一层山脊从近黑压到顶上一线亮，整幅画面始终在极缓地起伏；金色微尘持续上浮，边缘压暗。琥珀金只落在数字、细线和小菱形上。宋体标题逐字浮出、字距由紧到松展开，英文小标全大写拉到近一个字宽。卡片是有厚度的实物：发丝描边、斜向高光、深投影，没有粗边框。",
+     "id": "ridgeline",
+     "name": "层峦",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "dusk-fern",
+       "name": "暮蕨"
+      },
+      {
+       "id": "dusk-indigo",
+       "name": "暮蓝"
+      },
+      {
+       "id": "dusk-afterglow",
+       "name": "晚霞"
+      },
+      {
+       "id": "dusk-gold",
+       "name": "暮金"
+      }
+     ]
+    },
+    {
+     "desc": "暖纸白上一支笔画出来的讲解：所有线条按笔速从起笔抽到收笔，框画两遍、收笔过头，静止时每六帧换一版手绘变体所以永远在轻微地活动。强调是荧光笔从左往右刷过去、正片叠底透出字来，数字被红笔随手圈住。整页极缓地手持漂移，纸上有点阵和纤维颗粒。",
+     "id": "whiteboard",
+     "name": "白板手绘",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "board-cream",
+       "name": "奶油纸"
+      },
+      {
+       "id": "board-mint",
+       "name": "薄荷格"
+      },
+      {
+       "id": "board-blush",
+       "name": "便签粉"
+      }
+     ]
+    },
+    {
+     "desc": "单色系的暗夜玻璃：横版是湖景，藏青天幕泛起蓝紫的光，两张玻璃薄片以长弧扬起、上沿一根细亮线；竖版是一叠等距的同心玻璃大弧，左下一块亮区沿环带游走。承载面是真玻璃：背后模糊加饱和、一对方向相反的斜面亮边撑出厚度、棱边一圈硬转折的高光带着近纯白热点绕圈跑、底部吃到一抹环境反光。元素从雾里凝结出来并微微前推，讲到哪里哪里变清、其余退焦。",
+     "id": "liquid-glass",
+     "name": "液态玻璃",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "glass-navy",
+       "name": "深蓝玻璃"
+      },
+      {
+       "id": "glass-cyan",
+       "name": "冷青玻璃"
+      },
+      {
+       "id": "glass-lavender",
+       "name": "雾紫玻璃"
+      },
+      {
+       "id": "glass-aurora",
+       "name": "极光玻璃"
+      }
+     ]
+    },
+    {
+     "desc": "主题色系的流体渐变打底，几团色团缓缓交融；一束几十根发丝细线像绸带一样从画面下方舒展扫过、缓缓翻折，右段渐变成主题色；右上一个大圆探边，左上一块点阵有光扫过；六栏版心参考线上的克制排版，一屏只有一处彩色，落在数字、细线、编号和刻度上。卡片是发丝描边加极轻投影，不发光、不加纹理。标题逐字从上方翻牌落定，每道细线从左端生长到右端。深底浅底同一套语言。",
+     "id": "boardroom",
+     "name": "商务实景",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "biz-cyan",
+       "name": "冷青简报"
+      },
+      {
+       "id": "biz-navy",
+       "name": "深蓝简报"
+      },
+      {
+       "id": "biz-slate",
+       "name": "浅灰简报"
+      },
+      {
+       "id": "biz-gold",
+       "name": "黑金简报"
+      },
+      {
+       "id": "biz-crimson",
+       "name": "朱红简报"
+      }
+     ]
+    },
+    {
+     "desc": "宣纸上的毛笔墨迹：线有粗细起收和飞白，墨分浓淡。标题是大楷逐字落墨，元素在原地洇开。强调是朱砂逐字圈点，编号刻成一方印，对角两团湿墨烘染、一边实一边虚，形状缓缓流变；每换一幕页边落一滴墨洇开。深色是磁青纸泥金。",
+     "id": "ink",
+     "name": "水墨",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "ink-zhu",
+       "name": "生宣朱砂"
+      },
+      {
+       "id": "ink-qing",
+       "name": "青绿"
+      },
+      {
+       "id": "ink-zhe",
+       "name": "熟宣赭石"
+      },
+      {
+       "id": "ink-jin",
+       "name": "磁青泥金"
+      }
+     ]
+    },
+    {
+     "desc": "暖色铜版纸上的编辑设计：纸纹静止、斜向受光。粗宋体标题逐行从基线下推上来，卡片是细黑框加右下硬阴影、沿四边描边画出，图片由一块专色从左扫过揭开。强调是专色反白块从左扫过，数字是斜切的高反差衬线大字，编号斜体，无序记号是盖章落下的星。每幕背景印一个按内容选的超大英文词，首字母贴左裁、整条缓缓左移；页眉一道细线，右上页码，线上一个游标随这一幕走到右端。",
+     "id": "editorial",
+     "name": "杂志版式",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "mag-plum",
+       "name": "酒红专色"
+      },
+      {
+       "id": "mag-green",
+       "name": "墨绿专色"
+      },
+      {
+       "id": "mag-blue",
+       "name": "群青专色"
+      },
+      {
+       "id": "mag-red",
+       "name": "朱红专色"
+      }
+     ]
+    },
+    {
+     "desc": "瑞士国际主义平面设计：米白纸、墨、一种强调色，纯平面无纹理。齐左的粗黑无衬线标题从遮罩里升起，Inter 直立大数字，强调色小方块标签，卡片是粗顶线细框的平涂方块从左擦出，图片竖栏百叶揭开。强调是字染成强调色加底线画出。版心后面极淡的十二栏网格；边角一圈几何装饰一直在动：点阵上的波、刻度尺游标、缓慢旋转的大刻度环、流动的斜纹、呼吸的实心四分之一圆。",
+     "id": "swiss",
+     "name": "瑞士网格",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "swiss-blue",
+       "name": "克莱因蓝"
+      },
+      {
+       "id": "swiss-red",
+       "name": "瑞士红"
+      },
+      {
+       "id": "swiss-green",
+       "name": "墨绿"
+      },
+      {
+       "id": "swiss-yellow",
+       "name": "信号黄"
+      }
+     ]
+    },
+    {
+     "desc": "整幅是一片一直在流动的多色渐变，三四团粉彩（深色时是饱和中深调）色团铺满全屏、游动变形、相互交融，四周极轻压暗。卡片是半透明白的圆角片，一圈细亮边加大而软的投影；标签是半透明白胶囊。特粗黑体标题逐字原地弹出，关键词从墨色染成强调色，大数字是圆润的强调色粗体。编号反白写在强调色实心圆里。卡片、图、数字、圆点都是原地从小快速弹出，冲过头再略缩回才落定，不位移；卡片落定时一道柔光斜扫过片面。",
+     "id": "aura",
+     "name": "弥散",
+     "source": "official",
+     "tags": [],
+     "variants": [
+      {
+       "id": "aura-mist",
+       "name": "晨雾"
+      },
+      {
+       "id": "aura-peach",
+       "name": "蜜桃"
+      },
+      {
+       "id": "aura-sky",
+       "name": "晴空"
+      },
+      {
+       "id": "aura-tide",
+       "name": "夜潮"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

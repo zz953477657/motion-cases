@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>形式案例库</title>
+<style>
+  :root{
+    --bg:#0d0d10; --panel:#15151a; --line:#26262e; --ink:#ececf1; --muted:#8b8b98; --accent:#e0a458;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif}
+  header{position:sticky;top:0;z-index:20;background:rgba(13,13,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:16px 24px}
+  h1{font-size:17px;margin:0 0 2px;font-weight:600;letter-spacing:.02em}
+  .sub{color:var(--muted);font-size:12.5px}
+  .bar{display:flex;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap}
+  input.search{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 12px;font-size:13.5px;outline:none}
+  input.search:focus{border-color:#3a3a46}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer;white-space:nowrap}
+  .chip.on{color:#111;background:var(--accent);border-color:var(--accent);font-weight:600}
+  main{padding:20px 24px 80px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .16s,border-color .16s}
+  .card:hover{transform:translateY(-2px);border-color:#3a3a46}
+  .thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+  .thumb video{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{position:absolute;right:8px;bottom:8px;background:rgba(6,6,9,.86);color:#ddd;font-size:11px;padding:2px 7px;border-radius:5px;letter-spacing:.03em}
+  .card-body{padding:11px 13px 13px}
+  .card-name{font-size:14px;font-weight:600;margin-bottom:4px}
+  .card-sum{color:var(--muted);font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .empty{color:var(--muted);text-align:center;padding:80px 0}
+  .badge.src{right:auto;left:8px;background:rgba(6,6,9,.86);color:#a8b6c8}
+  .linkbar{display:flex;align-items:center;gap:10px;margin:10px 0 2px;padding:9px 14px;border-radius:10px;background:rgba(224,178,92,.10);border:1px solid rgba(224,178,92,.35);color:#EBD9B4;font-size:13px}
+  .linkbar b{color:#F2C14E}
+  .linkbar button{margin-left:auto;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#ddd;font-size:12px;padding:4px 10px;border-radius:7px;cursor:pointer}
+  .linkbar button:hover{background:rgba(255,255,255,.12)}
+  .tcards{margin-top:8px;background:rgba(224,178,92,.14);border:1px solid rgba(224,178,92,.4);color:#EBD9B4;font-size:12px;padding:5px 10px;border-radius:7px;cursor:pointer}
+  .tcards:hover{background:rgba(224,178,92,.24)}
+  .tcards[disabled]{opacity:.45;cursor:default}
+  .chip.sep{margin-left:8px}
+  .exp{margin-top:12px;border:1px solid #26262e;border-radius:10px;padding:12px 14px;background:#111116}
+  .expdir{color:#6f6f7a;font-size:11.5px;margin-left:10px}
+  .explist{margin-top:10px;color:#9a9aa6;font-size:12px;line-height:2}
+  .explist code{background:#1b1b22;border-radius:5px;padding:2px 6px;margin-right:5px;color:#c8c8d4;font-size:11.5px}
+  .exphint{margin:10px 0 0;color:#6f6f7a;font-size:12px;line-height:1.8}
+  .exphint code{background:#1b1b22;border-radius:4px;padding:1px 5px}
+  .srow{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center;width:100%}
+  .srow .lbl{color:#666;font-size:11.5px;letter-spacing:.08em;margin-right:2px}
+
+  /* drawer */
+  .veil{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+  .veil.on{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;top:0;right:0;height:100%;width:min(880px,94vw);background:#101014;border-left:1px solid var(--line);z-index:50;transform:translateX(102%);transition:transform .26s cubic-bezier(.3,.8,.2,1);display:flex;flex-direction:column}
+  .drawer.on{transform:none}
+  .drawer-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
+  .drawer-title{font-size:16px;font-weight:600}
+  .drawer-meta{color:var(--muted);font-size:12.5px;margin-top:3px}
+  .close{background:none;border:1px solid var(--line);color:var(--muted);border-radius:7px;width:30px;height:30px;cursor:pointer;font-size:16px;line-height:1}
+  .drawer-body{overflow:auto;padding:18px 22px 40px}
+  .preview{width:100%;border-radius:10px;background:#000;display:block;aspect-ratio:16/9}
+  .sec{margin-top:20px}
+  .pblock{background:#141419;border:1px solid #242430;border-radius:9px;padding:9px 11px;margin-top:8px}
+  .phead{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#8a8a96;
+    text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+  .ptext{margin:0;font-size:12.5px;line-height:1.6;color:#c8c8d2;white-space:pre-wrap}
+  .ptext.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.8px;line-height:1.65}
+  .sec h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 9px;font-weight:600}
+  .sec p{margin:0 0 8px;font-size:13.5px;color:#cfcfd8;line-height:1.6}
+  .slots{display:grid;gap:10px}
+  label.field{display:block;font-size:12.5px;color:var(--muted);margin-bottom:4px}
+  label.field span{color:#5c5c68}
+  .field input{width:100%;background:#0a0a0d;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:9px 11px;font-size:13.5px;outline:none}
+  .field input:focus{border-color:var(--accent)}
+  .actions{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
+  button.go{background:var(--accent);color:#141414;border:0;border-radius:8px;padding:10px 18px;font-size:13.5px;font-weight:600;cursor:pointer}
+  button.go:disabled{opacity:.5;cursor:progress}
+  button.ghost{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:9px 14px;font-size:13px;cursor:pointer}
+  .status{color:var(--muted);font-size:12.5px}
+  .result{margin-top:14px}
+  .result video{width:100%;border-radius:10px;display:block;background:#000}
+  .result .row{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;margin:14px 0 10px}
+.tab{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:9px 16px;font-size:13.5px;cursor:pointer;display:flex;align-items:center;gap:7px}
+.tab.on{background:#f0efe9;color:#111;border-color:#f0efe9;font-weight:600}
+.tab b{font-weight:600;opacity:.6;font-size:12px}
+.icard{cursor:pointer;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#131318;display:flex;flex-direction:column}
+.icard .itop{position:relative;aspect-ratio:16/10;background:#0b0b10;overflow:hidden}
+.icard .itop img{width:100%;height:100%;object-fit:cover;display:block}
+.icard .iname{padding:11px 12px 3px;font-size:13.5px;font-weight:600;line-height:1.35;color:#e9e8e3}
+.icard .icreat{padding:0 12px 12px;font-size:12px;color:var(--muted)}
+.icard .imodel{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.62);color:#cbd5e1;border-radius:6px;padding:3px 7px;font-size:10.5px;letter-spacing:.04em}
+.tg{display:inline-block;background:#1c1c22;border:1px solid var(--line);color:#a9a5b4;border-radius:5px;padding:1px 6px;font-size:10.5px;margin-right:5px}
+.prompt{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.7;background:#0c0c10;border:1px solid var(--line);border-radius:10px;padding:14px;color:#cfcbd8;max-height:46vh;overflow:auto}
+.ibig{width:100%;border-radius:10px;display:block;background:#000;margin-bottom:14px}
+  a.dl{color:var(--accent);font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:7px 12px}
+
+  /* 抽屉给底部时间轴让位，两边同时可见 */
+  body:not(.tlcollapsed) .drawer{height:calc(100% - 296px)}
+  body.tlcollapsed .drawer{height:calc(100% - 84px)}
+  /* ---- 时间轴 dock ---- */
+  body{padding-bottom:300px}
+  body.tlcollapsed{padding-bottom:84px}
+  .tl{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(12,12,16,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px)}
+  .tlhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 22px;border-bottom:1px solid var(--line)}
+  .tltitle{font-size:13px;font-weight:600;color:#e9e8e3;letter-spacing:.01em}
+  .tltitle span{color:var(--muted);font-weight:400;margin-left:8px;font-size:12.5px}
+  .tlbtns{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .tlbtns button{padding:7px 13px;font-size:12.5px}
+  button.go.tlmk{padding:7px 14px}
+  .tlbody{display:flex;gap:16px;padding:12px 22px 14px;align-items:stretch}
+  .tlstage{width:372px;flex:0 0 372px;position:relative;border-radius:10px;overflow:hidden;background:#07070a;border:1px solid var(--line);min-height:186px;display:flex;align-items:center;justify-content:center}
+  .tlstage video{width:100%;display:block}
+  .tlph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#4d4d58;font-size:12.5px;padding:18px;line-height:1.7}
+  .tlres{position:absolute;inset:0;background:#07070a;padding:8px;overflow:auto;font-size:12px}
+  .tlres video{width:100%;border-radius:6px}
+  .tlres a{color:var(--accent);font-size:12px;text-decoration:none;margin-right:10px}
+  .tltrack{flex:1;display:flex;gap:10px;align-items:flex-start;overflow-x:auto;overflow-y:hidden;padding:6px 4px 10px;border:1px dashed transparent;border-radius:10px;min-height:190px}
+  .tltrack.over{border-color:var(--accent);background:rgba(226,179,103,.05)}
+  .tlempty{color:#4d4d58;font-size:12.5px;align-self:center;padding:0 10px;white-space:nowrap}
+  .clip{position:relative;flex:0 0 148px;background:#14141a;border:1px solid var(--line);border-radius:9px;padding:6px;cursor:pointer;transition:border-color .12s, transform .12s}
+  .clip:hover{border-color:#3a3a46}
+  .clip.on{border-color:var(--accent)}
+  .clip.drag{opacity:.45;transform:scale(.97)}
+  .clip .cnum{position:absolute;top:-6px;left:-6px;z-index:2;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#141414;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .clip .cthumb{position:relative;border-radius:6px;overflow:hidden;background:#0b0b10;aspect-ratio:16/9}
+  .clip .cthumb video{width:100%;height:100%;object-fit:cover;display:block}
+  .clip .csec{position:absolute;right:5px;bottom:4px;background:rgba(0,0,0,.68);border-radius:4px;padding:1px 5px;font-size:10px;color:#d9d9e3}
+  .clip .cname{font-size:11.5px;color:#c9c9d4;margin-top:6px;line-height:1.35;height:31px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .clip.playing{border-color:#7fb6e8;box-shadow:0 0 0 1px rgba(127,182,232,.35)}
+  .clip .cdel{position:absolute;top:-7px;right:-7px;z-index:2;width:19px;height:19px;border-radius:50%;border:1px solid var(--line);background:#22222a;color:#c9c9d4;font-size:12px;line-height:1;cursor:pointer;padding:0}
+  .clip .cdel:hover{background:#3a2020;color:#ff9d9d}
+  .tlform{color:var(--accent);font-weight:600;font-size:12.5px;margin:0 8px}
+  .tlform.unset{color:#6f6f7a;font-weight:400}
+  .drawer textarea{width:100%;background:#0c0c10;border:1px solid var(--line);border-radius:8px;color:#e9e8e3;font-size:13px;padding:9px 10px;font-family:inherit;line-height:1.6;resize:vertical}
+  .drawer textarea:focus{outline:none;border-color:var(--accent)}
+  .dnote{background:#171720;border:1px solid #2c2c38;border-radius:8px;padding:9px 11px;font-size:12.5px;color:#d6b98c;margin-bottom:12px;line-height:1.6}
+
+  /* 文案段（一拍内切文案） */
+  .takesec { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .tkrow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .tklabel { font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+  .tkchips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tk { position: relative; border: 1px solid var(--line); background: #14141a; color: #c9c9d2;
+        border-radius: 999px; padding: 4px 11px; font-size: 12px; cursor: pointer; }
+  .tk .tkn { font-size: 13px; }
+  .tk .tkpct { color: #8b8b97; margin-left: 5px; }
+  .varsec { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #26262e; }
+  .vrow { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+  .vrow .tklabel { width: 34px; }
+  .cvar { color: #d8a03a; font-size: 11px; margin-top: 2px; }
+  .tk.on { border-color: #c8a267; color: #f0dcae; background: #221d13; }
+  .tk .tkdel { color: #6c6c78; margin-left: 6px; }
+  .tk .tkdel:hover { color: #ff9d9d; }
+  .tksmall { padding: 4px 10px; font-size: 12px; }
+  .tkat { margin-top: 8px; font-size: 12px; color: #a9a9b5; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .tkat input { width: 64px; background: #101015; color: var(--fg); border: 1px solid var(--line);
+                border-radius: 6px; padding: 4px 7px; font-size: 12px; }
+  .cseg { display: flex; gap: 2px; margin-top: 3px; }
+  .cseg i { height: 3px; background: #3a3a44; border-radius: 2px; flex: 1; }
+  .cseg i.on { background: #c8a267; }
+
+  .tcard{cursor:default;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#131318;display:flex;flex-direction:column}
+  .tcard .ttop{position:relative;aspect-ratio:16/10;background:#0b0b10;overflow:hidden}
+  .tcard .ttop img{width:100%;height:100%;object-fit:cover;display:block}
+  .tcard .tbody{padding:11px 12px 13px;display:flex;flex-direction:column;gap:7px}
+  .tcard .tname{font-size:13.5px;font-weight:600;color:#e9e8e3;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .tcard .tmode{font-size:10px;letter-spacing:.06em;border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:#9ad0c0}
+  .tcard .tdesc{font-size:12px;line-height:1.6;color:var(--muted)}
+  .tcard .tid{font-size:11px;color:#7f7a8a;display:flex;align-items:center;gap:8px}
+  .tcard .tid code{font-family:ui-monospace,Menlo,monospace;color:#c8a267}
+  .tcard .tid button{background:none;border:1px solid var(--line);color:#b9b4c4;border-radius:5px;padding:1px 7px;font-size:10.5px;cursor:pointer}
+  .tcard .tid button:hover{color:#fff;border-color:#5a5a66}
+</style>
+
+<style id="staticCss">
+/* 纯静态站：本地服务才有的入口全部隐藏 */
+#tl, #dGo, #dAddTl, #dExport, #dNoteSec { display: none !important; }
+.grid { padding-bottom: 32px !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>形式案例库</h1>
+  <div class="sub" id="sub">形式卡：一段 3–5 秒的代码动画 + 可替换文案。挑一个形式点开看它怎么动，复制提示词就能用；也可以按画风找同调的形式卡。</div>
+  <div class="tabs">
+    <button class="tab on" data-mode="cases">形式卡 <b id="nCases">0</b></button>
+    <button class="tab" data-mode="insp">灵感参考 <b id="nInsp">0</b></button>
+    <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
+  </div>
+  <div class="bar">
+    <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
+    <div class="linkbar" id="linkBar" style="display:none"><span id="linkText"></span><button id="linkClear">看全部形式卡</button></div>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+<main><div class="grid" id="grid"></div><div class="empty" id="empty" style="display:none">没有匹配的卡片</div></main>
+
+<section class="tl" id="tl">
+  <div class="tlhead">
+    <div class="tltitle">整片形式 <b class="tlform unset" id="tlForm">还没选形式</b><span id="tlMeta">把上面任意一个形式拖进来</span></div>
+    <div class="tlbtns">
+      <button class="ghost" id="tlPlay">播放</button>
+      <button class="ghost" id="tlStop">停</button>
+      <button class="ghost" id="tlClear">清空</button>
+      <button class="ghost" id="tlAdd" style="display:none">+ 加一拍</button>
+      <button class="go tlmk" id="tlMake">导出成片</button>
+      <button class="ghost" id="tlExport">导出工程</button>
+      <button class="ghost" id="tlToggle">收起</button>
+    </div>
+  </div>
+  <div class="tlbody">
+    <div class="tlstage">
+      <video id="tlVideo" muted playsinline controls></video>
+      <div class="tlph" id="tlPlaceholder">把上面任意一个形式拖进来 →「整片就用它」</div>
+      <div class="tlres" id="tlRes" style="display:none"></div>
+    </div>
+    <div class="tltrack" id="tltrack"><div class="tlempty" id="tlEmpty">把一个形式拖进来 → 整片就用它</div></div>
+  </div>
+</section>
+
+<div class="veil" id="veil"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <div>
+      <div class="drawer-title" id="dTitle">—</div>
+      <div class="drawer-meta" id="dMeta"></div>
+    </div>
+    <button class="close" id="dClose">×</button>
+  </div>
+  <div class="drawer-body">
+    <div class="dnote" id="dTlNote" style="display:none"></div>
+    <video class="preview" id="dVideo" muted loop playsinline controls></video>
+    <div class="sec"><h3>这个形式在做什么</h3><p id="dSummary"></p></div>
+    <div class="sec"><h3>适合用在</h3><p id="dUse"></p></div>
+    <div class="sec" id="dRecipeSec">
+      <h3>这套动作的配方 <button class="ghost" id="dCopyRecipe" style="margin-left:8px;padding:3px 9px;font-size:11.5px">复制</button></h3>
+      <p id="dRecipe" style="white-space:pre-wrap;color:#b9b9c4;font-size:13px"></p>
+      <div class="row" style="display:flex;gap:10px;margin-top:6px">
+        <a class="dl" id="dCode" href="#" target="_blank">看源码</a>
+        <a class="dl" id="dRef" href="#" target="_blank" style="display:none">看灵感原片</a>
+        <span class="status" id="dCopyHint"></span>
+      </div>
+    </div>
+    <div class="sec" id="dPromptSec">
+      <h3>提示词 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（两版：直接喂给文生视频，或交给 AI 照着重写这张卡）</span></h3>
+      <div class="pblock">
+        <div class="phead"><span>① 给文生视频</span><button class="ghost" data-pcopy="visual" style="padding:2px 8px;font-size:11px">复制</button></div>
+        <p class="ptext" id="dPromptVisual"></p>
+      </div>
+      <div class="pblock">
+        <div class="phead"><span>② 给代码复刻</span><button class="ghost" data-pcopy="code" style="padding:2px 8px;font-size:11px">复制</button></div>
+        <p class="ptext mono" id="dPromptCode"></p>
+      </div>
+    </div>
+    <div class="sec" id="dNoteSec" style="display:none">
+      <h3>这一拍要说什么 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（一句话；存进剪辑单，导出工程里会写成注释）</span></h3>
+      <textarea id="dNote" rows="2" placeholder="例如：logo 从墨线里长出来，停半拍，再压出品牌名"></textarea>
+      <div class="takesec" id="dTakeSec" style="display:none">
+        <div class="tkrow">
+          <span class="tklabel">文案段</span>
+          <div class="tkchips" id="dTakes"></div>
+          <button class="ghost tksmall" id="dTakeAdd">+ 加一段</button>
+        </div>
+        <div class="tkat" id="dTakeAtRow" style="display:none">
+          这一段从这一拍的 <input id="dTakeAt" type="number" min="2" max="96" step="1" /> % 开始
+          <span style="color:#5c5c68">（切点处动画不中断，只换文案）</span>
+        </div>
+      </div>
+      <div class="varsec" id="dVarSec" style="display:none">
+        <div class="vrow">
+          <span class="tklabel">变体</span>
+          <span style="color:#5c5c68;font-size:12px">同一动作，这一拍可以不一样（不动卡片代码）</span>
+        </div>
+        <div class="vrow"><span class="tklabel">方向</span><div class="tkchips" id="dVmirror"></div>
+          <span style="color:#5c5c68;font-size:11.5px">（镜像会把文字也翻过来，适合图形/画面型形式）</span></div>
+        <div class="vrow"><span class="tklabel">速度</span><div class="tkchips" id="dVspeed"></div></div>
+        <div class="vrow"><span class="tklabel">调色</span><div class="tkchips" id="dVgrade"></div></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>这一拍的文案 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（留空＝用原文）</span></h3>
+      <div class="slots" id="dSlots"></div>
+      <div class="actions">
+        <button class="go" id="dGo">用我的文案重渲</button>
+        <button class="ghost" id="dAddTl">加入时间轴</button>
+        <button class="ghost" id="dExport">导出可用代码</button>
+        <button class="ghost" id="dReset">恢复原样</button>
+        <span class="status" id="dStatus"></span>
+      </div>
+      <div class="result" id="dResult"></div>
+    </div>
+  </div>
+</aside>
+
+<aside class="drawer" id="inspDrawer">
+  <div class="drawer-head">
+    <div>
+      <div class="drawer-title" id="iTitle">—</div>
+      <div class="drawer-meta" id="iMeta"></div>
+    </div>
+    <button class="close" id="iClose">×</button>
+  </div>
+  <div class="drawer-body">
+    <img class="ibig" id="iImg" alt="" />
+    <div class="sec"><h3>原片</h3><p id="iAlt" style="color:#b9b9c4"></p></div>
+    <div class="sec">
+      <h3>创作者的原始提示词 <button class="ghost" id="iCopy" style="margin-left:8px;padding:3px 9px;font-size:11.5px">复制</button>
+        <span class="status" id="iHint"></span></h3>
+      <div class="prompt" id="iPrompt"></div>
+      <div class="row" style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap">
+        <a class="dl" id="iLink" href="#" target="_blank">看原帖</a>
+        <a class="dl" id="iPage" href="#" target="_blank">在 PennyMuse 上看</a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<script>
+const CAT_ZH = {opening:'开场与品牌',typography:'文字与字卡','ui-entrance':'界面登场',camera:'运镜与空间',data:'数据与指标',interaction:'交互演示',transition:'转场',rhythm:'节奏与蒙太奇',effects:'光效与强调',outro:'收尾'};
+let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null;
+let IO = null;
+let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
+const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解'};
+const SRC_BADGE = {'shotcraft':'SHOTCRAFT','remotion-official':'REMOTION','penny-inspired':'INSPIRED','remocn':'REMOCN','fy-code-animation':'FY','vibeknow-theme':'VK','vibeknow-image':'VB'};
+const SRC_META = {'shotcraft':'代码生成 · shotcraft','remotion-official':'官方效果包 · Remotion','penny-inspired':'灵感实现 · 照着参考片写的代码','remocn':'Remocn 开源库 · MIT（转场为直接移植，其余按机制重写）','fy-code-animation':'fy 代码样例 · MIT（程序化背景）','vibeknow-theme':'VibeKnow 画风 · 照着官方美术方向重写','vibeknow-image':'VibeKnow 图解 · 照着官方图解版式重写'};
+
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t == null ? '' : t).replace(/[&<>"]/g, (m) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const grid = $('#grid');
+
+const secOf = (c) => (c.durationInFrames / c.fps).toFixed(1) + 's';
+
+function chip(text, key) {
+  const b = document.createElement('button');
+  b.className = 'chip' + (CAT === key ? ' on' : '');
+  b.textContent = text;
+  b.onclick = () => { CAT = key; render(); renderChips(); };
+  return b;
+}
+function srcChip(text, key) {
+  const b = document.createElement('button');
+  b.className = 'chip' + (SRC === key ? ' on' : '') + (key === 'all' ? ' sep' : '');
+  b.textContent = text;
+  b.onclick = () => { SRC = key; render(); renderChips(); };
+  return b;
+}
+function renderChips() {
+  const cats = ['all', ...new Set(ALL.map(c => c.category))];
+  const box = $('#chips'); box.innerHTML = '';
+  cats.forEach(k => box.appendChild(chip(k === 'all' ? '全部' : (CAT_ZH[k] || k), k)));
+  const row = document.createElement('div'); row.className = 'srow';
+  const lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = '来源';
+  row.appendChild(lbl);
+  ['all', 'shotcraft', 'remotion-official', 'penny-inspired', 'remocn', 'fy-code-animation', 'vibeknow-theme', 'vibeknow-image'].forEach(k => row.appendChild(srcChip(SRC_ZH[k], k)));
+  box.appendChild(row);
+}
+
+function render() {
+  if (IO) { IO.disconnect(); IO = null; }
+  IO = new IntersectionObserver(ents => {
+    ents.forEach(e => {
+      if (!e.isIntersecting) return;
+      const v = e.target;
+      if (v.dataset.ready) return;
+      v.dataset.ready = '1';
+      const at = () => { const t = POSTERS[v.dataset.id]; return (t != null) ? t : (v.duration ? v.duration * 0.75 : 0); };
+      v.preload = 'auto';
+      v.addEventListener('loadeddata', () => { try { v.currentTime = at(); } catch (_) {} }, { once: true });
+      v.load();
+    });
+  }, { rootMargin: '240px' });
+  let list = ALL.filter(c => (CAT === 'all' || c.category === CAT) &&
+    (SRC === 'all' || (c.source || 'shotcraft') === SRC) &&
+    (!LINK || LINK.includes(c.id)) &&
+    (!Q || (c.name + c.summary + (c.use || '') + c.id).toLowerCase().includes(Q.toLowerCase())));
+  if (LINK) list = list.slice().sort((a, b) => LINK.indexOf(a.id) - LINK.indexOf(b.id));
+  grid.innerHTML = '';
+  $('#empty').style.display = list.length ? 'none' : 'block';
+  list.forEach(c => {
+    const el = document.createElement('div');
+    el.className = 'card';
+    if (LINK && LINK_WHY[c.id]) el.title = '推荐理由：' + LINK_WHY[c.id];
+    el.innerHTML = `
+      <div class="thumb">
+        <video src="media/${c.id}.mp4" data-id="${c.id}" muted loop playsinline preload="none"></video>
+        <span class="badge">${secOf(c)}</span>
+        <span class="badge src">${SRC_BADGE[c.source] || 'SHOTCRAFT'}</span>
+      </div>
+      <div class="card-body">
+        <div class="card-name">${c.name}</div>
+        <div class="card-sum">${c.summary || ''}</div>
+      </div>`;
+    const v = el.querySelector('video');
+    const posterAt = () => { const t = POSTERS[c.id]; return (t != null) ? t : (v.duration ? v.duration * 0.75 : 0); };
+    IO.observe(v);
+    v.addEventListener('mouseenter', () => { v.currentTime = 0; v.play().catch(()=>{}); });
+    v.addEventListener('mouseleave', () => { v.pause(); v.currentTime = posterAt(); });
+    el.draggable = true;
+    el.addEventListener('dragstart', (ev) => {
+      ev.dataTransfer.setData('text/card', c.id);
+      ev.dataTransfer.effectAllowed = 'copy';
+    });
+    el.onclick = () => open(c);
+    grid.appendChild(el);
+  });
+}
+
+function open(c, clipIdx) {
+  CUR = c;
+  const clip = (clipIdx != null && FILM.clips[clipIdx]) ? FILM.clips[clipIdx] : null;
+  SEL = clip ? clipIdx : -1;
+  const note = $('#dTlNote');
+  if (clip) { note.style.display = ''; note.textContent = `正在编辑第 ${clipIdx + 1} 拍（整片形式：${c.name}）：只改这一拍的提示词，动画语言不变。`; }
+  else note.style.display = 'none';
+  const nsec = $('#dNoteSec');
+  if (nsec) { nsec.style.display = clip ? '' : 'none'; if ($('#dNote')) $('#dNote').value = clip ? (clip.note || '') : ''; }
+  const addBtn = $('#dAddTl');
+  addBtn.style.display = clip ? 'none' : '';
+  if (!clip) addBtn.textContent = !FILM.form ? '设为整片形式' : (FILM.form === c.id ? '再加一拍' : '换成这个形式');
+  $('#dGo').textContent = clip ? '应用这一拍' : '用我的文案重渲';
+  if (clip) {
+    const tv = $('#tlVideo');
+    tv.src = clip.preview || `media/${c.id}.mp4`;
+    $('#tlPlaceholder').style.display = 'none';
+  }
+  $('#veil').classList.add('on'); $('#drawer').classList.add('on');
+  $('#dTitle').textContent = c.name;
+  $('#dMeta').textContent = `${CAT_ZH[c.category] || c.category} · ${secOf(c)} · ${c.width}×${c.height} · ${SRC_META[c.source] || '代码生成 · shotcraft'}` + (c.energy ? ` · ${c.energy}` : '');
+  const v = $('#dVideo'); v.src = `media/${c.id}.mp4`; v.play().catch(()=>{});
+  $('#dSummary').textContent = c.summary || '';
+  $('#dRecipe').textContent = c.recipe || '（这张卡的配方没抽到，直接看源码）';
+  const code = $('#dCode'); code.href = c.code || '#'; code.style.display = c.code ? '' : 'none';
+  $('#dCopyHint').textContent = '';
+  const pr = c.prompt || {};
+  $('#dPromptVisual').textContent = pr.visual || '（这张卡还没写提示词）';
+  $('#dPromptCode').textContent = pr.code || '';
+  $('#dUse').textContent = c.use || '（未标注）';
+  const refBox = $('#dRef');
+  if (c.ref) { refBox.style.display = ''; refBox.href = c.ref; }
+  else { refBox.style.display = 'none'; }
+  $('#dResult').innerHTML = ''; $('#dStatus').textContent = '';
+  const slots = $('#dSlots'); slots.innerHTML = '';
+  const bw = document.createElement('div');
+  bw.className = 'field';
+  bw.innerHTML = `<label class="field">品牌名 <span>（替换全片的 logo 文字 / 标题 / 落款，全线生效）</span></label>
+    <input data-key="__brand" placeholder="例如：拾光 / Acme" value="" />`;
+  slots.appendChild(bw);
+  if (!(c.brandSafe === false)) bw.querySelector('span').textContent = '（替换全片的 logo 文字 / 标题 / 落款，全线生效）';
+  (c.slots || []).forEach(s => {
+    const w = document.createElement('div');
+    w.className = 'field';
+    w.innerHTML = `<label class="field">${s.label}${s.hint ? ' <span>' + s.hint + '</span>' : ''}</label>
+      <input data-key="${s.key}" placeholder="${esc(s.original)}" value="${esc(s.original)}" />`;
+    slots.appendChild(w);
+  });
+  SLOT_DEFS = {};
+  document.querySelectorAll('#dSlots input').forEach((inp) => { SLOT_DEFS[inp.dataset.key] = inp.dataset.key === '__brand' ? '' : inp.value; });
+  TAKES = clip
+    ? (clip.takes && clip.takes.length ? JSON.parse(JSON.stringify(clip.takes)) : [{ at: 0, copy: JSON.parse(JSON.stringify(clip.copy || {})) }])
+    : [];
+  TAKE = 0;
+  const tsec = $('#dTakeSec');
+  if (tsec) tsec.style.display = clip ? '' : 'none';
+  VAR = normVariant(clip ? clip.variant : null);
+  const vsec = $('#dVarSec');
+  if (vsec) vsec.style.display = clip ? '' : 'none';
+  if (clip) { renderTakes(); fillSlots(); renderVar(); applyVarToVideo($('#tlVideo'), VAR); }
+  if (!(c.slots || []).length) {
+    const tip = document.createElement('p');
+    tip.style.cssText = 'color:var(--muted);font-size:13px;margin:2px 0 0';
+    tip.textContent = '这张卡是纯视觉形式（文字按笔画逐字描画，换字会变形），只能换品牌名。';
+    slots.appendChild(tip);
+  }
+}
+// ---------- 一拍内的文案段（takes） ----------
+let TAKES = [], TAKE = 0, SLOT_DEFS = {};
+
+function fillSlots() {
+  const cp = (TAKES[TAKE] && TAKES[TAKE].copy) || {};
+  document.querySelectorAll('#dSlots input').forEach((inp) => {
+    const k = inp.dataset.key;
+    inp.value = cp[k] != null && cp[k] !== '' ? cp[k] : (SLOT_DEFS[k] || '');
+  });
+}
+function saveTakeDraft() {
+  if (!TAKES.length) return;
+  TAKES[TAKE].copy = collectCopy();
+}
+function renderTakes() {
+  const box = $('#dTakes'); if (!box) return;
+  box.innerHTML = '';
+  TAKES.forEach((t, i) => {
+    const b = document.createElement('button');
+    b.className = 'tk' + (i === TAKE ? ' on' : '');
+    const circ = '①②③④⑤⑥'[i] || String(i + 1);
+    b.innerHTML = `<span class="tkn">${circ}</span><span class="tkpct">${Math.round(t.at * 100)}% 起</span>` + (TAKES.length > 1 ? '<span class="tkdel">×</span>' : '');
+    b.onclick = (ev) => {
+      if (ev.target.classList.contains('tkdel')) {
+        if (TAKES.length <= 1) return;
+        saveTakeDraft();
+        TAKES.splice(i, 1);
+        TAKES[0].at = 0;
+        TAKE = Math.max(0, Math.min(TAKE === i ? i - 1 : TAKE > i ? TAKE - 1 : TAKE, TAKES.length - 1));
+        renderTakes(); fillSlots();
+        return;
+      }
+      if (i === TAKE) return;
+      saveTakeDraft(); TAKE = i; renderTakes(); fillSlots();
+    };
+    box.appendChild(b);
+  });
+  const atRow = $('#dTakeAtRow');
+  if (atRow) {
+    atRow.style.display = TAKE > 0 ? '' : 'none';
+    if ($('#dTakeAt')) $('#dTakeAt').value = String(Math.round(TAKES[TAKE].at * 100));
+  }
+}
+// 加一段：把最后一段对半分，新段接在后面
+function addTake() {
+  if (!TAKES.length) return;
+  saveTakeDraft();
+  const last = TAKES[TAKES.length - 1];
+  const at = Math.min(0.96, last.at + (1 - last.at) / 2);
+  TAKES.push({ at, copy: JSON.parse(JSON.stringify(last.copy || {})), note: '' });
+  TAKE = TAKES.length - 1;
+  renderTakes(); fillSlots();
+}
+// 改切点：夹在相邻两段之间
+function setTakeAt(pct) {
+  if (TAKE === 0 || !TAKES.length) return;
+  const lo = TAKES[TAKE - 1].at + 0.02;
+  const hi = TAKE + 1 < TAKES.length ? TAKES[TAKE + 1].at - 0.02 : 0.96;
+  const v = Math.max(lo, Math.min(hi, pct / 100));
+  TAKES[TAKE].at = Math.round(v * 100) / 100;
+  renderTakes();
+}
+
+function close() { $('#veil').classList.remove('on'); $('#drawer').classList.remove('on'); $('#inspDrawer').classList.remove('on'); $('#dVideo').pause(); }
+
+$('#dClose').onclick = close;
+$('#veil').onclick = close;
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+$('#q').oninput = e => { Q = e.target.value.trim(); render(); };
+$('#dReset').onclick = () => { if (CUR) open(CUR); };
+document.addEventListener('click', async e => {
+  const b = e.target.closest && e.target.closest('[data-pcopy]');
+  if (!b) return;
+  const kind = b.dataset.pcopy;
+  const txt = (CUR && CUR.prompt && CUR.prompt[kind]) || '';
+  if (!txt) return;
+  const done = () => {
+    $('#dCopyHint').textContent = kind === 'visual' ? '视觉提示词已复制' : '代码提示词已复制';
+    b.textContent = '已复制';
+    setTimeout(() => { b.textContent = '复制'; }, 1400);
+  };
+  try { await navigator.clipboard.writeText(txt); done(); }
+  catch {
+    const ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    const ok = document.execCommand && document.execCommand('copy');
+    ta.remove();
+    if (ok) done(); else $('#dCopyHint').textContent = '复制失败：请手动选中文字复制';
+  }
+});
+
+$('#dCopyRecipe').onclick = async () => {
+  if (!CUR) return;
+  try { await navigator.clipboard.writeText(CUR.recipe || ''); $('#dCopyHint').textContent = '配方已复制'; }
+  catch { $('#dCopyHint').textContent = '复制失败，手动选中吧'; }
+  setTimeout(() => ($('#dCopyHint').textContent = ''), 2200);
+};
+
+const collectCopy = () => {
+  const copy = {};
+  const slots = (CUR?.slots || []);
+  document.querySelectorAll('#dSlots input').forEach(i => {
+    const v = i.value.trim();
+    if (!v) return;
+    if (i.dataset.key === '__brand') { copy.__brand = v; copy.__short = v; return; }
+    const s = slots.find(x => x.key === i.dataset.key);
+    if (s && v === s.original) return;
+    copy[i.dataset.key] = v;
+  });
+  return copy;
+};
+
+$('#dTakeAdd').onclick = () => addTake();
+$('#dTakeAt').onchange = (e) => setTakeAt(Number(e.target.value) || 0);
+$('#dExport').onclick = async () => {
+  if (!CUR) return;
+  const btn = $('#dExport'); btn.disabled = true;
+  $('#dStatus').textContent = '打包代码中…';
+  try {
+    const r = await fetch('/api/export', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ id: CUR.id, copy: collectCopy() }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || 'export failed');
+    $('#dStatus').textContent = '代码包好了';
+    $('#dResult').innerHTML = `<div class="exp">
+      <div class="row"><a class="dl" href="${data.zip}" download>下载代码包 .zip</a><span class="expdir">${data.dir}</span></div>
+      <div class="explist"><b>${data.files.length} 个文件</b>：${data.files.map(f => `<code>${f}</code>`).join('')}</div>
+      <p class="exphint">依赖 ${data.packages.join(' · ')}<br>解压后 <code>npm install</code>，再 <code>node render.mjs out.mp4</code> 出片（文案改在 <code>src/</code> 里那张卡的参数默认值）。</p>
+    </div>`;
+  } catch (e) {
+    $('#dStatus').textContent = '失败：' + e.message.slice(0, 200);
+  } finally { btn.disabled = false; }
+};
+
+$('#dGo').onclick = async () => {
+  if (!CUR) return;
+  const copy = {};
+  const slots = (CUR.slots || []);
+  document.querySelectorAll('#dSlots input').forEach(i => {
+    const v = i.value.trim();
+    if (!v) return;
+    if (i.dataset.key === '__brand') { copy.__brand = v; copy.__short = v; return; }
+    const s = slots.find(x => x.key === i.dataset.key);
+    if (s && v === s.original) return;   // 没改就不传
+    copy[i.dataset.key] = v;
+  });
+  const inBeat = SEL >= 0 && FILM.clips[SEL];
+  const takeIdx = inBeat ? TAKE : 0;
+  if (inBeat && TAKES.length) { TAKES[TAKE].copy = copy; }
+  const btn = $('#dGo'); btn.disabled = true;
+  $('#dStatus').textContent = '渲染中（约 5–15 秒）…';
+  $('#dResult').innerHTML = '';
+  try {
+    const r = await fetch('/api/render', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ id: CUR.id, copy }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || 'render failed');
+    $('#dStatus').textContent = '好了';
+    if (SEL >= 0 && FILM.clips[SEL]) {
+      const cl = FILM.clips[SEL];
+      cl.takes = TAKES.length ? TAKES.map((t) => ({ at: t.at, copy: t.copy || {}, note: t.note || '' })) : [{ at: 0, copy }];
+      cl.copy = cl.takes[0].copy;
+      cl.note = (($('#dNote') && $('#dNote').value) || '').trim().slice(0, 300);
+      cl.variant = { ...VAR };
+      cl.preview = data.url;
+      saveFilm(); renderTimeline();
+      $('#dStatus').textContent = `第 ${SEL + 1} 拍已更新` + (cl.takes.length > 1 ? `（当前预览的是第 ${takeIdx + 1} 段文案）` : '') + (varLabel(cl.variant) ? `（变体：${varLabel(cl.variant)}）` : '');
+    }
+    $('#dResult').innerHTML = `<video src="${data.url}" controls autoplay loop muted playsinline></video>
+      <div class="row"><a class="dl" href="${data.url}" download>下载 mp4</a>
+      <a class="dl" href="${data.url}" target="_blank">新窗口打开</a></div>`;
+  } catch (e) {
+    $('#dStatus').textContent = '失败：' + e.message.slice(0, 200);
+  } finally { btn.disabled = false; }
+};
+
+// ---------- 变体（同一形式，这一拍可以不一样） ----------
+// 都是「渲染之后的变换」：镜像 = transform、调色 = CSS filter、速度 = 播放速率（成片/导出走 ffmpeg 重定时）。
+const MIRROR_DEFS = [['none', '原样'], ['x', '左右翻'], ['y', '上下翻']];
+const SPEED_DEFS = [0.7, 0.85, 1, 1.2, 1.45];
+const GRADE_DEFS = [['none', '原色'], ['cool', '冷调'], ['warm', '暖调'], ['punch', '高反差'], ['faded', '褪色'], ['night', '夜色']];
+const GRADE_CSS = {
+  none: '',
+  cool: 'hue-rotate(150deg) saturate(0.95) contrast(1.05)',
+  warm: 'hue-rotate(-30deg) saturate(1.10) contrast(1.02) brightness(1.010)',
+  punch: 'saturate(0.96) contrast(1.3) brightness(0.980)',
+  faded: 'saturate(0.52) contrast(0.92) brightness(1.045)',
+  night: 'hue-rotate(200deg) saturate(0.72) contrast(1.10) brightness(0.920)',
+};
+let VAR = { mirror: 'none', speed: 1, grade: 'none' };
+
+const normVariant = (v) => ({
+  mirror: v && v.mirror && MIRROR_DEFS.some(([k]) => k === v.mirror) ? v.mirror : 'none',
+  speed: (() => { const n = Number(v && v.speed); return !isFinite(n) || n <= 0 ? 1 : Math.round(Math.min(1.8, Math.max(0.5, n)) * 100) / 100; })(),
+  grade: v && v.grade && GRADE_DEFS.some(([k]) => k === v.grade) ? v.grade : 'none',
+});
+const framesAfter = (frames, speed) => Math.max(1, Math.round(frames / (speed || 1)));
+const varLabel = (v) => {
+  const o = [];
+  if (v.mirror === 'x') o.push('左右翻');
+  if (v.mirror === 'y') o.push('上下翻');
+  if (v.speed !== 1) o.push(v.speed + '×');
+  if (v.grade !== 'none') o.push((GRADE_DEFS.find(([k]) => k === v.grade) || [, ''])[1]);
+  return o.join(' · ');
+};
+const varTransform = (v) => (v.mirror === 'x' ? 'scaleX(-1)' : v.mirror === 'y' ? 'scaleY(-1)' : '');
+function applyVarToVideo(el, v) {
+  if (!el) return;
+  el.style.transform = varTransform(v);
+  el.style.filter = GRADE_CSS[v.grade] || '';
+  el.playbackRate = v.speed > 0 ? v.speed : 1;
+}
+function renderVar() {
+  const box = { dVmirror: MIRROR_DEFS, dVspeed: SPEED_DEFS.map((n) => [n, n === 1 ? '1×' : n + '×']), dVgrade: GRADE_DEFS };
+  const cur = { dVmirror: VAR.mirror, dVspeed: VAR.speed, dVgrade: VAR.grade };
+  for (const [id, defs] of Object.entries(box)) {
+    const host = $('#' + id);
+    if (!host) continue;
+    host.innerHTML = '';
+    for (const [key, label] of defs) {
+      const b = document.createElement('button');
+      b.className = 'tk' + (String(cur[id]) === String(key) ? ' on' : '');
+      b.textContent = label;
+      b.onclick = () => {
+        if (id === 'dVmirror') VAR.mirror = key;
+        else if (id === 'dVspeed') VAR.speed = Number(key);
+        else VAR.grade = key;
+        renderVar();
+      };
+      host.appendChild(b);
+    }
+  }
+}
+
+// ============ 时间轴（成片） ============
+// 模型：整片只用一种形式（FILM.form＝风格锚），时间轴上是若干占位（FILM.clips）。
+// 每个占位只带自己的提示词：copy＝槽位文案，note＝这一拍想说什么；动画语言由 form 统一决定。
+let FILM = { title: '我的成片', form: null, clips: [] }, SEL = -1, SAVE_T = null, PLAY_I = -1;
+// FILM_OK = 真的从 /api/film 读到过剪辑单。没读到过就不许写回，避免把已有剪辑单清空。
+let FILM_OK = false;
+
+const tlCase = (id) => ALL.find((c) => c.id === id);
+const formCase = () => tlCase(FILM.form);
+const tlSec = () => { const c = formCase(); return c ? +(c.durationInFrames / c.fps).toFixed(2) : 0; };
+const clipCap = (clip) => {
+  const note = (clip.note || '').trim();
+  if (note) return note;
+  return clip.copy && Object.keys(clip.copy).length ? '改过文案' : '原文案';
+};
+const clipTakes = (clip) => (clip.takes && clip.takes.length ? clip.takes : [{ at: 0, copy: clip.copy || {} }]);
+const clipVariant = (clip) => normVariant(clip && clip.variant);
+const clipFrames = (clip) => { const c = formCase(); return c ? framesAfter(c.durationInFrames, clipVariant(clip).speed) : 0; };
+const clipSeconds = (clip) => { const c = formCase(); return c ? +(clipFrames(clip) / c.fps).toFixed(2) : 0; };
+const clipCaption = (clip) => clipCap(clip) + (clipTakes(clip).length > 1 ? ` · ${clipTakes(clip).length} 段` : '');
+
+function saveFilm() {
+  // 立即保存：拖拽/改文案都很少，别用 debounce（关页面时会把待发的写丢掉）
+  clearTimeout(SAVE_T);
+  if (!FILM_OK) return Promise.resolve();
+  return Promise.resolve(); // 静态站没有后端，剪辑单不落盘
+}
+window.addEventListener('beforeunload', () => {
+  if (!FILM_OK) return;
+  /* 静态站：不发送剪辑单 */
+});
+
+// 换整片形式：占位与文案尽量保留（对不上的旧槽位键会被忽略），只把动画语言换掉
+function setForm(cardId) {
+  FILM.form = cardId;
+  FILM.clips.forEach((cl) => { delete cl.preview; });
+}
+
+function renderTimeline() {
+  const track = $('#tltrack');
+  track.querySelectorAll('.clip').forEach((n) => n.remove());
+  const c = formCase();
+  const sec = tlSec();
+  const total = c ? FILM.clips.reduce((a, cl) => a + clipSeconds(cl), 0) : 0;
+  const mixed = c ? FILM.clips.some((cl) => clipVariant(cl).speed !== 1 || varLabel(clipVariant(cl))) : false;
+  const fEl = $('#tlForm');
+  fEl.textContent = c ? c.name : '还没选形式';
+  fEl.classList.toggle('unset', !c);
+  $('#tlMeta').textContent = !c
+    ? '把上面任意一个形式拖进来，整片就用它的视觉语言'
+    : (FILM.clips.length ? `${FILM.clips.length} 拍 · ${total.toFixed(1)} 秒${mixed ? '' : ` · 每拍 ${sec.toFixed(1)} 秒`} · 预览为原片，导出成片时才套用提示词` : '还没有占位，点「+ 加一拍」');
+  $('#tlAdd').style.display = c ? '' : 'none';
+  $('#tlEmpty').style.display = FILM.clips.length ? 'none' : '';
+  $('#tlPlaceholder').textContent = c ? '点「播放」按拍顺放；点某一拍，改它自己的提示词' : '把上面任意一个形式拖进来 →「整片就用它」';
+  $('#tlEmpty').textContent = c ? '还没有占位：点右上「+ 加一拍」，或继续拖同一个形式进来' : '把一个形式拖进来 → 整片就用它';
+  if (!c) return;
+  FILM.clips.forEach((clip, i) => {
+    const el = document.createElement('div');
+    el.className = 'clip' + (SEL === i ? ' on' : '');
+    el.draggable = true;
+    el.dataset.i = String(i);
+    const vv = clipVariant(clip);
+    el.innerHTML = `<div class="cnum">${i + 1}</div>
+      <div class="cthumb"><video src="media/${c.id}.mp4" muted preload="metadata"></video><span class="csec">${clipSeconds(clip).toFixed(1)}s</span></div>
+      <div class="cname">${esc(clipCaption(clip))}</div>
+      ${varLabel(vv) ? `<div class="cvar">${esc(varLabel(vv))}</div>` : ''}
+      ${clipTakes(clip).length > 1 ? `<div class="cseg">${clipTakes(clip).map((t, k) => `<i class="${k === 0 ? 'on' : ''}" style="flex:${Math.max(1, Math.round(((k + 1 < clipTakes(clip).length ? clipTakes(clip)[k + 1].at : 1) - t.at) * 100))}"></i>`).join('')}</div>` : ''}
+      <button class="cdel" title="移除这一拍">×</button>`;
+    const v = el.querySelector('video');
+    applyVarToVideo(v, vv);
+    v.addEventListener('loadeddata', () => { const t = POSTERS[c.id]; try { v.currentTime = t != null ? t : v.duration * 0.72; } catch (_) {} }, { once: true });
+    el.addEventListener('click', (ev) => {
+      if (ev.target.classList.contains('cdel')) {
+        FILM.clips.splice(i, 1);
+        if (SEL === i) SEL = -1; else if (SEL > i) SEL -= 1;
+        renderTimeline(); saveFilm(); return;
+      }
+      openClip(i);
+    });
+    el.addEventListener('dragstart', (ev) => { ev.dataTransfer.setData('text/tl', String(i)); ev.dataTransfer.effectAllowed = 'move'; el.classList.add('drag'); });
+    el.addEventListener('dragend', () => el.classList.remove('drag'));
+    track.appendChild(el);
+  });
+}
+
+const trackEl = $('#tltrack');
+trackEl.addEventListener('dragover', (ev) => { ev.preventDefault(); trackEl.classList.add('over'); });
+trackEl.addEventListener('dragleave', () => trackEl.classList.remove('over'));
+trackEl.addEventListener('drop', (ev) => {
+  ev.preventDefault();
+  trackEl.classList.remove('over');
+  const cardId = ev.dataTransfer.getData('text/card');
+  const fromRaw = ev.dataTransfer.getData('text/tl');
+  const nodes = [...trackEl.querySelectorAll('.clip')];
+  let idx = FILM.clips.length;
+  for (let k = 0; k < nodes.length; k++) {
+    const r = nodes[k].getBoundingClientRect();
+    if (ev.clientX < r.left + r.width / 2) { idx = k; break; }
+  }
+  if (cardId) {
+    const c = tlCase(cardId);
+    if (!c) return;
+    if (FILM.form && FILM.form !== cardId) {
+      if (!confirm(`整片形式会从「${formCase()?.name || FILM.form}」换成「${c.name}」。\n\n${FILM.clips.length} 个占位会保留，动画语言整条换掉，对不上的旧文案会被忽略。继续？`)) return;
+      setForm(cardId);
+      if (!FILM.clips.length) FILM.clips.push({ copy: {}, note: '', takes: [{ at: 0, copy: {} }] });
+      renderTimeline(); saveFilm(); return;
+    }
+    if (!FILM.form) { setForm(cardId); FILM.clips.push({ copy: {}, note: '', takes: [{ at: 0, copy: {} }] }); }
+    else FILM.clips.splice(idx, 0, { copy: {}, note: '', takes: [{ at: 0, copy: {} }] });
+  } else if (fromRaw !== '') {
+    const from = Number(fromRaw);
+    if (Number.isNaN(from) || from === idx) return;
+    const [moved] = FILM.clips.splice(from, 1);
+    FILM.clips.splice(idx > from ? idx - 1 : idx, 0, moved);
+  } else return;
+  renderTimeline(); saveFilm();
+});
+
+function stopFilm() {
+  PLAY_I = -1;
+  document.querySelectorAll('#tltrack .clip.playing').forEach((n) => n.classList.remove('playing'));
+  const v = $('#tlVideo');
+  v.onended = null;
+  v.pause();
+}
+function playAt(i) {
+  if (i >= FILM.clips.length) { stopFilm(); return; }
+  PLAY_I = i;
+  document.querySelectorAll('#tltrack .clip').forEach((n, k) => n.classList.toggle('playing', k === i));
+  const clip = FILM.clips[i];
+  const v = $('#tlVideo');
+  $('#tlPlaceholder').style.display = 'none';
+  $('#tlRes').style.display = 'none';
+  v.src = clip.preview || `media/${FILM.form}.mp4`;
+  applyVarToVideo(v, clipVariant(clip));
+  v.play().catch(() => {});
+  v.onended = () => playAt(i + 1);
+}
+
+const filmPayload = () => ({ title: FILM.title, form: FILM.form,
+  clips: FILM.clips.map((c) => ({ copy: c.copy || {}, note: c.note || '',
+    variant: clipVariant(c),
+    takes: clipTakes(c).map((t) => ({ at: t.at, copy: t.copy || {}, note: t.note || '' })) })) });
+
+$('#tlPlay').onclick = () => { stopFilm(); if (FILM.clips.length) playAt(0); };
+$('#tlStop').onclick = stopFilm;
+$('#tlAdd').onclick = () => {
+  if (!FILM.form) return;
+  const last = FILM.clips[FILM.clips.length - 1];
+  // 新占位默认沿用上一拍文案（多数片只改一两处），提示词留空等你自己写
+  const lastTakes = last ? clipTakes(last).map((t) => ({ at: t.at, copy: JSON.parse(JSON.stringify(t.copy || {})), note: '' })) : [{ at: 0, copy: {} }];
+  FILM.clips.push({ copy: lastTakes[0].copy, note: '', takes: lastTakes, variant: { mirror: 'none', speed: 1, grade: 'none' } });
+  SEL = FILM.clips.length - 1;
+  renderTimeline(); saveFilm();
+  openClip(SEL);
+};
+$('#tlClear').onclick = () => { if (!FILM.clips.length) return; if (!confirm('清空所有占位？（整片形式保留，卡片本身不会被删）')) return; FILM.clips = []; SEL = -1; renderTimeline(); saveFilm(); };
+$('#tlToggle').onclick = () => {
+  const collapsed = document.body.classList.toggle('tlcollapsed');
+  $('#tlToggle').textContent = collapsed ? '展开' : '收起';
+};
+$('#tlMake').onclick = async () => {
+  if (!FILM.form) { $('#tlRes').style.display = 'block'; $('#tlRes').innerHTML = '<div style="color:#d6b98c">先把一个形式拖进时间轴（整片形式）</div>'; return; }
+  if (!FILM.clips.length) { $('#tlRes').style.display = 'block'; $('#tlRes').innerHTML = '<div style="color:#d6b98c">还没有占位：点「+ 加一拍」</div>'; return; }
+  const btn = $('#tlMake'); btn.disabled = true;
+  $('#tlRes').style.display = 'block';
+  $('#tlRes').innerHTML = '<div style="color:#9a9aa6">逐拍渲染中…（每拍约 2–5 秒）</div>';
+  try {
+    const r = await fetch('/api/compose', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(filmPayload()) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || 'compose failed');
+    $('#tlRes').innerHTML = `<video src="${data.url}" controls autoplay muted playsinline></video>
+      <div style="margin-top:7px"><a href="${data.url}" download>下载成片 mp4</a><a href="${data.url}" target="_blank">新窗口</a></div>
+      <div style="color:#6f6f7a;margin-top:5px">${data.clips.length} 拍 · ${data.seconds} 秒 · ${data.totalFrames} 帧</div>`;
+    $('#tlPlaceholder').style.display = 'none';
+    stopFilm();
+  } catch (e) {
+    $('#tlRes').innerHTML = '<div style="color:#ff9d9d">' + esc(String(e.message).slice(0, 300)) + '</div>';
+  } finally { btn.disabled = false; }
+};
+$('#tlExport').onclick = async () => {
+  if (!FILM.form || !FILM.clips.length) { $('#tlRes').style.display = 'block'; $('#tlRes').innerHTML = '<div style="color:#d6b98c">先选一个形式、加至少一拍</div>'; return; }
+  const btn = $('#tlExport'); btn.disabled = true;
+  $('#tlRes').style.display = 'block';
+  $('#tlRes').innerHTML = '<div style="color:#9a9aa6">打包整条成片的 Remotion 工程…</div>';
+  try {
+    const r = await fetch('/api/film-export', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(filmPayload()) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || 'export failed');
+    $('#tlRes').innerHTML = `<div style="margin-bottom:6px"><a href="${data.zip}" download>下载工程 .zip</a></div>
+      <div style="color:#9a9aa6;line-height:1.7">${data.files.length} 个文件 · ${data.seconds} 秒成片<br>${data.files.slice(0, 8).map(f => `<code style="background:#1b1b22;border-radius:4px;padding:1px 5px;margin-right:4px">${esc(f)}</code>`).join('')}</div>
+      <div style="color:#6f6f7a;margin-top:6px">解压后 <code>npm install && node render.mjs out/film.mp4</code></div>`;
+  } catch (e) {
+    $('#tlRes').innerHTML = '<div style="color:#ff9d9d">' + esc(String(e.message).slice(0, 300)) + '</div>';
+  } finally { btn.disabled = false; }
+};
+$('#dAddTl').onclick = () => {
+  if (!CUR) return;
+  const copy = collectCopy();
+  const note = (($('#dNote') && $('#dNote').value) || '').trim().slice(0, 300);
+  if (!FILM.form) {
+    setForm(CUR.id); FILM.clips.push({ copy, note, takes: [{ at: 0, copy }] });
+    $('#dStatus').textContent = `整片形式设为「${CUR.name}」，已加第 1 拍`;
+  } else if (FILM.form === CUR.id) {
+    FILM.clips.push({ copy, note, takes: [{ at: 0, copy }] });
+    $('#dStatus').textContent = `已加第 ${FILM.clips.length} 拍`;
+  } else {
+    if (!confirm(`整片形式会从「${formCase()?.name || FILM.form}」换成「${CUR.name}」，占位保留。继续？`)) return;
+    setForm(CUR.id); FILM.clips.push({ copy, note, takes: [{ at: 0, copy }] });
+    $('#dStatus').textContent = `整片形式已换成「${CUR.name}」`;
+  }
+  renderTimeline(); saveFilm();
+};
+
+function openClip(i) {
+  const c = formCase();
+  if (!c) return;
+  open(c, i);
+}
+
+function inspTags() {
+  const c = {};
+  INSP.forEach(x => (x.tags || []).forEach(t => c[t] = (c[t] || 0) + 1));
+  return Object.entries(c).sort((a, b) => b[1] - a[1]);
+}
+
+function renderInspChips() {
+  const box = $('#chips'); box.innerHTML = '';
+  const mk = (label, k) => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (ITAG === k ? ' on' : '');
+    b.textContent = label;
+    b.onclick = () => { ITAG = k; renderInspChips(); renderInsp(); };
+    return b;
+  };
+  box.appendChild(mk('全部观感', 'all'));
+  inspTags().forEach(([t, n]) => box.appendChild(mk(`${t} ${n}`, t)));
+}
+
+function renderInsp() {
+  const list = INSP.filter(x => (ITAG === 'all' || (x.tags || []).includes(ITAG)) &&
+    (!Q || (x.title + x.alt + x.model + x.prompt + (x.tags || []).join(' ')).toLowerCase().includes(Q.toLowerCase())));
+  grid.innerHTML = '';
+  $('#empty').style.display = list.length ? 'none' : 'block';
+  list.forEach(x => {
+    const el = document.createElement('div');
+    el.className = 'icard';
+    el.innerHTML = `<div class="itop"><img loading="lazy" src="${x.img}" alt="">
+        <span class="imodel">${esc(x.model)}</span></div>
+      <div class="iname">${esc(x.title || x.alt)}</div>
+      <div class="icreat">${(x.tags || []).map(t => `<span class="tg">${esc(t)}</span>`).join('')} ${esc(x.creator)}</div>`;
+    el.onclick = () => openInsp(x);
+    grid.appendChild(el);
+  });
+}
+
+function openInsp(x) {
+  ICUR = x;
+  $('#veil').classList.add('on'); $('#inspDrawer').classList.add('on');
+  $('#iTitle').textContent = x.title || x.alt;
+  $('#iMeta').textContent = `${(x.tags || []).join(' / ')} · ${x.model} · ${x.creator}`;
+  $('#iImg').src = x.img; $('#iImg').alt = x.alt || '';
+  $('#iAlt').textContent = x.alt || '';
+  $('#iPrompt').textContent = x.prompt;
+  $('#iLink').href = x.source || x.url;
+  $('#iPage').href = x.url;
+  $('#iHint').textContent = '';
+}
+function closeInsp() { $('#veil').classList.remove('on'); $('#inspDrawer').classList.remove('on'); ICUR = null; }
+
+
+// ============ 整片画风（VibeKnow theme catalog） ============
+let TH = [], TMODE = 'all';
+let LINK = null, LINK_NAME = '', LINK_WHY = {}, TC = {};
+const TMODE_ZH = { all: '全部', freeform: '通用讲解', replica: '逐页复刻', image: '图解', handdraw: '手绘', canvas: '画布美术方向' };
+function themeModes() { const c = {}; TH.forEach(t => c[t.mode] = (c[t.mode] || 0) + 1); return c; }
+function renderThemeChips() {
+  const box = $('#chips'); box.innerHTML = '';
+  const mk = (label, k) => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (TMODE === k ? ' on' : '');
+    b.textContent = label;
+    b.onclick = () => { TMODE = k; renderThemeChips(); renderThemes(); };
+    return b;
+  };
+  box.appendChild(mk(`全部 ${TH.length}`, 'all'));
+  const mc = themeModes();
+  Object.keys(TMODE_ZH).filter(k => k !== 'all').forEach(k => { if (mc[k]) box.appendChild(mk(`${TMODE_ZH[k]} ${mc[k]}`, k)); });
+}
+function renderThemes() {
+  const kw = Q.toLowerCase();
+  const list = TH.filter(t => (TMODE === 'all' || t.mode === TMODE) &&
+    (!kw || (t.name + ' ' + (t.desc || '') + ' ' + (t.tags || []).join(' ') + ' ' + (t.variants || []).map(v => v.name).join(' ') + ' ' + t.id).toLowerCase().includes(kw)));
+  grid.innerHTML = '';
+  $('#empty').style.display = list.length ? 'none' : 'block';
+  list.forEach(t => {
+    const el = document.createElement('div');
+    el.className = 'tcard';
+    const pv = t.preview && (t.preview.poster || t.preview.webp);
+    const variants = (t.variants || []).map(v => `<span class="tg">${v.name}</span>`).join('');
+    const tags = (t.tags || []).map(x => `<span class="tg">${x}</span>`).join('');
+    el.innerHTML = `${pv ? `<div class="ttop"><img loading="lazy" src="${pv}" alt=""><span class="imodel">${TMODE_ZH[t.mode] || t.mode}</span></div>` : ''}
+      <div class="tbody">
+        <div class="tname">${t.name}<span class="tmode">${TMODE_ZH[t.mode] || t.mode}</span></div>
+        <div class="tdesc">${t.desc || ''}</div>
+        <div>${tags}${variants}</div>
+        <div class="tid"><code>${t.id}</code><button data-tid="${t.id}">复制 id</button></div>
+        ${(TC[t.mode + ':' + t.id] && TC[t.mode + ':' + t.id].cards.length) ? `<button class="tcards" data-tkey="${t.mode}:${t.id}">看同调的 ${TC[t.mode + ':' + t.id].cards.length} 张形式卡 →</button>` : ''}
+      </div>`;
+    const tl = el.querySelector('[data-tkey]');
+    if (tl) tl.onclick = () => showLinked(tl.dataset.tkey);
+    el.querySelector('[data-tid]').onclick = async (e) => {
+      const v = e.target.dataset.tid;
+      try { await navigator.clipboard.writeText(v); e.target.textContent = '已复制'; }
+      catch { e.target.textContent = '复制失败'; }
+      setTimeout(() => (e.target.textContent = '复制 id'), 1600);
+    };
+    grid.appendChild(el);
+  });
+}
+
+function showLinked(key) {
+  const rec = TC[key];
+  if (!rec || !rec.cards.length) return;
+  LINK = rec.cards.map(c => c.id);
+  LINK_WHY = {};
+  rec.cards.forEach(c => (LINK_WHY[c.id] = c.why || ''));
+  LINK_NAME = rec.name;
+  CAT = 'all'; SRC = 'all';
+  setMode('cases');
+  $('#linkBar').style.display = 'flex';
+  $('#linkText').innerHTML = `画风「<b>${LINK_NAME}</b>」的同调形式卡 · 挑 ${LINK.length} 张 · 卡片上悬停看推荐理由`;
+  renderChips(); render();
+}
+function clearLink() {
+  LINK = null; LINK_WHY = {}; LINK_NAME = '';
+  $('#linkBar').style.display = 'none';
+  render(); renderChips();
+}
+
+function setMode(m) {
+  MODE = m; Q = '';
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
+  document.querySelector('.chips').style.display = '';
+  $('#q').placeholder = m === 'cases' ? '搜索：形式名 / 一句话 / 用途…' : '搜索：标题 / 提示词 / 作者…';
+  if (m === 'cases') { $('#sub').textContent = `形式卡：一段 3–5 秒的代码动画 + 可替换文案，共 ${ALL.length} 张。挑一个形式点开看它怎么动，复制提示词就能用；也可以按画风找同调的形式卡。`; renderChips(); render(); }
+  else if (m === 'themes') {
+    $('#sub').textContent = `整片画风：从 VibeKnow 官方目录拉到的 ${TH.length} 条整片视觉基调（canvas 那几条是逐条写死的美术指导，最适合照着重写形式卡）。点「复制 id」就能拿到 create --theme 要传的值。`;
+    renderThemeChips(); renderThemes();
+  }
+  else {
+    $('#sub').textContent = `灵感参考：${INSP.length} 条 AI 生成的动效片 + 创作者的原始提示词（来自 PennyMuse / Claude Opus 5.5）。按观感筛一遍，看中哪种就回形式卡里找相近的代码形式。`;
+    renderInspChips(); renderInsp();
+  }
+}
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => { LINK = null; LINK_WHY = {}; $('#linkBar').style.display = 'none'; setMode(b.dataset.mode); });
+$('#linkClear').onclick = clearLink;
+
+$('#iClose').onclick = closeInsp;
+$('#iCopy').onclick = async () => {
+  if (!ICUR) return;
+  try { await navigator.clipboard.writeText(ICUR.prompt); $('#iHint').textContent = '已复制'; }
+  catch { $('#iHint').textContent = '复制失败'; }
+  setTimeout(() => ($('#iHint').textContent = ''), 2000);
+};
+
+(async () => {
+  const r = await fetch('cases.json');
+  ALL = await r.json();
+  try { POSTERS = await (await fetch('posters.json')).json(); } catch {}
+  $('#nCases').textContent = ALL.length;
+  $('#q').oninput = e => { Q = e.target.value.trim(); MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp()); };
+  renderChips(); render();
+  setMode('cases');
+  try {
+    FILM = await (await fetch('film.json')).json();
+    if (!Array.isArray(FILM.clips)) FILM.clips = [];
+    if (!FILM.form) FILM.form = null;
+    FILM_OK = true;
+  } catch { FILM = { title: '我的成片', form: null, clips: [] }; }
+  renderTimeline();
+  try {
+    const ri = await fetch('inspiration.json');
+    INSP = await ri.json();
+    $('#nInsp').textContent = INSP.length;
+  } catch (e) { $('#nInsp').textContent = '0'; }
+  try { TC = await (await fetch('theme-cards.json')).json(); } catch { TC = {}; }
+  try {
+    const rt = await (await fetch('vibeknow-themes.json')).json();
+    TH = [];
+    Object.entries(rt.modes || {}).forEach(([m, v]) => (v.themes || []).forEach(t => TH.push(Object.assign({ mode: m }, t))));
+    $('#nThemes').textContent = TH.length;
+  } catch (e) { $('#nThemes').textContent = '0'; }
+  const hash = location.hash.slice(1);
+  if (hash) { const c = ALL.find(x => x.id === hash); if (c) open(c); }
+})();
+</script>
+</body>
+</html>
