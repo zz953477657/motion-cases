@@ -1203,6 +1203,13 @@ $('#iCopy').onclick = async () => {
   } catch (e) { $('#nThemes').textContent = '0'; }
   const hash = location.hash.slice(1);
   if (hash) { const c = ALL.find(x => x.id === hash); if (c) open(c); }
+  // 地址栏里粘新 hash / 前进后退时也能开卡（replaceState 不触发 hashchange，所以不会回环）
+  window.addEventListener('hashchange', () => {
+    const id = location.hash.slice(1);
+    if (!id) { if (CUR) close(); return; }
+    const c = ALL.find(x => x.id === id);
+    if (c && (!CUR || CUR.id !== id)) open(c);
+  });
 })();
 </script>
 </body>
