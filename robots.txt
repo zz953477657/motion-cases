@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zz953477657.github.io/motion-cases/sitemap.xml
