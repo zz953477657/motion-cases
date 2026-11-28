@@ -268,7 +268,7 @@
       </div>
     </div>
     <div class="sec" id="dPromptSec">
-      <h3>提示词 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（两版：直接喂给文生视频，或交给 AI 照着重写这张卡）</span></h3>
+      <h3>提示词 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（两版：直接喂给文生视频，或交给模型照着重写这张卡）</span></h3>
       <div class="pblock">
         <div class="phead"><span>① 给文生视频</span><button class="ghost" data-pcopy="visual" style="padding:2px 8px;font-size:11px">复制</button></div>
         <p class="ptext" id="dPromptVisual"></p>
@@ -280,7 +280,7 @@
     </div>
     <div class="sec" id="dNoteSec" style="display:none">
       <h3>这一拍要说什么 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（一句话；存进剪辑单，导出工程里会写成注释）</span></h3>
-      <textarea id="dNote" rows="2" placeholder="例如：logo 从墨线里长出来，停半拍，再压出品牌名"></textarea>
+      <textarea id="dNote" rows="2" placeholder="例如：标志从墨线里长出来，停半拍，再压出品牌名"></textarea>
       <div class="takesec" id="dTakeSec" style="display:none">
         <div class="tkrow">
           <span class="tklabel">文案段</span>
@@ -347,14 +347,14 @@ let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {};
 let IO = null;
 let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
 const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解','lineart-animation':'墨线动画'};
-const SRC_BADGE = {'shotcraft':'SHOTCRAFT','remotion-official':'REMOTION','penny-inspired':'INSPIRED','remocn':'REMOCN','fy-code-animation':'FY','vibeknow-theme':'VK','vibeknow-image':'VB','lineart-animation':'LA'};
+const SRC_BADGE = {'shotcraft':'精选','remotion-official':'官方','penny-inspired':'灵感','remocn':'开源','fy-code-animation':'背景','vibeknow-theme':'画风','vibeknow-image':'图解','lineart-animation':'墨线'};
 const SRC_META = {'shotcraft':'代码生成 · shotcraft','remotion-official':'官方效果包 · Remotion','penny-inspired':'灵感实现 · 照着参考片写的代码','remocn':'Remocn 开源库 · MIT（转场为直接移植，其余按机制重写）','fy-code-animation':'fy 代码样例 · MIT（程序化背景）','vibeknow-theme':'VibeKnow 画风 · 照着官方美术方向重写','vibeknow-image':'VibeKnow 图解 · 照着官方图解版式重写','lineart-animation':'墨线动画 · 移植自 line-art-animation（MIT），步态/弹簧求解器原样复用'};
 
 const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t == null ? '' : t).replace(/[&<>"]/g, (m) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const grid = $('#grid');
 
-const secOf = (c) => (c.durationInFrames / c.fps).toFixed(1) + 's';
+const secOf = (c) => (c.durationInFrames / c.fps).toFixed(1) + ' 秒';
 
 function chip(text, key) {
   const b = document.createElement('button');
@@ -451,7 +451,7 @@ function open(c, clipIdx) {
   }
   $('#veil').classList.add('on'); $('#drawer').classList.add('on');
   $('#dTitle').textContent = c.name;
-  $('#dMeta').textContent = `${CAT_ZH[c.category] || c.category} · ${secOf(c)} · ${c.width}×${c.height} · ${SRC_META[c.source] || '代码生成 · shotcraft'}` + (c.energy ? ` · ${c.energy}` : '');
+  $('#dMeta').textContent = `${CAT_ZH[c.category] || c.category} · ${secOf(c)} · ${c.width}×${c.height} · ${SRC_META[c.source] || '代码生成 · 精选'}` + (c.energy ? ` · ${c.energy}` : '');
   const v = $('#dVideo'); v.src = `media/${c.id}.mp4`; v.play().catch(()=>{});
   $('#dSummary').textContent = c.summary || '';
   $('#dRecipe').textContent = c.recipe || '（这张卡的配方没抽到，直接看源码）';
@@ -480,10 +480,10 @@ function open(c, clipIdx) {
   const slots = $('#dSlots'); slots.innerHTML = '';
   const bw = document.createElement('div');
   bw.className = 'field';
-  bw.innerHTML = `<label class="field">品牌名 <span>（替换全片的 logo 文字 / 标题 / 落款，全线生效）</span></label>
+  bw.innerHTML = `<label class="field">品牌名 <span>（替换全片的标志文字 / 标题 / 落款，全线生效）</span></label>
     <input data-key="__brand" placeholder="例如：拾光 / Acme" value="" />`;
   slots.appendChild(bw);
-  if (!(c.brandSafe === false)) bw.querySelector('span').textContent = '（替换全片的 logo 文字 / 标题 / 落款，全线生效）';
+  if (!(c.brandSafe === false)) bw.querySelector('span').textContent = '（替换全片的标志文字 / 标题 / 落款，全线生效）';
   (c.slots || []).forEach(s => {
     const w = document.createElement('div');
     w.className = 'field';
@@ -1059,7 +1059,7 @@ function renderThemes() {
       const v = e.target.dataset.tid;
       try { await navigator.clipboard.writeText(v); e.target.textContent = '已复制'; }
       catch { e.target.textContent = '复制失败'; }
-      setTimeout(() => (e.target.textContent = '复制 id'), 1600);
+      setTimeout(() => (e.target.textContent = '复制标识'), 1600);
     };
     grid.appendChild(el);
   });
@@ -1095,7 +1095,7 @@ function setMode(m) {
     renderThemeChips(); renderThemes();
   }
   else {
-    $('#sub').textContent = `灵感参考：${INSP.length} 条 AI 生成的动效片 + 创作者的原始提示词（来自 PennyMuse / Claude Opus 5.5）。按观感筛一遍，看中哪种就回形式卡里找相近的代码形式。`;
+    $('#sub').textContent = `灵感参考：${INSP.length} 条由模型生成的动效片 + 创作者的原始提示词（来自 PennyMuse / Claude Opus 5.5）。按观感筛一遍，看中哪种就回形式卡里找相近的代码形式。`;
     renderInspChips(); renderInsp();
   }
 }
