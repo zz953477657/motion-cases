@@ -1,0 +1,609 @@
+{
+ "rm-spotlight": {
+  "group": "暗场聚光",
+  "siblings": [
+   {
+    "id": "corner-spotlight-reveal",
+    "name": "角落聚光 · 匀速显影"
+   },
+   {
+    "id": "spotlight-sweep",
+    "name": "聚光扫字 · 光到即亮"
+   },
+   {
+    "id": "slide-spotlight-pan",
+    "name": "贴边泛光 · 横摇渗入"
+   },
+   {
+    "id": "glow-wake-sleep-panel",
+    "name": "醒睡扫过 · 光到即亮"
+   }
+  ]
+ },
+ "corner-spotlight-reveal": {
+  "group": "暗场聚光",
+  "siblings": [
+   {
+    "id": "rm-spotlight",
+    "name": "聚光灯 · 光斑落定"
+   },
+   {
+    "id": "spotlight-sweep",
+    "name": "聚光扫字 · 光到即亮"
+   },
+   {
+    "id": "slide-spotlight-pan",
+    "name": "贴边泛光 · 横摇渗入"
+   },
+   {
+    "id": "glow-wake-sleep-panel",
+    "name": "醒睡扫过 · 光到即亮"
+   }
+  ]
+ },
+ "spotlight-sweep": {
+  "group": "暗场聚光",
+  "siblings": [
+   {
+    "id": "rm-spotlight",
+    "name": "聚光灯 · 光斑落定"
+   },
+   {
+    "id": "corner-spotlight-reveal",
+    "name": "角落聚光 · 匀速显影"
+   },
+   {
+    "id": "slide-spotlight-pan",
+    "name": "贴边泛光 · 横摇渗入"
+   },
+   {
+    "id": "glow-wake-sleep-panel",
+    "name": "醒睡扫过 · 光到即亮"
+   }
+  ]
+ },
+ "slide-spotlight-pan": {
+  "group": "暗场聚光",
+  "siblings": [
+   {
+    "id": "rm-spotlight",
+    "name": "聚光灯 · 光斑落定"
+   },
+   {
+    "id": "corner-spotlight-reveal",
+    "name": "角落聚光 · 匀速显影"
+   },
+   {
+    "id": "spotlight-sweep",
+    "name": "聚光扫字 · 光到即亮"
+   },
+   {
+    "id": "glow-wake-sleep-panel",
+    "name": "醒睡扫过 · 光到即亮"
+   }
+  ]
+ },
+ "glow-wake-sleep-panel": {
+  "group": "暗场聚光",
+  "siblings": [
+   {
+    "id": "rm-spotlight",
+    "name": "聚光灯 · 光斑落定"
+   },
+   {
+    "id": "corner-spotlight-reveal",
+    "name": "角落聚光 · 匀速显影"
+   },
+   {
+    "id": "spotlight-sweep",
+    "name": "聚光扫字 · 光到即亮"
+   },
+   {
+    "id": "slide-spotlight-pan",
+    "name": "贴边泛光 · 横摇渗入"
+   }
+  ]
+ },
+ "impact-burst-kit": {
+  "group": "砸入冲击",
+  "siblings": [
+   {
+    "id": "score-slam",
+    "name": "比分砸落 · 数字钉进画面"
+   },
+   {
+    "id": "kanada-perspective-snap",
+    "name": "金田透视 · 急停定格"
+   },
+   {
+    "id": "anime-impact",
+    "name": "动漫打击帧 · 负片集中线"
+   }
+  ]
+ },
+ "score-slam": {
+  "group": "砸入冲击",
+  "siblings": [
+   {
+    "id": "impact-burst-kit",
+    "name": "落点冲击 · 波及邻卡"
+   },
+   {
+    "id": "kanada-perspective-snap",
+    "name": "金田透视 · 急停定格"
+   },
+   {
+    "id": "anime-impact",
+    "name": "动漫打击帧 · 负片集中线"
+   }
+  ]
+ },
+ "kanada-perspective-snap": {
+  "group": "砸入冲击",
+  "siblings": [
+   {
+    "id": "impact-burst-kit",
+    "name": "落点冲击 · 波及邻卡"
+   },
+   {
+    "id": "score-slam",
+    "name": "比分砸落 · 数字钉进画面"
+   },
+   {
+    "id": "anime-impact",
+    "name": "动漫打击帧 · 负片集中线"
+   }
+  ]
+ },
+ "anime-impact": {
+  "group": "砸入冲击",
+  "siblings": [
+   {
+    "id": "impact-burst-kit",
+    "name": "落点冲击 · 波及邻卡"
+   },
+   {
+    "id": "score-slam",
+    "name": "比分砸落 · 数字钉进画面"
+   },
+   {
+    "id": "kanada-perspective-snap",
+    "name": "金田透视 · 急停定格"
+   }
+  ]
+ },
+ "fx-rough-annotate": {
+  "group": "手绘圈注",
+  "siblings": [
+   {
+    "id": "path-draw-annotate",
+    "name": "手绘圈注 · 描路径"
+   },
+   {
+    "id": "draw-svg-trace",
+    "name": "描边生长圈注"
+   },
+   {
+    "id": "scanline-annotate-focus",
+    "name": "一条扫描线自上而下匀速掠过已存在的页面"
+   }
+  ]
+ },
+ "path-draw-annotate": {
+  "group": "手绘圈注",
+  "siblings": [
+   {
+    "id": "fx-rough-annotate",
+    "name": "手绘圈注 · 当面划线"
+   },
+   {
+    "id": "draw-svg-trace",
+    "name": "描边生长圈注"
+   },
+   {
+    "id": "scanline-annotate-focus",
+    "name": "一条扫描线自上而下匀速掠过已存在的页面"
+   }
+  ]
+ },
+ "draw-svg-trace": {
+  "group": "手绘圈注",
+  "siblings": [
+   {
+    "id": "fx-rough-annotate",
+    "name": "手绘圈注 · 当面划线"
+   },
+   {
+    "id": "path-draw-annotate",
+    "name": "手绘圈注 · 描路径"
+   },
+   {
+    "id": "scanline-annotate-focus",
+    "name": "一条扫描线自上而下匀速掠过已存在的页面"
+   }
+  ]
+ },
+ "scanline-annotate-focus": {
+  "group": "手绘圈注",
+  "siblings": [
+   {
+    "id": "fx-rough-annotate",
+    "name": "手绘圈注 · 当面划线"
+   },
+   {
+    "id": "path-draw-annotate",
+    "name": "手绘圈注 · 描路径"
+   },
+   {
+    "id": "draw-svg-trace",
+    "name": "描边生长圈注"
+   }
+  ]
+ },
+ "rm-focus-blur-resolve": {
+  "group": "模糊对焦",
+  "siblings": [
+   {
+    "id": "rm-soft-blur-in",
+    "name": "模糊转实 · 字母级"
+   },
+   {
+    "id": "blur-slide",
+    "name": "模糊滑入 · 逐级对焦"
+   }
+  ]
+ },
+ "rm-soft-blur-in": {
+  "group": "模糊对焦",
+  "siblings": [
+   {
+    "id": "rm-focus-blur-resolve",
+    "name": "失焦到清晰 · 一句话坐实"
+   },
+   {
+    "id": "blur-slide",
+    "name": "模糊滑入 · 逐级对焦"
+   }
+  ]
+ },
+ "blur-slide": {
+  "group": "模糊对焦",
+  "siblings": [
+   {
+    "id": "rm-focus-blur-resolve",
+    "name": "失焦到清晰 · 一句话坐实"
+   },
+   {
+    "id": "rm-soft-blur-in",
+    "name": "模糊转实 · 字母级"
+   }
+  ]
+ },
+ "rm-per-character-rise": {
+  "group": "逐字升起",
+  "siblings": [
+   {
+    "id": "rm-bottom-up-letters",
+    "name": "逐字上浮 · 字母级"
+   },
+   {
+    "id": "rm-staggered-fade-up",
+    "name": "错峰上浮 · 整句"
+   }
+  ]
+ },
+ "rm-bottom-up-letters": {
+  "group": "逐字升起",
+  "siblings": [
+   {
+    "id": "rm-per-character-rise",
+    "name": "逐字升起"
+   },
+   {
+    "id": "rm-staggered-fade-up",
+    "name": "错峰上浮 · 整句"
+   }
+  ]
+ },
+ "rm-staggered-fade-up": {
+  "group": "逐字升起",
+  "siblings": [
+   {
+    "id": "rm-per-character-rise",
+    "name": "逐字升起"
+   },
+   {
+    "id": "rm-bottom-up-letters",
+    "name": "逐字上浮 · 字母级"
+   }
+  ]
+ },
+ "outline-word-fill": {
+  "group": "描边填充",
+  "siblings": [
+   {
+    "id": "rm-outline-fill-track-text",
+    "name": "描边填充 · 巨字走轨道"
+   }
+  ]
+ },
+ "rm-outline-fill-track-text": {
+  "group": "描边填充",
+  "siblings": [
+   {
+    "id": "outline-word-fill",
+    "name": "描边字 · 实心填入"
+   }
+  ]
+ },
+ "rc-kerning-snap": {
+  "group": "字距收紧",
+  "siblings": [
+   {
+    "id": "rm-tracking-in",
+    "name": "字距收紧入场"
+   }
+  ]
+ },
+ "rm-tracking-in": {
+  "group": "字距收紧",
+  "siblings": [
+   {
+    "id": "rc-kerning-snap",
+    "name": "字距收紧 · 一个个归位"
+   }
+  ]
+ },
+ "marker-underline-title": {
+  "group": "马克笔强调",
+  "siblings": [
+   {
+    "id": "rm-marker-highlight",
+    "name": "马克笔划重点 · 句中换色"
+   }
+  ]
+ },
+ "rm-marker-highlight": {
+  "group": "马克笔强调",
+  "siblings": [
+   {
+    "id": "marker-underline-title",
+    "name": "马克笔 · 划线强调"
+   }
+  ]
+ },
+ "fy-flow-field": {
+  "group": "流场",
+  "siblings": [
+   {
+    "id": "rm-flow-field",
+    "name": "流场 · 粒子成纹"
+   }
+  ]
+ },
+ "rm-flow-field": {
+  "group": "流场",
+  "siblings": [
+   {
+    "id": "fy-flow-field",
+    "name": "流场 · 线在噪声里漂"
+   }
+  ]
+ },
+ "vk-aura-mist": {
+  "group": "弥散渐变",
+  "siblings": [
+   {
+    "id": "vk-gradient",
+    "name": "弥散渐变 · 玻璃呼吸"
+   }
+  ]
+ },
+ "vk-gradient": {
+  "group": "弥散渐变",
+  "siblings": [
+   {
+    "id": "vk-aura-mist",
+    "name": "弥散渐变 · 色团流动"
+   }
+  ]
+ },
+ "neon-frame-forerun": {
+  "group": "霓虹框",
+  "siblings": [
+   {
+    "id": "neon-frame-orbit-drop",
+    "name": "霓虹框先行描框后"
+   }
+  ]
+ },
+ "neon-frame-orbit-drop": {
+  "group": "霓虹框",
+  "siblings": [
+   {
+    "id": "neon-frame-forerun",
+    "name": "强透视直角霓虹框自左缘两头奔画先行成型"
+   }
+  ]
+ },
+ "theme-sweep-toggle": {
+  "group": "主题切换",
+  "siblings": [
+   {
+    "id": "palette-theme-ripple",
+    "name": "涟漪换肤 · 面板收成一个点"
+   }
+  ]
+ },
+ "palette-theme-ripple": {
+  "group": "主题切换",
+  "siblings": [
+   {
+    "id": "theme-sweep-toggle",
+    "name": "斜向扫场 · 扫过处就地换肤"
+   }
+  ]
+ },
+ "diagram-cascade": {
+  "group": "内容上画布",
+  "siblings": [
+   {
+    "id": "panel-to-canvas",
+    "name": "行倒卡 · 表格行飞成画布卡"
+   }
+  ]
+ },
+ "panel-to-canvas": {
+  "group": "内容上画布",
+  "siblings": [
+   {
+    "id": "diagram-cascade",
+    "name": "级联生成树 · 节点逐层弹出"
+   }
+  ]
+ },
+ "flyline-arc": {
+  "group": "暗场光斑飞线",
+  "siblings": [
+   {
+    "id": "orb-flyline-relay",
+    "name": "光斑飞线共振 · 同帧接棒"
+   },
+   {
+    "id": "glow-orb-ambient",
+    "name": "光斑底噪 · 呼吸的暗场"
+   }
+  ]
+ },
+ "orb-flyline-relay": {
+  "group": "暗场光斑飞线",
+  "siblings": [
+   {
+    "id": "flyline-arc",
+    "name": "飞线弧 · 点与点连线"
+   },
+   {
+    "id": "glow-orb-ambient",
+    "name": "光斑底噪 · 呼吸的暗场"
+   }
+  ]
+ },
+ "glow-orb-ambient": {
+  "group": "暗场光斑飞线",
+  "siblings": [
+   {
+    "id": "flyline-arc",
+    "name": "飞线弧 · 点与点连线"
+   },
+   {
+    "id": "orb-flyline-relay",
+    "name": "光斑飞线共振 · 同帧接棒"
+   }
+  ]
+ },
+ "drift-assembly": {
+  "group": "文字喷装",
+  "siblings": [
+   {
+    "id": "split-text-stagger",
+    "name": "逐字裂升 · 错峰成句"
+   },
+   {
+    "id": "text-on-path",
+    "name": "沿路径流入 · 文字跟线走"
+   }
+  ]
+ },
+ "split-text-stagger": {
+  "group": "文字喷装",
+  "siblings": [
+   {
+    "id": "drift-assembly",
+    "name": "字母漂移 · 合拢成词"
+   },
+   {
+    "id": "text-on-path",
+    "name": "沿路径流入 · 文字跟线走"
+   }
+  ]
+ },
+ "text-on-path": {
+  "group": "文字喷装",
+  "siblings": [
+   {
+    "id": "drift-assembly",
+    "name": "字母漂移 · 合拢成词"
+   },
+   {
+    "id": "split-text-stagger",
+    "name": "逐字裂升 · 错峰成句"
+   }
+  ]
+ },
+ "card-stack": {
+  "group": "卡片堆叠",
+  "siblings": [
+   {
+    "id": "research-card-stack-scroll",
+    "name": "深色论文卡每 12 帧一张沿右下轴线飞入中心"
+   },
+   {
+    "id": "rm-accordion-unfold",
+    "name": "手风琴展开 · 折页打开"
+   }
+  ]
+ },
+ "research-card-stack-scroll": {
+  "group": "卡片堆叠",
+  "siblings": [
+   {
+    "id": "card-stack",
+    "name": "一组模板卡（demo 9 张）从屏幕下方逐张"
+   },
+   {
+    "id": "rm-accordion-unfold",
+    "name": "手风琴展开 · 折页打开"
+   }
+  ]
+ },
+ "rm-accordion-unfold": {
+  "group": "卡片堆叠",
+  "siblings": [
+   {
+    "id": "card-stack",
+    "name": "一组模板卡（demo 9 张）从屏幕下方逐张"
+   },
+   {
+    "id": "research-card-stack-scroll",
+    "name": "深色论文卡每 12 帧一张沿右下轴线飞入中心"
+   }
+  ]
+ },
+ "rm-search-reveal": {
+  "group": "搜索揭示",
+  "siblings": [
+   {
+    "id": "rm-simulated-cursor",
+    "name": "模拟光标 · 走位点击"
+   }
+  ]
+ },
+ "rm-simulated-cursor": {
+  "group": "光标",
+  "siblings": [
+   {
+    "id": "rm-cursor-gravity",
+    "name": "光标引力 · 文字被吸引"
+   }
+  ]
+ },
+ "rm-cursor-gravity": {
+  "group": "光标",
+  "siblings": [
+   {
+    "id": "rm-simulated-cursor",
+    "name": "模拟光标 · 走位点击"
+   }
+  ]
+ }
+}

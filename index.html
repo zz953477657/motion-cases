@@ -68,6 +68,10 @@
   .sec h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 9px;font-weight:600}
   .sec p{margin:0 0 8px;font-size:13.5px;color:#cfcfd8;line-height:1.6}
   .slots{display:grid;gap:10px}
+  .dupes{display:flex;flex-wrap:wrap;gap:8px}
+  .dupes button{font:inherit;font-size:12.5px;padding:7px 11px;border-radius:9px;cursor:pointer;
+    background:rgba(214,180,90,.08);border:1px solid rgba(214,180,90,.3);color:#e4d6ae;text-align:left;max-width:100%}
+  .dupes button:hover{background:rgba(214,180,90,.16);border-color:rgba(214,180,90,.55)}
   label.field{display:block;font-size:12.5px;color:var(--muted);margin-bottom:4px}
   label.field span{color:#5c5c68}
   .field input{width:100%;background:#0a0a0d;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:9px 11px;font-size:13.5px;outline:none}
@@ -250,6 +254,10 @@
     <video class="preview" id="dVideo" muted loop playsinline controls></video>
     <div class="sec"><h3>这个形式在做什么</h3><p id="dSummary"></p></div>
     <div class="sec"><h3>适合用在</h3><p id="dUse"></p></div>
+    <div class="sec" id="dDupSec" style="display:none">
+      <h3>同机制的变体 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（同一件事的其他做法，挑一张就够）</span></h3>
+      <div class="dupes" id="dDupes"></div>
+    </div>
     <div class="sec" id="dRecipeSec">
       <h3>这套动作的配方 <button class="ghost" id="dCopyRecipe" style="margin-left:8px;padding:3px 9px;font-size:11.5px">复制</button></h3>
       <p id="dRecipe" style="white-space:pre-wrap;color:#b9b9c4;font-size:13px"></p>
@@ -334,8 +342,8 @@
 </aside>
 
 <script>
-const CAT_ZH = {opening:'开场与品牌',typography:'文字与字卡','ui-entrance':'界面登场',camera:'运镜与空间',data:'数据与指标',interaction:'交互演示',transition:'转场',rhythm:'节奏与蒙太奇',effects:'光效与强调',outro:'收尾'};
-let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null;
+const CAT_ZH = {opening:'开场与收尾',typography:'文字与字卡',ui:'界面与交互',camera:'运镜与空间',data:'数据与指标',transition:'转场与节奏',effects:'光效与效果'};
+let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {};
 let IO = null;
 let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
 const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解','lineart-animation':'墨线动画'};
@@ -453,6 +461,18 @@ function open(c, clipIdx) {
   $('#dPromptVisual').textContent = pr.visual || '（这张卡还没写提示词）';
   $('#dPromptCode').textContent = pr.code || '';
   $('#dUse').textContent = c.use || '（未标注）';
+  const dupSec = $('#dDupSec'), dupBox = $('#dDupes');
+  const du = DUPES[c.id];
+  if (du && (du.siblings || []).length) {
+    dupBox.innerHTML = '';
+    dupSec.style.display = '';
+    (du.siblings || []).forEach(sb => {
+      const b = document.createElement('button');
+      b.textContent = '↗ ' + sb.name;
+      b.onclick = () => { const t = ALL.find(x => x.id === sb.id); if (t) open(t); };
+      dupBox.appendChild(b);
+    });
+  } else { dupSec.style.display = 'none'; }
   const refBox = $('#dRef');
   if (c.ref) { refBox.style.display = ''; refBox.href = c.ref; }
   else { refBox.style.display = 'none'; }
@@ -1111,6 +1131,7 @@ $('#iCopy').onclick = async () => {
     $('#nInsp').textContent = INSP.length;
   } catch (e) { $('#nInsp').textContent = '0'; }
   try { TC = await (await fetch('theme-cards.json')).json(); } catch { TC = {}; }
+  try { DUPES = await (await fetch('dupes.json')).json(); } catch { DUPES = {}; }
   try {
     const rt = await (await fetch('vibeknow-themes.json')).json();
     TH = [];
