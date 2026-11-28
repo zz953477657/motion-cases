@@ -190,6 +190,17 @@
   .tcard .tid code{font-family:ui-monospace,Menlo,monospace;color:#c8a267}
   .tcard .tid button{background:none;border:1px solid var(--line);color:#b9b4c4;border-radius:5px;padding:1px 7px;font-size:10.5px;cursor:pointer}
   .tcard .tid button:hover{color:#fff;border-color:#5a5a66}
+  /* 任务入口 */
+  .quests{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+  .quests button{background:rgba(255,255,255,.03);border:1px solid var(--line);color:#c9c6d2;border-radius:9px;padding:8px 14px;font-size:13px;cursor:pointer;font-family:inherit;transition:border-color .15s,color .15s}
+  .quests button:hover{color:#fff;border-color:#5a5a66}
+  .quests button.on{border-color:#c8a267;color:#e6c169;background:rgba(200,162,103,.08)}
+  /* 跨页签搜索提示 */
+  .xsearch{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 8px;font-size:12.5px;color:var(--muted)}
+  .xsearch button{background:none;border:1px solid var(--line);color:#c8a267;border-radius:6px;padding:2px 9px;font-size:12px;cursor:pointer;font-family:inherit}
+  .xsearch button:hover{border-color:#c8a267}
+  /* 灵感卡角标 */
+  .icard .ibadge{position:absolute;left:8px;top:8px;z-index:2;background:rgba(10,10,14,.78);border:1px solid rgba(255,255,255,.14);color:#cfcbd8;border-radius:5px;padding:1px 6px;font-size:10.5px;letter-spacing:.02em}
 </style>
 
 <meta name="description" content="355 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
@@ -224,10 +235,17 @@
     <button class="tab" data-mode="insp">灵感参考 <b id="nInsp">0</b></button>
     <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
   </div>
+  <div class="quests" id="quests">
+    <button data-q="opening">我要一个开场</button>
+    <button data-q="data">我要一张数据图</button>
+    <button data-q="transition">我要一段转场</button>
+    <button data-q="themes">我要整片调子</button>
+  </div>
   <div class="bar">
     <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
     <div class="linkbar" id="linkBar" style="display:none"><span id="linkText"></span><button id="linkClear">看全部形式卡</button></div>
     <div class="chips" id="chips"></div>
+    <div class="xsearch" id="xsearch" style="display:none"></div>
   </div>
 </header>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" style="display:none">没有匹配的卡片</div></main>
@@ -435,6 +453,8 @@ function render() {
   if (LINK) list = list.slice().sort((a, b) => LINK.indexOf(a.id) - LINK.indexOf(b.id));
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
+  renderXSearch();
+  document.querySelectorAll('#quests button').forEach(b => b.classList.toggle('on', b.dataset.q === CAT));
   list.forEach(c => {
     const el = document.createElement('div');
     el.className = 'card';
@@ -1032,10 +1052,12 @@ function renderInsp() {
     (!Q || (x.title + x.alt + x.model + x.prompt + (x.tags || []).join(' ')).toLowerCase().includes(Q.toLowerCase())));
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
+  renderXSearch();
   list.forEach(x => {
     const el = document.createElement('div');
     el.className = 'icard';
     el.innerHTML = `<div class="itop"><img loading="lazy" src="${x.img}" alt="">
+        <span class="ibadge">整片参考 · 无样片</span>
         <span class="imodel">${esc(x.model)}</span></div>
       <div class="iname">${esc(x.title || x.alt)}</div>
       <div class="icreat">${(x.tags || []).map(t => `<span class="tg">${esc(t)}</span>`).join('')} ${esc(x.creator)}</div>`;
@@ -1048,7 +1070,7 @@ function openInsp(x) {
   ICUR = x;
   $('#veil').classList.add('on'); $('#inspDrawer').classList.add('on');
   $('#iTitle').textContent = x.title || x.alt;
-  $('#iMeta').textContent = `${(x.tags || []).join(' / ')} · ${x.model} · ${x.creator}`;
+  $('#iMeta').textContent = `整片参考（站内无样片，只有封面与提示词） · ${(x.tags || []).join(' / ')} · ${x.model} · ${x.creator}`;
   $('#iImg').src = x.img; $('#iImg').alt = x.alt || '';
   $('#iAlt').textContent = x.alt || '';
   $('#iPrompt').textContent = x.prompt;
@@ -1102,6 +1124,8 @@ function renderThemes() {
     (!kw || (t.name + ' ' + (t.desc || '') + ' ' + (t.tags || []).join(' ') + ' ' + (t.variants || []).map(v => v.name).join(' ') + ' ' + t.id).toLowerCase().includes(kw)));
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
+  renderXSearch();
+  document.querySelectorAll('#quests button').forEach(b => b.classList.toggle('on', b.dataset.q === 'themes'));
   list.forEach(t => {
     const el = document.createElement('div');
     el.className = 'tcard';
@@ -1147,23 +1171,53 @@ function clearLink() {
   render(); renderChips();
 }
 
+function matchCases(q) { const s = q.toLowerCase(); return ALL.filter(c => ((c.name + ' ' + c.summary + ' ' + (c.use || '') + ' ' + c.id).toLowerCase().includes(s))); }
+function matchInsp(q) { const s = q.toLowerCase(); return INSP.filter(x => ((x.title + ' ' + (x.alt || '') + ' ' + (x.model || '') + ' ' + (x.prompt || '') + ' ' + (x.tags || []).join(' ')).toLowerCase().includes(s))); }
+function matchThemes(q) { const s = q.toLowerCase(); return TH.filter(t => ((t.name + ' ' + (t.desc || '') + ' ' + t.id + ' ' + (t.tags || []).join(' ')).toLowerCase().includes(s))); }
+function renderXSearch() {
+  const box = $('#xsearch');
+  if (!Q) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  const parts = [];
+  if (MODE !== 'cases') { const n = matchCases(Q).length; if (n) parts.push(`<button data-x="cases">形式卡里还有 ${n} 条 →</button>`); }
+  if (MODE !== 'insp') { const n = matchInsp(Q).length; if (n) parts.push(`<button data-x="insp">灵感里还有 ${n} 条 →</button>`); }
+  if (MODE !== 'themes') { const n = matchThemes(Q).length; if (n) parts.push(`<button data-x="themes">画风里还有 ${n} 条 →</button>`); }
+  if (!parts.length) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  box.innerHTML = `<span>「${esc(Q)}」在其他页签：</span>` + parts.join('');
+  box.style.display = '';
+  box.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const q = Q;
+    setMode(b.dataset.x);
+    Q = q; $('#q').value = q;
+    MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp());
+    renderXSearch();
+  });
+}
+function quest(kind) {
+  LINK = null; LINK_WHY = {}; $('#linkBar').style.display = 'none';
+  if (kind === 'themes') { setMode('themes'); return; }
+  setMode('cases');
+  CAT = kind; FAVONLY = false; SRC = 'all';
+  renderChips(); render();
+}
 function setMode(m) {
-  MODE = m; Q = '';
+  MODE = m; Q = ''; $('#q').value = '';
+  $('#quests').style.display = m === 'cases' ? '' : 'none';
   document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
   document.querySelector('.chips').style.display = '';
   $('#q').placeholder = m === 'cases' ? '搜索：形式名 / 一句话 / 用途…' : '搜索：标题 / 提示词 / 作者…';
-  if (m === 'cases') { $('#sub').textContent = `形式卡：一段 3–5 秒的代码动画 + 可替换文案，共 ${ALL.length} 张。挑一个形式点开看它怎么动，复制提示词就能用；也可以按画风找同调的形式卡。`; renderChips(); render(); }
+  if (m === 'cases') { $('#sub').textContent = `形式卡：一段 3–5 秒的代码动画 + 可替换文案，共 ${ALL.length} 张。一张卡就是一个动作，复制提示词就能用；想定整片调子去「整片画风」，想看别人怎么组织去「灵感参考」。`; renderChips(); render(); }
   else if (m === 'themes') {
-    $('#sub').textContent = `整片画风：从 VibeKnow 官方目录拉到的 ${TH.length} 条整片视觉基调（canvas 那几条是逐条写死的美术指导，最适合照着重写形式卡）。点「复制 id」就能拿到 create --theme 要传的值。`;
+    $('#sub').textContent = `整片画风：从 VibeKnow 官方目录拉到的 ${TH.length} 条整片视觉基调。它不是内容，是筛选器 —— 点「看同调的形式卡」就能拿到这个调子下的具体做法；canvas 那几条是逐条写死的美术指导，最适合照着重写。`;
     renderThemeChips(); renderThemes();
   }
   else {
-    $('#sub').textContent = `灵感参考：${INSP.length} 条由模型生成的动效片 + 创作者的原始提示词（来自 PennyMuse / Claude Opus 5.5）。按观感筛一遍，看中哪种就回形式卡里找相近的代码形式。`;
+    $('#sub').textContent = `灵感参考：${INSP.length} 件别人的整片成品（来自 PennyMuse / Claude Opus 5.5），站内只有封面与创作者的原始提示词，没有样片。用来找方向，不能直接照抄；看中哪种观感，回形式卡里找相近的动作。`;
     renderInspChips(); renderInsp();
   }
 }
 document.querySelectorAll('.tab').forEach(b => b.onclick = () => { LINK = null; LINK_WHY = {}; $('#linkBar').style.display = 'none'; setMode(b.dataset.mode); });
 $('#linkClear').onclick = clearLink;
+document.querySelectorAll('#quests button').forEach(b => b.onclick = () => quest(b.dataset.q));
 
 $('#iClose').onclick = closeInsp;
 $('#iCopy').onclick = async () => {
