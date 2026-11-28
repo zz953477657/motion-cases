@@ -399,11 +399,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "这一秒，只往前看"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "ANIME · SPEED LINE · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -472,11 +467,6 @@
     "key": "t2",
     "label": "副文案",
     "original": "星星落进城堡的窗"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "FAIRYTALE · 童话梦幻 · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -511,11 +501,6 @@
     "key": "t2",
     "label": "副文案",
     "original": "暖色把日子晒软了"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "FLATHEAL · 暖心扁平 · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -550,11 +535,6 @@
     "key": "t2",
     "label": "页码",
     "original": "07 · 连环画"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "LIANHUANHUA · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -589,11 +569,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "从海岸线出发，沿着虚线走到下一座城"
-   },
-   {
-    "key": "t3",
-    "label": "品牌位",
-    "original": "你的品牌 · HAND-DRAWN MAP"
    }
   ],
   "source": "vibeknow-theme",
@@ -696,11 +671,6 @@
     "key": "t2",
     "label": "拟声词块",
     "original": "BAM!"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "USCARTOON · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3321,11 +3291,6 @@
     "key": "t2",
     "label": "英文副标",
     "original": "THE GILDED AGE"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "ART DECO · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3360,11 +3325,6 @@
     "key": "t2",
     "label": "副句",
     "original": "新艺术从不画直线"
-   },
-   {
-    "key": "brand",
-    "label": "品牌行",
-    "original": "ART NOUVEAU · WHIPLASH LINE · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3433,11 +3393,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "每一道叶脉都有自己的走法"
-   },
-   {
-    "key": "t3",
-    "label": "品牌行",
-    "original": "BOTANICAL PLATE · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3472,11 +3427,6 @@
     "key": "t2",
     "label": "祝福条",
     "original": "今天也要开心呀"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "CHIBI · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3511,11 +3461,6 @@
     "key": "t2",
     "label": "长条标语",
     "original": "边角料也有话说"
-   },
-   {
-    "key": "brand",
-    "label": "品牌行",
-    "original": "你的品牌 · 撕纸拼贴"
    }
   ],
   "source": "vibeknow-theme",
@@ -3550,11 +3495,6 @@
     "key": "t2",
     "label": "副文案",
     "original": "蜡笔 · 手写笔记"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "CRAYON · 蜡笔手绘 · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3589,11 +3529,6 @@
     "key": "t2",
     "label": "副标题/旁注",
     "original": "小事也值得被圈起来"
-   },
-   {
-    "key": "t3",
-    "label": "品牌行",
-    "original": "DOODLE NOTEBOOK · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3628,11 +3563,6 @@
     "key": "t2",
     "label": "副标/一句叮嘱",
     "original": "趁热吃，别等凉了"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "FOOD ILLUSTRATION · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3667,11 +3597,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "云慢慢走，风慢慢吹"
-   },
-   {
-    "key": "t3",
-    "label": "品牌行",
-    "original": "GHIBLI · SLOW SUMMER · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3740,11 +3665,6 @@
     "key": "t2",
     "label": "副句",
     "original": "颗粒是颜色呼吸的痕迹"
-   },
-   {
-    "key": "brand",
-    "label": "品牌行",
-    "original": "你的品牌 · GRAINY FLAT"
    }
   ],
   "source": "vibeknow-theme",
@@ -3779,11 +3699,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "东方色，撞上街头风"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "GUOCHAO · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3847,11 +3762,6 @@
     "key": "t2",
     "label": "副文案",
     "original": "画一个太阳，就有一个晴天"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "KIDSBOOK · 儿童绘本 · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -3959,11 +3869,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "留白不是空，是让呼吸有地方"
-   },
-   {
-    "key": "t3",
-    "label": "品牌位",
-    "original": "你的品牌 · 北欧极简"
    }
   ],
   "source": "vibeknow-theme",
@@ -3998,11 +3903,6 @@
     "key": "t2",
     "label": "副句",
     "original": "一层纸，就是一个世界"
-   },
-   {
-    "key": "brand",
-    "label": "品牌行",
-    "original": "PAPER CRAFT · 立体纸艺 · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -4105,11 +4005,6 @@
     "key": "t2",
     "label": "红带标语",
     "original": "两版油墨，各自说话"
-   },
-   {
-    "key": "brand",
-    "label": "品牌行",
-    "original": "你的品牌 · RISO PRINT"
    }
   ],
   "source": "vibeknow-theme",
@@ -4178,11 +4073,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "跟着影子回家"
-   },
-   {
-    "key": "t3",
-    "label": "品牌行",
-    "original": "SILHOUETTE · DUSK · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -4251,11 +4141,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "颜色堆得起来，光才照得进去"
-   },
-   {
-    "key": "t3",
-    "label": "品牌行",
-    "original": "IMPASTO · DEEP LIGHT · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -4295,11 +4180,6 @@
     "key": "t3",
     "label": "朱印",
     "original": "浮世"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "UKIYOE · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -4334,11 +4214,6 @@
     "key": "t2",
     "label": "小字标语",
     "original": "一张老海报，半座城市的记忆"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "VINTAGE POSTER · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -4373,11 +4248,6 @@
     "key": "t2",
     "label": "副文案",
     "original": "晕开的地方，还留着温度"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "WATERCOLOR · 水彩绘本 · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -5352,11 +5222,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "扁平一点，反而更清楚"
-   },
-   {
-    "key": "t3",
-    "label": "品牌位",
-    "original": "你的品牌 · 扁平矢量"
    }
   ],
   "source": "vibeknow-theme",
@@ -5391,11 +5256,6 @@
     "key": "t2",
     "label": "副标题",
     "original": "粗线平涂，再加一点小高光"
-   },
-   {
-    "key": "brand",
-    "label": "品牌位",
-    "original": "MBE · 你的品牌"
    }
   ],
   "source": "vibeknow-theme",
@@ -9260,6 +9120,250 @@
   "prompt": {
    "visual": "高能砸入三式——kanada-perspective-snap 金田透视急停、score-slam 比分砸落、impact-burst-kit 落点冲击套件（波及邻卡）。适合用在：主角卡/KPI 卡的重拳入场；impact-feedback 管落位后的反馈，本卡管入场本身就是冲击。节奏高，画面主色 #f3ecff · #170f2a · #f7f2ff，整体是平面图形与文字排版，不要真实拍摄质感。全长约 4 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
    "code": "【形式】高能砸入三式 · kanada-perspective-snap\n【一句话】高能砸入三式——kanada-perspective-snap 金田透视急停、score-slam 比分砸落、impact-burst-kit 落点冲击套件（波及邻卡）\n【规格】1920×1080 · 30fps · 120 帧（4 秒）\n【配色】#f3ecff · #170f2a · #f7f2ff\n【可替换文案】主文案 / 次文案 / 辅助文案（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。"
+  }
+ },
+ {
+  "recipe": "· 倒影不是复制粘贴：同一份线稿（BankArt）按 6 条水平切片各套一个 clipPath，镜像 scale(1,-0.9)，每片逐帧 dx=wobble(t*0.9+i*1.05,1.3)*(7+i*2.8)，最多错开 21px；不透明度 0.37→0.23 且奇偶片差 0.09，于是水面里的线是断的、抖的、比岸上浅\n· 船身不是画的，是解的：heave=pendulum(26,6.2) 吃 sin(t*1.55)*190+撑篙力，roll=pendulum(17,3.6) 吃 sin(t*1.15+0.7)*40，浮沉约 ±7px、侧倾约 ±2.3°；船的位移 v(t)=250+270*(smooth(2.5,3.3)-smooth(4.0,4.9)) px/s，撑篙那一段才加速\n· 撑一篙是四段：f21 竿梢入水（入水点在前方 470px，所以始终落在船头以外，不会戳穿船身）→ 撑到底（入水点按船速 0.15 的比例后扫，同时身体前倾 5.2 图示单位、船被压沉）→ f105 提篙 → f121 甩回身前，收篙位置与落水前同一姿势，循环不断\n· 水面 = 一条 #fbfaf3→#eeecdf 的渐变（全片唯一允许的渐变之一）+ 6 条相位错开的长水波 + 17 道短弧 + 5 条很淡的近景长线；倒影之上再盖 3 道提篙留下的扩散圈，圈留在世界坐标里，船走了圈还在扩\n· 人物只画到膝：斗笠实墨锥压住头顶 1/3、头 7.6×9.2 椭圆 + 两笔脖子、纸色长衫下摆伸进船舷后被船体的纸色再铺一遍切掉，红腰带 #b3412d 是全片唯一的彩色",
+  "code": "scenes/la-canal.tsx",
+  "id": "la-canal",
+  "name": "运河倒影 · 水把岸上的线又画一遍",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "墨线运河：岸上的房子、树、路灯被水面按 6 条水平切片镜像重画一遍，切片逐帧横向错位，倒影比岸上浅、比岸上抖；一条平底小船自左向右撑行，船夫一篙入水、身体前倾、船被推着快起来，提篙时起点上留下扩散的圈。",
+  "use": "需要「倒影 / 两面 / 映照」的开场与过场：品牌片里的水边镜头、讲「同一件事在水里是另一个样子」的段落；也适合茶饮、客栈、江南题材的标题卡底。",
+  "energy": "低",
+  "component": "LaCanal",
+  "durationText": "5 秒",
+  "slots": [
+   {
+    "label": "小标（可换品类）",
+    "original": "LINE ART · 墨线",
+    "role": "kicker"
+   },
+   {
+    "label": "主标题·上行",
+    "original": "水把岸上的线，",
+    "role": "title"
+   },
+   {
+    "label": "主标题·下行",
+    "original": "又画了一遍",
+    "role": "title"
+   },
+   {
+    "label": "副标",
+    "original": "倒影不是复制，是水自己的笔迹",
+    "role": "subtitle"
+   }
+  ],
+  "source": "lineart-animation",
+  "ref": "https://github.com/JDhruv14/line-art-animation",
+  "prompt": {
+   "visual": "墨线运河：岸上的房子、树、路灯被水面按 6 条水平切片镜像重画一遍，切片逐帧横向错位，倒影比岸上浅、比岸上抖；一条平底小船自左向右撑行，船夫一篙入水、身体前倾、船被推着快起来，提篙时起点上留下扩散的圈。。适合用在：需要「倒影 / 两面 / 映照」的开场与过场：品牌片里的水边镜头、讲「同一件事在水里是另一个样子」的段落；也适合茶饮、客栈、江南题材的标题卡底。。节奏低，画面主色 #b3412d · #fbfaf3 · #eeecdf，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】运河倒影 · 水把岸上的线又画一遍\n【一句话】墨线运河：岸上的房子、树、路灯被水面按 6 条水平切片镜像重画一遍，切片逐帧横向错位，倒影比岸上浅、比岸上抖；一条平底小船自左向右撑行，船夫一篙入水、身体前倾、船被推着快起来，提篙时起点上留下扩散的圈。\n【怎么动】\n- 倒影不是复制粘贴：同一份线稿（BankArt）按 6 条水平切片各套一个 clipPath，镜像 scale(1,-0.9)，每片逐帧 dx=wobble(t*0.9+i*1.05,1.3)*(7+i*2.8)，最多错开 21px；不透明度 0.37→0.23 且奇偶片差 0.09，于是水面里的线是断的、抖的、比岸上浅\n- 船身不是画的，是解的：heave=pendulum(26,6.2) 吃 sin(t*1.55)*190+撑篙力，roll=pendulum(17,3.6) 吃 sin(t*1.15+0.7)*40，浮沉约 ±7px、侧倾约 ±2.3°；船的位移 v(t)=250+270*(smooth(2.5,3.3)-smooth(4.0,4.9)) px/s，撑篙那一段才加速\n- 撑一篙是四段：f21 竿梢入水（入水点在前方 470px，所以始终落在船头以外，不会戳穿船身）→ 撑到底（入水点按船速 0.15 的比例后扫，同时身体前倾 5.2 图示单位、船被压沉）→ f105 提篙 → f121 甩回身前，收篙位置与落水前同一姿势，循环不断\n- 水面 = 一条 #fbfaf3→#eeecdf 的渐变（全片唯一允许的渐变之一）+ 6 条相位错开的长水波 + 17 道短弧 + 5 条很淡的近景长线；倒影之上再盖 3 道提篙留下的扩散圈，圈留在世界坐标里，船走了圈还在扩\n- 人物只画到膝：斗笠实墨锥压住头顶 1/3、头 7.6×9.2 椭圆 + 两笔脖子、纸色长衫下摆伸进船舷后被船体的纸色再铺一遍切掉，红腰带 #b3412d 是全片唯一的彩色\n【规格】1920×1080 · 30fps · 150 帧（5 秒）\n【配色】#b3412d · #fbfaf3 · #eeecdf\n【可替换文案】小标（可换品类） / 主标题·上行 / 主标题·下行 / 副标（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。\n【参考】https://github.com/JDhruv14/line-art-animation"
+  }
+ },
+ {
+  "recipe": "· 全片只有一个时间参数 τ（0.42 白天 → 0.82 深夜），天空、纸底、墨色、灯光颜色全部由 palette(τ) 一次推出，不存在第二套配色\n· 天空是一条三段 linearGradient（0/58%/100%），两端取 ramp(SKY_TOP, τ) 与 ramp(SKY_BOTTOM, τ)，中段是两者混合，避免大面积色带\n· 墨线颜色取 palette 反解出的 P.ink（纸越暗墨越浅），入夜后线条自动转暖白，深底上仍然清楚；红围巾与公文包再各自压一次 nightTint\n· 窗灯按「第几栋 + 行 + 列」的哈希逐扇给阈值，τ 越过阈值后 12 帧内淡入暖黄并带一层 blur 光晕，整排不会同时亮；路灯用第二组阈值，比窗灯晚一点\n· 人物仍在原地走：world 按步速向后滚，铺装刻度全速、房屋与路灯 0.22 倍视差；太阳沿对角线沉下去并淡出，月亮与星星按 night 淡入，云线同时退场\n· 文案颜色在 τ 0.746–0.762 的三帧里从墨黑跳到暖白，绕开中间灰那一段，保证任何一帧都可读\n· 影子随 prog 拉长并转向左侧，深夜几乎并入地面",
+  "code": "scenes/la-daynight.tsx",
+  "id": "la-daynight",
+  "name": "昼夜行走 · 窗灯逐个亮",
+  "category": "effects",
+  "durationInFrames": 165,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "同一个人走在同一条街上，从白天走到黄昏再走进夜里：天空、纸底、墨色全由同一个时间参数推着换色，天黑后一排窗灯逐个亮起，路灯与月亮接管光源。",
+  "use": "需要「时间流逝」的开场/过场：品牌片的一天、写到天黑、加班到深夜；也适合讲「同一件事换一种光还是同一件事」。",
+  "energy": "中",
+  "component": "LaDaynight",
+  "durationText": "5.5 秒",
+  "slots": [
+   {
+    "label": "主标题 第一行",
+    "original": "一整天，",
+    "role": "title"
+   },
+   {
+    "label": "主标题 第二行",
+    "original": "都是算出来的",
+    "role": "title"
+   },
+   {
+    "label": "副标",
+    "original": "光的方向变了，墨线没变",
+    "role": "sub"
+   }
+  ],
+  "source": "lineart-animation",
+  "ref": "https://github.com/JDhruv14/line-art-animation",
+  "prompt": {
+   "visual": "同一个人走在同一条街上，从白天走到黄昏再走进夜里：天空、纸底、墨色全由同一个时间参数推着换色，天黑后一排窗灯逐个亮起，路灯与月亮接管光源。。适合用在：需要「时间流逝」的开场/过场：品牌片的一天、写到天黑、加班到深夜；也适合讲「同一件事换一种光还是同一件事」。。节奏中，画面主色 #1c1c1c · #efe6cf · #ffb877，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5.5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】昼夜行走 · 窗灯逐个亮\n【一句话】同一个人走在同一条街上，从白天走到黄昏再走进夜里：天空、纸底、墨色全由同一个时间参数推着换色，天黑后一排窗灯逐个亮起，路灯与月亮接管光源。\n【怎么动】\n- 全片只有一个时间参数 τ（0.42 白天 → 0.82 深夜），天空、纸底、墨色、灯光颜色全部由 palette(τ) 一次推出，不存在第二套配色\n- 天空是一条三段 linearGradient（0/58%/100%），两端取 ramp(SKY_TOP, τ) 与 ramp(SKY_BOTTOM, τ)，中段是两者混合，避免大面积色带\n- 墨线颜色取 palette 反解出的 P.ink（纸越暗墨越浅），入夜后线条自动转暖白，深底上仍然清楚；红围巾与公文包再各自压一次 nightTint\n- 窗灯按「第几栋 + 行 + 列」的哈希逐扇给阈值，τ 越过阈值后 12 帧内淡入暖黄并带一层 blur 光晕，整排不会同时亮；路灯用第二组阈值，比窗灯晚一点\n- 人物仍在原地走：world 按步速向后滚，铺装刻度全速、房屋与路灯 0.22 倍视差；太阳沿对角线沉下去并淡出，月亮与星星按 night 淡入，云线同时退场\n【规格】1920×1080 · 30fps · 165 帧（5.5 秒）\n【配色】#1c1c1c · #efe6cf · #ffb877\n【可替换文案】主标题 第一行 / 主标题 第二行 / 副标（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。\n【参考】https://github.com/JDhruv14/line-art-animation"
+  }
+ },
+ {
+  "recipe": "· 第一拍（0–1.1s）起跑加速：pace 从 0.38 拉到 1，相位与位移乘同一个 pace，脚才不会滑；前倾从 26° 收到 15°，摆臂弹簧 spring(150,16) 从满幅起振\n· 第二拍（1.1–3.25s）全速：节拍全部来自 gait({kind:'run'})（周期 0.5s、触地 0.36、腾空、后跟踢、高抬腿），只把腿长换成与 la-walker 同一副身体（thigh/shin 23+23、ankleY 118.4）并把 stride/lift 放大到 22/20；世界以 run.speed × SCALE = 122.22 × 5.0 ≈ 611 px/s 后卷，地面铺装刻度 74px、车道虚线 168px、远景房屋 0.45 倍速——速度对不上脚就会滑\n· 第三拍（3.25–4.35s）减速收尾：pace 收到 0.3、前倾回 8°，t > 3.0s 后给躯干叠 sin 呼吸 1.15 图示单位；副标与右下品牌位在 3.4s 后淡入，最后停在「慢跑呼吸」的节奏上\n· 画面语言：太阳 + 一圈暖光晕（全片唯一的渐变）、三组云线、9 条水平拉长的速度线（右半场全宽，左半场只走 y > 560，避开左上文案）、人物身后 3 条风尾弧\n· 人物：帽舌实墨、短裤红 #b3412d 是全片唯一彩色；四肢只画两笔开放线（limbPaths 的 a/b 两笔 + endGap 让小头接躯干、大头留空），前臂收在一个实墨拳头上；侧视角里远侧手臂几乎全被躯干挡住，干脆不画",
+  "code": "scenes/la-runner.tsx",
+  "id": "la-runner",
+  "name": "冲刺 · 越跑越轻",
+  "category": "effects",
+  "durationInFrames": 145,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "墨线跑者在暖白纸上冲出去：三拍节奏从起跑加速到全速再到减速呼吸，地面铺装、跑道虚线与远景房屋按 run.speed × 画面倍率向后卷动，几笔拉长的水平速度线随速度扫过；人物始终钉在右三分线上，文案在左上角。",
+  "use": "需要「一个人冲出去」的开场或转场；讲速度、讲呼吸节奏、讲「越跑越轻」的运动/跑鞋/健康题材标题卡；也可当作长片里的一次呼吸换气。",
+  "energy": "高",
+  "component": "LaRunner",
+  "durationText": "5 秒",
+  "slots": [
+   {
+    "label": "主标题 第一行",
+    "original": "跑起来，",
+    "role": "title"
+   },
+   {
+    "label": "主标题 第二行",
+    "original": "风才有形状",
+    "role": "title"
+   },
+   {
+    "label": "副标",
+    "original": "呼吸落在步点上，越跑越轻",
+    "role": "sub"
+   }
+  ],
+  "source": "lineart-animation",
+  "ref": "https://github.com/JDhruv14/line-art-animation",
+  "prompt": {
+   "visual": "墨线跑者在暖白纸上冲出去：三拍节奏从起跑加速到全速再到减速呼吸，地面铺装、跑道虚线与远景房屋按 run.speed × 画面倍率向后卷动，几笔拉长的水平速度线随速度扫过；人物始终钉在右三分线上，文案在左上角。。适合用在：需要「一个人冲出去」的开场或转场；讲速度、讲呼吸节奏、讲「越跑越轻」的运动/跑鞋/健康题材标题卡；也可当作长片里的一次呼吸换气。。节奏高，画面主色 #b3412d · #fdfcf8 · #1c1c1c，整体是平面图形与文字排版，不要真实拍摄质感。全长约 4.8 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】冲刺 · 越跑越轻\n【一句话】墨线跑者在暖白纸上冲出去：三拍节奏从起跑加速到全速再到减速呼吸，地面铺装、跑道虚线与远景房屋按 run.speed × 画面倍率向后卷动，几笔拉长的水平速度线随速度扫过；人物始终钉在右三分线上，文案在左上角。\n【怎么动】\n- 第一拍（0–1.1s）起跑加速：pace 从 0.38 拉到 1，相位与位移乘同一个 pace，脚才不会滑；前倾从 26° 收到 15°，摆臂弹簧 spring(150,16) 从满幅起振\n- 第二拍（1.1–3.25s）全速：节拍全部来自 gait({kind:'run'})（周期 0.5s、触地 0.36、腾空、后跟踢、高抬腿），只把腿长换成与 la-walker 同一副身体（thigh/shin 23+23、ankleY 118.4）并把 stride/lift 放大到 22/20；世界以 run.speed × SCALE = 122.22 × 5.0 ≈ 611 px/s 后卷，地面铺装刻度 74px、车道虚线 168px、远景房屋 0.45 倍速——速度对不上脚就会滑\n- 第三拍（3.25–4.35s）减速收尾：pace 收到 0.3、前倾回 8°，t > 3.0s 后给躯干叠 sin 呼吸 1.15 图示单位；副标与右下品牌位在 3.4s 后淡入，最后停在「慢跑呼吸」的节奏上\n- 画面语言：太阳 + 一圈暖光晕（全片唯一的渐变）、三组云线、9 条水平拉长的速度线（右半场全宽，左半场只走 y > 560，避开左上文案）、人物身后 3 条风尾弧\n- 人物：帽舌实墨、短裤红 #b3412d 是全片唯一彩色；四肢只画两笔开放线（limbPaths 的 a/b 两笔 + endGap 让小头接躯干、大头留空），前臂收在一个实墨拳头上；侧视角里远侧手臂几乎全被躯干挡住，干脆不画\n【规格】1920×1080 · 30fps · 145 帧（4.8 秒）\n【配色】#b3412d · #fdfcf8 · #1c1c1c\n【可替换文案】主标题 第一行 / 主标题 第二行 / 副标（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。\n【参考】https://github.com/JDhruv14/line-art-animation"
+  }
+ },
+ {
+  "recipe": "· 时间轴写死五段：走 → 减速（ease 把步速降到 0）→ 停住（腿往并拢站姿混合，否则像按了暂停）→ 帽子被风掀起 → 起身再走\n· 帽子用一个低阻尼弹簧（120/9）驱动上抬与旋转，落回时自然回弹\n· 站姿是大衣下摆不再随步幅收窄，否则站着会变成一条竖线\n· 背景房屋按 0.45 倍速缓慢滚动，风一起围巾尾巴跟着甩",
+  "code": "scenes/la-tiphat.tsx",
+  "id": "la-tiphat",
+  "name": "停步 · 风掀起帽子",
+  "category": "effects",
+  "durationInFrames": 165,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "同一个人走到一半减速停住，一阵风把帽子掀起、转了一下又落回头上，然后继续走。",
+  "use": "需要一次「停顿 + 小意外」的过场；讲节奏、讲留白、讲「走着走着被什么打断」的片子。",
+  "energy": "中",
+  "component": "LaTiphat",
+  "durationText": "5.5 秒",
+  "slots": [
+   {
+    "label": "主标题 第一行",
+    "original": "停一下，",
+    "role": "title"
+   },
+   {
+    "label": "主标题 第二行",
+    "original": "风替你打招呼",
+    "role": "title"
+   },
+   {
+    "label": "副标",
+    "original": "帽子被风掀起又落回 —— 弹簧算的，不是关键帧",
+    "role": "sub"
+   }
+  ],
+  "source": "lineart-animation",
+  "ref": "https://github.com/JDhruv14/line-art-animation",
+  "prompt": {
+   "visual": "同一个人走到一半减速停住，一阵风把帽子掀起、转了一下又落回头上，然后继续走。。适合用在：需要一次「停顿 + 小意外」的过场；讲节奏、讲留白、讲「走着走着被什么打断」的片子。。节奏中，画面主色 #b3412d · #6b4a32 · #fdfcf8，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5.5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】停步 · 风掀起帽子\n【一句话】同一个人走到一半减速停住，一阵风把帽子掀起、转了一下又落回头上，然后继续走。\n【怎么动】\n- 时间轴写死五段：走 → 减速（ease 把步速降到 0）→ 停住（腿往并拢站姿混合，否则像按了暂停）→ 帽子被风掀起 → 起身再走\n- 帽子用一个低阻尼弹簧（120/9）驱动上抬与旋转，落回时自然回弹\n- 站姿是大衣下摆不再随步幅收窄，否则站着会变成一条竖线\n- 背景房屋按 0.45 倍速缓慢滚动，风一起围巾尾巴跟着甩\n【规格】1920×1080 · 30fps · 165 帧（5.5 秒）\n【配色】#b3412d · #6b4a32 · #fdfcf8\n【可替换文案】主标题 第一行 / 主标题 第二行（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。\n【参考】https://github.com/JDhruv14/line-art-animation"
+  }
+ },
+ {
+  "recipe": "· 人物固定在同一屏幕位置，世界按 walk.speed × 画面倍率向后卷动（速度对不上脚就会滑）\n· 步态用 gait({kind:'walk'}) 求解：髋、膝、踝、脚尖的俯仰都从相位推出来，周期 1 秒、占空比 0.62\n· 大衣、围巾尾巴用弹簧/单摆做二级运动，滞后于身体\n· 地面铺装刻度 + 0.45 倍速远景房屋提供视差，太阳与云线用两三笔手绘弧线\n· 文案在左上角，配一条手绘红下划线",
+  "code": "scenes/la-walker.tsx",
+  "id": "la-walker",
+  "name": "街景行走 · 步态求解",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "墨线人物沿街行走，地面铺装与远景房屋向后滚动；腿的每一步都由步态求解器（gait）算出来，不是逐帧画的。",
+  "use": "需要「有人在路上走」的开场/过场；任何想用墨线质感讲「日常、步行、赶路」的片子。",
+  "energy": "低",
+  "component": "LaWalker",
+  "durationText": "5 秒",
+  "slots": [
+   {
+    "label": "主标题 第一行",
+    "original": "一步一步，",
+    "role": "title"
+   },
+   {
+    "label": "主标题 第二行",
+    "original": "把路走出来",
+    "role": "title"
+   },
+   {
+    "label": "副标",
+    "original": "墨线里没有关键帧，只有求解",
+    "role": "sub"
+   }
+  ],
+  "source": "lineart-animation",
+  "ref": "https://github.com/JDhruv14/line-art-animation",
+  "prompt": {
+   "visual": "墨线人物沿街行走，地面铺装与远景房屋向后滚动；腿的每一步都由步态求解器（gait）算出来，不是逐帧画的。。适合用在：需要「有人在路上走」的开场/过场；任何想用墨线质感讲「日常、步行、赶路」的片子。。节奏低，画面主色 #b3412d · #6b4a32 · #fdfcf8，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】街景行走 · 步态求解\n【一句话】墨线人物沿街行走，地面铺装与远景房屋向后滚动；腿的每一步都由步态求解器（gait）算出来，不是逐帧画的。\n【怎么动】\n- 人物固定在同一屏幕位置，世界按 walk.speed × 画面倍率向后卷动（速度对不上脚就会滑）\n- 步态用 gait({kind:'walk'}) 求解：髋、膝、踝、脚尖的俯仰都从相位推出来，周期 1 秒、占空比 0.62\n- 大衣、围巾尾巴用弹簧/单摆做二级运动，滞后于身体\n- 地面铺装刻度 + 0.45 倍速远景房屋提供视差，太阳与云线用两三笔手绘弧线\n- 文案在左上角，配一条手绘红下划线\n【规格】1920×1080 · 30fps · 150 帧（5 秒）\n【配色】#b3412d · #6b4a32 · #fdfcf8\n【可替换文案】主标题 第一行 / 主标题 第二行 / 副标（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。\n【参考】https://github.com/JDhruv14/line-art-animation"
+  }
+ },
+ {
+  "recipe": "· f0–42（0–1.4s）微动：wind 在 0.24–0.35 之间呼吸，衣服只摆 8–15°，围巾垂着轻晃，风铃几乎不响——先让画面安静，后面那一阵才有对比。\n· f42–72（1.4–2.4s）起风：smooth(1.12,2.0) 把 gust 抬到 1.05，每件衣物是独立单摆（k 7.6–21、d 1.06–1.85、lag 0–0.11s），角速度在 2.2s 前后把衣服甩到 50–60°，下摆再用 bend=a*0.38 带起卷边。\n· f72–96（2.4–3.2s）峰值与收束：衣服到最高点，风铃晚半拍才摆到最大，围巾第二节被第一节的角速度甩直——三者的相位差就是「风」的证据。\n· f96–132（3.2–4.4s）回落 + 0.42 幅度的一次回风：绳被兜弯又弹回，芦苇/落叶反向再倒一次。\n· f132–144（4.4–4.83s）余摆：各单摆按自己的阻尼衰减，谁也不和谁同步，画面停在还在动的状态上。",
+  "code": "scenes/la-wind.tsx",
+  "id": "la-wind",
+  "name": "晾衣绳上的风",
+  "category": "effects",
+  "durationInFrames": 145,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "院子里一根晾衣绳：五件衣物、一串三只风铃、一条围巾共用一个风源，却是十几个刚度与相位不同的单摆。风没有形状，只有它们的错拍。",
+  "use": "品牌片/生活方式短片里需要「一阵风」的过渡或情绪镜头；把无形的东西（风、时间、潮水、流行）说成看得见的；也可给一段独白当呼吸口。",
+  "energy": "中",
+  "component": "LaWind",
+  "durationText": "5 秒",
+  "slots": [
+   {
+    "label": "小标（可换品类）",
+    "original": "LINE ART · 墨线",
+    "role": "kicker"
+   },
+   {
+    "label": "主标题·上行",
+    "original": "风没有形状，",
+    "role": "title"
+   },
+   {
+    "label": "主标题·下行",
+    "original": "除非它吹过什么",
+    "role": "title"
+   },
+   {
+    "label": "副标",
+    "original": "风过处，全是它的笔画",
+    "role": "subtitle"
+   }
+  ],
+  "source": "lineart-animation",
+  "ref": "https://github.com/JDhruv14/line-art-animation",
+  "prompt": {
+   "visual": "院子里一根晾衣绳：五件衣物、一串三只风铃、一条围巾共用一个风源，却是十几个刚度与相位不同的单摆。风没有形状，只有它们的错拍。。适合用在：品牌片/生活方式短片里需要「一阵风」的过渡或情绪镜头；把无形的东西（风、时间、潮水、流行）说成看得见的；也可给一段独白当呼吸口。。节奏中，画面主色 #fdfcf8 · #f2e2c2 · #b3412d，整体是平面图形与文字排版，不要真实拍摄质感。全长约 4.8 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】晾衣绳上的风\n【一句话】院子里一根晾衣绳：五件衣物、一串三只风铃、一条围巾共用一个风源，却是十几个刚度与相位不同的单摆。风没有形状，只有它们的错拍。\n【怎么动】\n- f0–42（0–1.4s）微动：wind 在 0.24–0.35 之间呼吸，衣服只摆 8–15°，围巾垂着轻晃，风铃几乎不响——先让画面安静，后面那一阵才有对比。\n- f42–72（1.4–2.4s）起风：smooth(1.12,2.0) 把 gust 抬到 1.05，每件衣物是独立单摆（k 7.6–21、d 1.06–1.85、lag 0–0.11s），角速度在 2.2s 前后把衣服甩到 50–60°，下摆再用 bend=a*0.38 带起卷边。\n- f72–96（2.4–3.2s）峰值与收束：衣服到最高点，风铃晚半拍才摆到最大，围巾第二节被第一节的角速度甩直——三者的相位差就是「风」的证据。\n- f96–132（3.2–4.4s）回落 + 0.42 幅度的一次回风：绳被兜弯又弹回，芦苇/落叶反向再倒一次。\n- f132–144（4.4–4.83s）余摆：各单摆按自己的阻尼衰减，谁也不和谁同步，画面停在还在动的状态上。\n【规格】1920×1080 · 30fps · 145 帧（4.8 秒）\n【配色】#fdfcf8 · #f2e2c2 · #b3412d\n【可替换文案】小标（可换品类） / 主标题·上行 / 主标题·下行 / 副标（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的 Composition，render(t) 只依赖当前帧号 t，是纯函数；不依赖外部字体、图片、网络资源或 CSS 文件；文案通过 props 注入；同一份输入必须逐帧可复现；动效只用 transform / opacity / clip-path / SVG 描画这类可并行光栅化的手段，避免 layout 抖动。\n【参考】https://github.com/JDhruv14/line-art-animation"
   }
  },
  {
