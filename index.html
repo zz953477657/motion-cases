@@ -17,6 +17,15 @@
   input.search{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 12px;font-size:13.5px;outline:none}
   input.search:focus{border-color:#3a3a46}
   .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .dhead-actions{display:flex;gap:8px;align-items:center;margin-right:10px}
+  .dhead-actions .ghost{font-size:12px;padding:5px 10px}
+  .steps{margin:6px 0 0;padding-left:20px;color:#b9b9c4;font-size:13px;line-height:1.75}
+  .steps li{margin-bottom:6px}
+  .steps b{color:#e8e8ee}
+  .fav{position:absolute;left:8px;top:8px;background:rgba(6,6,9,.72);border:1px solid rgba(255,255,255,.16);color:#8b8b97;font-size:13px;line-height:1;padding:4px 7px;border-radius:6px;cursor:pointer}
+  .fav.on{color:#e6c169;border-color:rgba(230,193,105,.55);background:rgba(230,193,105,.14)}
+  .chip.favchip{margin-left:10px}
+  .chip.favchip.on{color:#e6c169;border-color:rgba(230,193,105,.5)}
   .chip{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer;white-space:nowrap}
   .chip.on{color:#111;background:var(--accent);border-color:var(--accent);font-weight:600}
   main{padding:20px 24px 80px}
@@ -247,11 +256,23 @@
       <div class="drawer-title" id="dTitle">—</div>
       <div class="drawer-meta" id="dMeta"></div>
     </div>
+    <div class="dhead-actions">
+      <button class="ghost" id="dFav" title="收藏这张卡（存在本机浏览器）">☆ 收藏</button>
+      <button class="ghost" id="dShare" title="复制这张卡的直达链接">🔗 复制链接</button>
+    </div>
     <button class="close" id="dClose">×</button>
   </div>
   <div class="drawer-body">
     <div class="dnote" id="dTlNote" style="display:none"></div>
     <video class="preview" id="dVideo" muted loop playsinline controls></video>
+    <div class="sec" id="dStartSec">
+      <h3>从这里开始</h3>
+      <ol class="steps">
+        <li><b>复制提示词</b>：下面两段都能直接用——"给文生视频"丢给 Sora/可灵这类模型，"给代码复刻"丢给 Claude Code / Cursor 让它写 Remotion 代码。</li>
+        <li><b>换掉槽位里的字</b>：品牌名、标题、副标都换成你的；词数尽量保持原样，字多了会挤。</li>
+        <li><b>要成片就连着用</b>：相邻镜头挑同一画风的卡（页签"整片画风"→"看同调的形式卡"），时长按配方里的节奏对齐。</li>
+      </ol>
+    </div>
     <div class="sec"><h3>这个形式在做什么</h3><p id="dSummary"></p></div>
     <div class="sec"><h3>适合用在</h3><p id="dUse"></p></div>
     <div class="sec" id="dDupSec" style="display:none">
@@ -374,6 +395,11 @@ function renderChips() {
   const cats = ['all', ...new Set(ALL.map(c => c.category))];
   const box = $('#chips'); box.innerHTML = '';
   cats.forEach(k => box.appendChild(chip(k === 'all' ? '全部' : (CAT_ZH[k] || k), k)));
+  const fb = document.createElement('button');
+  fb.className = 'chip favchip' + (FAVONLY ? ' on' : '');
+  fb.textContent = (FAVONLY ? '★ 只看收藏' : '☆ 只看收藏') + ' ' + FAV.size;
+  fb.onclick = () => { FAVONLY = !FAVONLY; renderChips(); render(); };
+  box.appendChild(fb);
   const row = document.createElement('div'); row.className = 'srow';
   const lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = '来源';
   row.appendChild(lbl);
@@ -398,6 +424,7 @@ function render() {
   let list = ALL.filter(c => (CAT === 'all' || c.category === CAT) &&
     (SRC === 'all' || (c.source || 'shotcraft') === SRC) &&
     (!LINK || LINK.includes(c.id)) &&
+    (!FAVONLY || FAV.has(c.id)) &&
     (!Q || (c.name + c.summary + (c.use || '') + c.id).toLowerCase().includes(Q.toLowerCase())));
   if (LINK) list = list.slice().sort((a, b) => LINK.indexOf(a.id) - LINK.indexOf(b.id));
   grid.innerHTML = '';
@@ -411,6 +438,7 @@ function render() {
         <video src="media/${c.id}.mp4" data-id="${c.id}" muted loop playsinline preload="none"></video>
         <span class="badge">${secOf(c)}</span>
         <span class="badge src">${SRC_BADGE[c.source] || 'SHOTCRAFT'}</span>
+        <button class="fav${FAV.has(c.id) ? ' on' : ''}" data-fav="${c.id}" title="收藏">★</button>
       </div>
       <div class="card-body">
         <div class="card-name">${c.name}</div>
@@ -426,6 +454,7 @@ function render() {
       ev.dataTransfer.setData('text/card', c.id);
       ev.dataTransfer.effectAllowed = 'copy';
     });
+    el.querySelector('.fav').onclick = (ev) => { ev.stopPropagation(); toggleFav(c.id); };
     el.onclick = () => open(c);
     grid.appendChild(el);
   });
@@ -433,6 +462,7 @@ function render() {
 
 function open(c, clipIdx) {
   CUR = c;
+  if (clipIdx == null) setHash(c.id);
   const clip = (clipIdx != null && FILM.clips[clipIdx]) ? FILM.clips[clipIdx] : null;
   SEL = clip ? clipIdx : -1;
   const note = $('#dTlNote');
@@ -450,6 +480,7 @@ function open(c, clipIdx) {
     $('#tlPlaceholder').style.display = 'none';
   }
   $('#veil').classList.add('on'); $('#drawer').classList.add('on');
+  $('#dFav').textContent = FAV.has(c.id) ? '★ 已收藏' : '☆ 收藏';
   $('#dTitle').textContent = c.name;
   $('#dMeta').textContent = `${CAT_ZH[c.category] || c.category} · ${secOf(c)} · ${c.width}×${c.height} · ${SRC_META[c.source] || '代码生成 · 精选'}` + (c.energy ? ` · ${c.energy}` : '');
   const v = $('#dVideo'); v.src = `media/${c.id}.mp4`; v.play().catch(()=>{});
@@ -573,9 +604,16 @@ function setTakeAt(pct) {
   renderTakes();
 }
 
-function close() { $('#veil').classList.remove('on'); $('#drawer').classList.remove('on'); $('#inspDrawer').classList.remove('on'); $('#dVideo').pause(); }
+function close() { $('#veil').classList.remove('on'); $('#drawer').classList.remove('on'); $('#inspDrawer').classList.remove('on'); $('#dVideo').pause(); clearHash(); }
 
 $('#dClose').onclick = close;
+$('#dFav').onclick = () => { if (CUR) toggleFav(CUR.id); };
+$('#dShare').onclick = async () => {
+  if (!CUR) return;
+  const msg = await copyCardLink(CUR.id);
+  $('#dShare').textContent = msg;
+  setTimeout(() => { $('#dShare').textContent = '🔗 复制链接'; }, 1600);
+};
 $('#veil').onclick = close;
 document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 $('#q').oninput = e => { Q = e.target.value.trim(); render(); };
@@ -1018,6 +1056,25 @@ function closeInsp() { $('#veil').classList.remove('on'); $('#inspDrawer').class
 // ============ 整片画风（VibeKnow theme catalog） ============
 let TH = [], TMODE = 'all';
 let LINK = null, LINK_NAME = '', LINK_WHY = {}, TC = {};
+// 收藏（本机 localStorage）与「只看收藏」
+let FAVONLY = false;
+const FAV = new Set((() => { try { return JSON.parse(localStorage.getItem('mcFav') || '[]'); } catch { return []; } })());
+function saveFav() { try { localStorage.setItem('mcFav', JSON.stringify([...FAV])); } catch {} }
+function toggleFav(id) {
+  if (FAV.has(id)) FAV.delete(id); else FAV.add(id);
+  saveFav();
+  const d = document.querySelector('#drawer #dFav'); if (d) d.textContent = (CUR && FAV.has(CUR.id) ? '★ 已收藏' : '☆ 收藏');
+  renderChips(); render();
+  if (CUR) { const fb = document.querySelector(`#grid .fav[data-fav="${CUR.id}"]`); if (fb) fb.classList.toggle('on', FAV.has(CUR.id)); }
+}
+function setHash(id) { try { history.replaceState(null, '', '#' + id); } catch { location.hash = id; } }
+function clearHash() { try { history.replaceState(null, '', location.pathname + location.search); } catch {} }
+// 直达链接：复制当前卡的地址
+async function copyCardLink(id) {
+  const url = location.origin + location.pathname + '#' + id;
+  try { await navigator.clipboard.writeText(url); return '链接已复制'; }
+  catch { const ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok ? '链接已复制' : '复制失败：' + url; }
+}
 const TMODE_ZH = { all: '全部', freeform: '通用讲解', replica: '逐页复刻', image: '图解', handdraw: '手绘', canvas: '画布美术方向' };
 function themeModes() { const c = {}; TH.forEach(t => c[t.mode] = (c[t.mode] || 0) + 1); return c; }
 function renderThemeChips() {
