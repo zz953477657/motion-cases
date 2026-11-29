@@ -10,7 +10,17 @@
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif}
-  header{position:sticky;top:0;z-index:20;background:rgba(13,13,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:16px 24px}
+  header{position:sticky;top:0;z-index:30;background:rgba(13,13,16,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 24px}
+  .toprow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .toprow h1{font-size:15px;margin:0;white-space:nowrap}
+  .toprow .tabs{margin:0}
+  .toprow .search{flex:1;min-width:180px;margin:0}
+  .filterToggle{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .filterToggle:hover{color:var(--ink);border-color:#3a3a46}
+  body.filters-hidden #filterPanel{display:none}
+  @media (max-width:860px){#filterPanel{max-height:44vh;overflow-y:auto}}
+  #filterPanel{padding:12px 24px 10px;border-bottom:1px solid var(--line)}
+  #filterPanel .sub{margin-bottom:6px}
   h1{font-size:17px;margin:0 0 2px;font-weight:600;letter-spacing:.02em}
   .sub{color:var(--muted);font-size:12.5px}
   .bar{display:flex;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap}
@@ -71,14 +81,14 @@
   /* drawer */
   .veil{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
   .veil.on{opacity:1;pointer-events:auto}
-  .drawer{position:fixed;top:0;right:0;height:100%;width:min(880px,94vw);background:#101014;border-left:1px solid var(--line);z-index:50;transform:translateX(102%);transition:transform .26s cubic-bezier(.3,.8,.2,1);display:flex;flex-direction:column}
+  .drawer{position:fixed;top:0;right:0;height:100%;max-height:100vh;width:min(880px,94vw);background:#101014;border-left:1px solid var(--line);z-index:50;transform:translateX(102%);transition:transform .26s cubic-bezier(.3,.8,.2,1);display:flex;flex-direction:column}
   .drawer.on{transform:none}
   .drawer-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
   .drawer-title{font-size:16px;font-weight:600}
   .drawer-meta{color:var(--muted);font-size:12.5px;margin-top:3px}
   .close{background:none;border:1px solid var(--line);color:var(--muted);border-radius:7px;width:30px;height:30px;cursor:pointer;font-size:16px;line-height:1}
   .drawer-body{overflow:auto;padding:18px 22px 40px}
-  .preview{width:100%;border-radius:10px;background:#000;display:block;aspect-ratio:16/9}
+  .preview{width:100%;border-radius:10px;background:#000;display:block;aspect-ratio:16/9;max-height:52vh;object-fit:contain}
   .sec{margin-top:20px}
   .pblock{background:#141419;border:1px solid #242430;border-radius:9px;padding:9px 11px;margin-top:8px}
   .phead{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#8a8a96;
@@ -231,18 +241,26 @@
 <style id="staticCss">
 /* 纯静态站：本地服务才有的入口全部隐藏 */
 #tl, #dGo, #dAddTl, #dExport, #dNoteSec { display: none !important; }
+/* 静态站没有时间轴 dock，抽屉不该再让出底部 296px */
+.drawer { height: 100% !important; }
 .grid { padding-bottom: 32px !important; }
 </style>
 </head>
 <body>
-<header>
-  <h1>形式案例库</h1>
-  <div class="sub" id="sub">形式卡：一段 3–5 秒的代码动画 + 可替换文案。挑一个形式点开看它怎么动，复制提示词就能用；也可以按画风找同调的形式卡。</div>
-  <div class="tabs">
-    <button class="tab on" data-mode="cases">形式卡 <b id="nCases">0</b></button>
-    <button class="tab" data-mode="insp">灵感参考 <b id="nInsp">0</b></button>
-    <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
+<header id="topbar">
+  <div class="toprow">
+    <h1>形式案例库</h1>
+    <div class="tabs">
+      <button class="tab on" data-mode="cases">形式卡 <b id="nCases">0</b></button>
+      <button class="tab" data-mode="insp">灵感参考 <b id="nInsp">0</b></button>
+      <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
+    </div>
+    <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
+    <button class="filterToggle" id="filterToggle" title="展开 / 收起筛选">筛选 ▾</button>
   </div>
+</header>
+<div id="filterPanel">
+  <div class="sub" id="sub">形式卡：一段 3–5 秒的代码动画 + 可替换文案。点开一张看它怎么动、复制提示词就能用。</div>
   <div class="quests" id="quests">
     <button data-q="opening">我要一个开场</button>
     <button data-q="data">我要一张数据图</button>
@@ -250,12 +268,11 @@
     <button data-q="themes">我要整片调子</button>
   </div>
   <div class="bar">
-    <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
-    <div class="linkbar" id="linkBar" style="display:none"><span id="linkText"></span><button id="linkClear">看全部形式卡</button></div>
     <div class="chips" id="chips"></div>
+    <div class="linkbar" id="linkBar" style="display:none"><span id="linkText"></span><button id="linkClear">看全部形式卡</button></div>
     <div class="xsearch" id="xsearch" style="display:none"></div>
   </div>
-</header>
+</div>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" style="display:none">没有匹配的卡片</div></main>
 
 <section class="tl" id="tl">
@@ -1366,6 +1383,16 @@ $('#iCopy').onclick = async () => {
     const mj = await MJ_P;
     if (mj) { MJ = mj.cards || {}; MJTAGS = mj.tags || []; MJORD = {}; (mj.order || []).forEach((k, i) => MJORD[k] = i); }
   } catch (e) { console.warn('mj-tags 载入失败', e); }
+  // 筛选区开关：手机上默认收起，桌面默认展开；状态记在本地
+  const ft = $('#filterToggle');
+  const setFilters = (open) => {
+    document.body.classList.toggle('filters-hidden', !open);
+    ft.textContent = open ? '筛选 ▴' : '筛选 ▾';
+    try { localStorage.setItem('mcFilters', open ? '1' : '0'); } catch { /* ignore */ }
+  };
+  const savedFilters = (() => { try { return localStorage.getItem('mcFilters'); } catch { return null; } })();
+  setFilters(savedFilters === null ? window.innerWidth > 860 : savedFilters === '1');
+  ft.onclick = () => setFilters(document.body.classList.contains('filters-hidden'));
   renderChips(); render();   // 风格标签是后加载的，重画一次筛选行与网格
   // 深链要尽早处理：后面还有 themes 的 fetch，慢一点就会让 #id 打不开
   const applyHash = () => {
