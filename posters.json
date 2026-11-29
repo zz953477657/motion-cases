@@ -576,5 +576,14 @@
  "rough-marker-doodle": 3.7,
  "rough-torn-paper": 3.6,
  "rough-stamp-seal": 2.3,
- "rough-scribble-annotate": 3.7
+ "rough-scribble-annotate": 3.7,
+ "mat-chrome-orb": 2.2,
+ "mat-glass-dispersion": 2.4,
+ "mat-liquid-metal": 2.6,
+ "mat-brushed-ring": 2.4,
+ "mat-smoke-fluid": 2.8,
+ "mat-ink-water": 3.0,
+ "mat-water-caustics": 2.6,
+ "mat-glass-droplets": 2.4,
+ "mat-frosted-panel": 2.4
 }
