@@ -530,5 +530,9 @@
  "rm2-venn-merge": 2.5,
  "rm2-waterfall-chart": 2.5,
  "rm2-uptime-strip": 2.5,
- "rm2-ridgeline": 2.5
+ "rm2-ridgeline": 2.5,
+ "rm2-blink-cut": 2.5,
+ "rm2-block-city": 2.5,
+ "rm2-crash-zoom": 2.5,
+ "rm2-domino-run": 2.5
 }
