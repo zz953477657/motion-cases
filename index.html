@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>形式案例库 · 558 张代码动画形式卡</title>
+<title>形式案例库 · 576 张代码动画形式卡</title>
 <style>
   :root{
     --bg:#0d0d10; --panel:#15151a; --line:#26262e; --ink:#ececf1; --muted:#8b8b98; --accent:#e0a458;
@@ -203,21 +203,21 @@
   .icard .ibadge{position:absolute;left:8px;top:8px;z-index:2;background:rgba(10,10,14,.78);border:1px solid rgba(255,255,255,.14);color:#cfcbd8;border-radius:5px;padding:1px 6px;font-size:10.5px;letter-spacing:.02em}
 </style>
 
-<meta name="description" content="558 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
+<meta name="description" content="576 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
 <link rel="canonical" href="https://zz953477657.github.io/motion-cases/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="形式案例库">
-<meta property="og:title" content="形式案例库 · 558 张代码动画形式卡">
-<meta property="og:description" content="558 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
+<meta property="og:title" content="形式案例库 · 576 张代码动画形式卡">
+<meta property="og:description" content="576 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
 <meta property="og:url" content="https://zz953477657.github.io/motion-cases/">
 <meta property="og:image" content="https://zz953477657.github.io/motion-cases/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="形式案例库封面：558 张代码动画形式卡，含四张示例静帧">
+<meta property="og:image:alt" content="形式案例库封面：576 张代码动画形式卡，含四张示例静帧">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="形式案例库 · 558 张代码动画形式卡">
-<meta name="twitter:description" content="558 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
+<meta name="twitter:title" content="形式案例库 · 576 张代码动画形式卡">
+<meta name="twitter:description" content="576 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
 <meta name="twitter:image" content="https://zz953477657.github.io/motion-cases/og.png">
 
 <style id="staticCss">
@@ -391,9 +391,9 @@ const CAT_ZH = {opening:'开场与收尾',typography:'文字与字卡',ui:'界�
 let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {};
 let IO = null;
 let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
-const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解','lineart-animation':'墨线动画'};
-const SRC_BADGE = {'shotcraft':'精选','remotion-official':'官方','penny-inspired':'灵感','remocn':'开源','fy-code-animation':'背景','vibeknow-theme':'画风','vibeknow-image':'图解','lineart-animation':'墨线'};
-const SRC_META = {'shotcraft':'代码生成 · shotcraft','remotion-official':'官方效果包 · Remotion','penny-inspired':'灵感实现 · 照着参考片写的代码','remocn':'Remocn 开源库 · MIT（转场为直接移植，其余按机制重写）','fy-code-animation':'fy 代码样例 · MIT（程序化背景）','vibeknow-theme':'VibeKnow 画风 · 照着官方美术方向重写','vibeknow-image':'VibeKnow 图解 · 照着官方图解版式重写','lineart-animation':'墨线动画 · 移植自 line-art-animation（MIT），步态/弹簧求解器原样复用'};
+const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解','lineart-animation':'墨线动画','three-js':'三维 3D','matter-js':'物理仿真','rough':'手绘粗糙'};
+const SRC_BADGE = {'shotcraft':'精选','remotion-official':'官方','penny-inspired':'灵感','remocn':'开源','fy-code-animation':'背景','vibeknow-theme':'画风','vibeknow-image':'图解','lineart-animation':'墨线','three-js':'3D','matter-js':'物理','rough':'手绘'};
+const SRC_META = {'shotcraft':'代码生成 · shotcraft','remotion-official':'官方效果包 · Remotion','penny-inspired':'灵感实现 · 照着参考片写的代码','remocn':'Remocn 开源库 · MIT（转场为直接移植，其余按机制重写）','fy-code-animation':'fy 代码样例 · MIT（程序化背景）','vibeknow-theme':'VibeKnow 画风 · 照着官方美术方向重写','vibeknow-image':'VibeKnow 图解 · 照着官方图解版式重写','lineart-animation':'墨线动画 · 移植自 line-art-animation（MIT），步态/弹簧求解器原样复用','three-js':'三维 3D · three.js（MIT），逐帧手动渲染','matter-js':'物理仿真 · matter-js（MIT），从第 0 帧重放保证确定','rough':'手绘粗糙 · rough.js（MIT），固定种子手绘线条'};
 
 const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t == null ? '' : t).replace(/[&<>"]/g, (m) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -427,7 +427,7 @@ function renderChips() {
   const row = document.createElement('div'); row.className = 'srow';
   const lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = '来源';
   row.appendChild(lbl);
-  ['all', 'shotcraft', 'remotion-official', 'penny-inspired', 'remocn', 'fy-code-animation', 'vibeknow-theme', 'vibeknow-image', 'lineart-animation'].forEach(k => row.appendChild(srcChip(SRC_ZH[k], k)));
+  ['all', 'shotcraft', 'remotion-official', 'penny-inspired', 'remocn', 'three-js', 'matter-js', 'rough', 'fy-code-animation', 'vibeknow-theme', 'vibeknow-image', 'lineart-animation'].forEach(k => row.appendChild(srcChip(SRC_ZH[k], k)));
   box.appendChild(row);
 }
 
