@@ -413,7 +413,7 @@
   "siblings": [
    {
     "id": "neon-frame-orbit-drop",
-    "name": "霓虹框先行描框后"
+    "name": "霓虹框先行描框，镜头绕页左→右弧线旋转"
    }
   ]
  },
@@ -545,7 +545,7 @@
   "siblings": [
    {
     "id": "research-card-stack-scroll",
-    "name": "深色论文卡每 12 帧一张沿右下轴线飞入中心"
+    "name": "深色论文卡每 12 帧一张沿右下轴线飞入中心叠压"
    },
    {
     "id": "rm-accordion-unfold",
@@ -558,7 +558,7 @@
   "siblings": [
    {
     "id": "card-stack",
-    "name": "一组模板卡（demo 9 张）从屏幕下方逐张"
+    "name": "一组模板卡（示例 9 张）从屏幕下方逐张弹入叠成一摞"
    },
    {
     "id": "rm-accordion-unfold",
@@ -571,11 +571,11 @@
   "siblings": [
    {
     "id": "card-stack",
-    "name": "一组模板卡（demo 9 张）从屏幕下方逐张"
+    "name": "一组模板卡（示例 9 张）从屏幕下方逐张弹入叠成一摞"
    },
    {
     "id": "research-card-stack-scroll",
-    "name": "深色论文卡每 12 帧一张沿右下轴线飞入中心"
+    "name": "深色论文卡每 12 帧一张沿右下轴线飞入中心叠压"
    }
   ]
  },
@@ -603,6 +603,341 @@
    {
     "id": "rm-simulated-cursor",
     "name": "模拟光标 · 走位点击"
+   }
+  ]
+ },
+ "mat-glass-dispersion": {
+  "group": "玻璃与磨砂",
+  "siblings": [
+   {
+    "id": "mat-glass-droplets",
+    "name": "玻璃上的水珠"
+   },
+   {
+    "id": "mat-frosted-panel",
+    "name": "磨砂玻璃板"
+   }
+  ]
+ },
+ "mat-glass-droplets": {
+  "group": "玻璃与磨砂",
+  "siblings": [
+   {
+    "id": "mat-glass-dispersion",
+    "name": "玻璃球 · 色散边"
+   },
+   {
+    "id": "mat-frosted-panel",
+    "name": "磨砂玻璃板"
+   }
+  ]
+ },
+ "mat-frosted-panel": {
+  "group": "玻璃与磨砂",
+  "siblings": [
+   {
+    "id": "mat-glass-dispersion",
+    "name": "玻璃球 · 色散边"
+   },
+   {
+    "id": "mat-glass-droplets",
+    "name": "玻璃上的水珠"
+   }
+  ]
+ },
+ "mat-chrome-orb": {
+  "group": "金属镜面",
+  "siblings": [
+   {
+    "id": "mat-liquid-metal",
+    "name": "液态金属 · 熔合"
+   },
+   {
+    "id": "mat-brushed-ring",
+    "name": "拉丝金属环"
+   }
+  ]
+ },
+ "mat-liquid-metal": {
+  "group": "金属镜面",
+  "siblings": [
+   {
+    "id": "mat-chrome-orb",
+    "name": "镜面球 · 影棚灯箱"
+   },
+   {
+    "id": "mat-brushed-ring",
+    "name": "拉丝金属环"
+   }
+  ]
+ },
+ "mat-brushed-ring": {
+  "group": "金属镜面",
+  "siblings": [
+   {
+    "id": "mat-chrome-orb",
+    "name": "镜面球 · 影棚灯箱"
+   },
+   {
+    "id": "mat-liquid-metal",
+    "name": "液态金属 · 熔合"
+   }
+  ]
+ },
+ "mat-smoke-fluid": {
+  "group": "体积流体",
+  "siblings": [
+   {
+    "id": "mat-ink-water",
+    "name": "墨入水 · 青底"
+   },
+   {
+    "id": "mat-water-caustics",
+    "name": "水面焦散"
+   }
+  ]
+ },
+ "mat-ink-water": {
+  "group": "体积流体",
+  "siblings": [
+   {
+    "id": "mat-smoke-fluid",
+    "name": "烟柱 · 底部光源"
+   },
+   {
+    "id": "mat-water-caustics",
+    "name": "水面焦散"
+   }
+  ]
+ },
+ "mat-water-caustics": {
+  "group": "体积流体",
+  "siblings": [
+   {
+    "id": "mat-smoke-fluid",
+    "name": "烟柱 · 底部光源"
+   },
+   {
+    "id": "mat-ink-water",
+    "name": "墨入水 · 青底"
+   }
+  ]
+ },
+ "three-glow-knot": {
+  "group": "三维转台",
+  "siblings": [
+   {
+    "id": "three-glass-orb",
+    "name": "玻璃球 · 内核发光"
+   },
+   {
+    "id": "three-wire-terrain",
+    "name": "线框地形 · 低空掠过"
+   },
+   {
+    "id": "three-fog-tunnel",
+    "name": "雾中隧道 · 方环推进"
+   }
+  ]
+ },
+ "three-glass-orb": {
+  "group": "三维转台",
+  "siblings": [
+   {
+    "id": "three-glow-knot",
+    "name": "金属结 · 三点光转台"
+   },
+   {
+    "id": "three-wire-terrain",
+    "name": "线框地形 · 低空掠过"
+   },
+   {
+    "id": "three-fog-tunnel",
+    "name": "雾中隧道 · 方环推进"
+   }
+  ]
+ },
+ "three-wire-terrain": {
+  "group": "三维转台",
+  "siblings": [
+   {
+    "id": "three-glow-knot",
+    "name": "金属结 · 三点光转台"
+   },
+   {
+    "id": "three-glass-orb",
+    "name": "玻璃球 · 内核发光"
+   },
+   {
+    "id": "three-fog-tunnel",
+    "name": "雾中隧道 · 方环推进"
+   }
+  ]
+ },
+ "three-fog-tunnel": {
+  "group": "三维转台",
+  "siblings": [
+   {
+    "id": "three-glow-knot",
+    "name": "金属结 · 三点光转台"
+   },
+   {
+    "id": "three-glass-orb",
+    "name": "玻璃球 · 内核发光"
+   },
+   {
+    "id": "three-wire-terrain",
+    "name": "线框地形 · 低空掠过"
+   }
+  ]
+ },
+ "three-particle-nebula": {
+  "group": "点云与粒子",
+  "siblings": [
+   {
+    "id": "three-point-wave",
+    "name": "点阵波 · 单源扩散"
+   }
+  ]
+ },
+ "three-point-wave": {
+  "group": "点云与粒子",
+  "siblings": [
+   {
+    "id": "three-particle-nebula",
+    "name": "粒子星云 · 向心收拢"
+   }
+  ]
+ },
+ "physics-domino-run": {
+  "group": "物理连锁倒下",
+  "siblings": [
+   {
+    "id": "physics-block-collapse",
+    "name": "积木塔 · 一击塌落"
+   }
+  ]
+ },
+ "physics-block-collapse": {
+  "group": "物理连锁倒下",
+  "siblings": [
+   {
+    "id": "physics-domino-run",
+    "name": "多米诺 · 连锁倒下"
+   }
+  ]
+ },
+ "physics-sand-drop": {
+  "group": "物理颗粒流",
+  "siblings": [
+   {
+    "id": "physics-magnet-field",
+    "name": "磁场铁屑 · 旋涡成形"
+   }
+  ]
+ },
+ "physics-magnet-field": {
+  "group": "物理颗粒流",
+  "siblings": [
+   {
+    "id": "physics-sand-drop",
+    "name": "物理沙落 · 三堆分流"
+   }
+  ]
+ },
+ "physics-newton-cradle": {
+  "group": "摆动与柔性",
+  "siblings": [
+   {
+    "id": "physics-cloth-wave",
+    "name": "布料起伏 · 风扫过"
+   }
+  ]
+ },
+ "physics-cloth-wave": {
+  "group": "摆动与柔性",
+  "siblings": [
+   {
+    "id": "physics-newton-cradle",
+    "name": "牛顿摆 · 能量传递"
+   }
+  ]
+ },
+ "rough-scribble-annotate": {
+  "group": "手绘批注",
+  "siblings": [
+   {
+    "id": "rough-marker-doodle",
+    "name": "马克笔涂鸦 · 三道高亮"
+   },
+   {
+    "id": "rough-crayon-chart",
+    "name": "蜡笔手绘 · 长高柱"
+   }
+  ]
+ },
+ "rough-marker-doodle": {
+  "group": "手绘批注",
+  "siblings": [
+   {
+    "id": "rough-scribble-annotate",
+    "name": "圈注批改 · 红笔三连"
+   },
+   {
+    "id": "rough-crayon-chart",
+    "name": "蜡笔手绘 · 长高柱"
+   }
+  ]
+ },
+ "rough-crayon-chart": {
+  "group": "手绘批注",
+  "siblings": [
+   {
+    "id": "rough-scribble-annotate",
+    "name": "圈注批改 · 红笔三连"
+   },
+   {
+    "id": "rough-marker-doodle",
+    "name": "马克笔涂鸦 · 三道高亮"
+   }
+  ]
+ },
+ "rough-torn-paper": {
+  "group": "纸张与印章",
+  "siblings": [
+   {
+    "id": "rough-stamp-seal",
+    "name": "印章 · 砸下已通审"
+   },
+   {
+    "id": "rough-pencil-sketch",
+    "name": "铅笔素描 · 一杯咖啡"
+   }
+  ]
+ },
+ "rough-stamp-seal": {
+  "group": "纸张与印章",
+  "siblings": [
+   {
+    "id": "rough-torn-paper",
+    "name": "撕纸 · 露出下一层"
+   },
+   {
+    "id": "rough-pencil-sketch",
+    "name": "铅笔素描 · 一杯咖啡"
+   }
+  ]
+ },
+ "rough-pencil-sketch": {
+  "group": "纸张与印章",
+  "siblings": [
+   {
+    "id": "rough-torn-paper",
+    "name": "撕纸 · 露出下一层"
+   },
+   {
+    "id": "rough-stamp-seal",
+    "name": "印章 · 砸下已通审"
    }
   ]
  }
