@@ -1,0 +1,1814 @@
+{
+ "version": 2,
+ "tags": [
+  {
+   "key": "3d-render",
+   "zh": "三维渲染",
+   "count": 25
+  },
+  {
+   "key": "shader",
+   "zh": "着色器材质",
+   "count": 22
+  },
+  {
+   "key": "physics",
+   "zh": "物理仿真",
+   "count": 11
+  },
+  {
+   "key": "neon-cyber",
+   "zh": "赛博霓虹",
+   "count": 6
+  },
+  {
+   "key": "cinematic",
+   "zh": "电影镜头",
+   "count": 20
+  },
+  {
+   "key": "impact",
+   "zh": "冲击动效",
+   "count": 17
+  },
+  {
+   "key": "ink",
+   "zh": "水墨笔意",
+   "count": 16
+  },
+  {
+   "key": "hand-drawn",
+   "zh": "手绘涂写",
+   "count": 31
+  },
+  {
+   "key": "paper",
+   "zh": "纸感拼贴",
+   "count": 15
+  },
+  {
+   "key": "halftone",
+   "zh": "网点丝印",
+   "count": 13
+  },
+  {
+   "key": "pixel",
+   "zh": "像素点阵",
+   "count": 2
+  },
+  {
+   "key": "low-poly",
+   "zh": "低多边形",
+   "count": 1
+  },
+  {
+   "key": "anime",
+   "zh": "动漫插画",
+   "count": 8
+  },
+  {
+   "key": "cartoon",
+   "zh": "卡通扁平",
+   "count": 6
+  },
+  {
+   "key": "minimal-vector",
+   "zh": "极简矢量",
+   "count": 6
+  },
+  {
+   "key": "swiss-grid",
+   "zh": "瑞士网格",
+   "count": 3
+  },
+  {
+   "key": "editorial",
+   "zh": "杂志版式",
+   "count": 5
+  },
+  {
+   "key": "kinetic-type",
+   "zh": "动态字体",
+   "count": 151
+  },
+  {
+   "key": "data-viz",
+   "zh": "数据图表",
+   "count": 70
+  },
+  {
+   "key": "ui-mockup",
+   "zh": "界面模拟",
+   "count": 76
+  },
+  {
+   "key": "glitch",
+   "zh": "故障显像",
+   "count": 15
+  },
+  {
+   "key": "grain",
+   "zh": "胶片颗粒",
+   "count": 12
+  },
+  {
+   "key": "spotlight",
+   "zh": "暗场聚光",
+   "count": 46
+  },
+  {
+   "key": "procedural",
+   "zh": "程序化背景",
+   "count": 6
+  }
+ ],
+ "order": [
+  "shader",
+  "physics",
+  "3d-render",
+  "ink",
+  "hand-drawn",
+  "paper",
+  "halftone",
+  "pixel",
+  "low-poly",
+  "anime",
+  "cartoon",
+  "neon-cyber",
+  "glitch",
+  "grain",
+  "swiss-grid",
+  "editorial",
+  "minimal-vector",
+  "procedural",
+  "impact",
+  "spotlight",
+  "cinematic",
+  "data-viz",
+  "ui-mockup",
+  "kinetic-type"
+ ],
+ "cards": {
+  "brand-ink-open": [
+   "ink"
+  ],
+  "crane-rise-reveal": [
+   "kinetic-type"
+  ],
+  "dataviz-landscape-open": [
+   "spotlight"
+  ],
+  "fracture": [
+   "3d-render"
+  ],
+  "grain-dissolve": [
+   "grain"
+  ],
+  "icon-field-colorize": [
+   "kinetic-type"
+  ],
+  "icon-flip-bloom": [
+   "ui-mockup"
+  ],
+  "input-morph-assemble": [
+   "ui-mockup"
+  ],
+  "insp-type-ring-ribbon": [
+   "kinetic-type"
+  ],
+  "letterspace-materialize": [
+   "hand-drawn"
+  ],
+  "logo-shrink-wordmark-lockup": [
+   "neon-cyber"
+  ],
+  "magician-card-flourish": [
+   "spotlight"
+  ],
+  "neon-triple-marquee": [
+   "neon-cyber"
+  ],
+  "orbit-ring-title-open": [
+   "spotlight"
+  ],
+  "rm-bauhaus-build": [
+   "kinetic-type"
+  ],
+  "rm2-cta-collapse-mark": [
+   "kinetic-type"
+  ],
+  "rm2-giant-mark-backdrop": [
+   "kinetic-type"
+  ],
+  "rm2-noise-forge-sting": [
+   "kinetic-type"
+  ],
+  "rm2-word-pullback": [
+   "kinetic-type"
+  ],
+  "shape-morph-lockup": [
+   "kinetic-type"
+  ],
+  "stroke-segment-build": [
+   "kinetic-type"
+  ],
+  "text-as-mask": [
+   "ui-mockup"
+  ],
+  "ui-strip-away-outro": [
+   "ui-mockup"
+  ],
+  "vk-anime": [
+   "anime"
+  ],
+  "vk-boardroom": [
+   "shader",
+   "cinematic"
+  ],
+  "vk-emblem": [
+   "minimal-vector"
+  ],
+  "vk-fairytale": [
+   "hand-drawn"
+  ],
+  "vk-flatheal": [
+   "minimal-vector"
+  ],
+  "vk-lianhuanhua": [
+   "ink"
+  ],
+  "vk-mapillu": [
+   "hand-drawn",
+   "paper",
+   "data-viz"
+  ],
+  "vk-neon": [
+   "neon-cyber"
+  ],
+  "vk-pixel": [
+   "pixel"
+  ],
+  "vk-uscartoon": [
+   "cartoon",
+   "impact"
+  ],
+  "blur-slide": [
+   "kinetic-type"
+  ],
+  "brace-expand": [
+   "kinetic-type"
+  ],
+  "countdown-arc-scatter": [
+   "kinetic-type"
+  ],
+  "error-retype": [
+   "kinetic-type"
+  ],
+  "flying-words": [
+   "kinetic-type"
+  ],
+  "font-weight-pump": [
+   "kinetic-type"
+  ],
+  "glitch-cycle": [
+   "glitch"
+  ],
+  "gradient-word-sweep": [
+   "kinetic-type"
+  ],
+  "insp-type-marquee-emotion": [
+   "kinetic-type"
+  ],
+  "karaoke-fill-sync": [
+   "kinetic-type"
+  ],
+  "lead-word-zoom-assemble": [
+   "kinetic-type"
+  ],
+  "letter-drop-physics": [
+   "physics",
+   "impact"
+  ],
+  "outline-word-fill": [
+   "kinetic-type"
+  ],
+  "paper-title-card": [
+   "kinetic-type"
+  ],
+  "pill-chip-slot-cycle-handled": [
+   "kinetic-type"
+  ],
+  "pill-slot-cycle": [
+   "kinetic-type"
+  ],
+  "rc-kerning-snap": [
+   "kinetic-type"
+  ],
+  "rc-period-drop": [
+   "impact"
+  ],
+  "rm-blur-out-up": [
+   "kinetic-type"
+  ],
+  "rm-caret-swap": [
+   "kinetic-type"
+  ],
+  "rm-centered-word-build": [
+   "kinetic-type"
+  ],
+  "rm-extrude-pop": [
+   "3d-render"
+  ],
+  "rm-fade-through": [
+   "kinetic-type"
+  ],
+  "rm-fog-rise": [
+   "kinetic-type"
+  ],
+  "rm-gooey-morph": [
+   "shader"
+  ],
+  "rm-gradient-scale-cut-text": [
+   "kinetic-type"
+  ],
+  "rm-infinite-marquee": [
+   "kinetic-type"
+  ],
+  "rm-inline-highlight": [
+   "kinetic-type"
+  ],
+  "rm-inline-pill-takeover": [
+   "kinetic-type"
+  ],
+  "rm-inline-word-roll": [
+   "kinetic-type"
+  ],
+  "rm-kinetic-center-build": [
+   "kinetic-type"
+  ],
+  "rm-kinetic-morph-text": [
+   "kinetic-type"
+  ],
+  "rm-line-by-line-slide": [
+   "kinetic-type"
+  ],
+  "rm-marker-highlight": [
+   "hand-drawn"
+  ],
+  "rm-mask-reveal-up": [
+   "kinetic-type"
+  ],
+  "rm-matrix-decode": [
+   "kinetic-type"
+  ],
+  "rm-micro-scale-fade": [
+   "kinetic-type"
+  ],
+  "rm-per-word-crossfade": [
+   "kinetic-type"
+  ],
+  "rm-perspective-marquee": [
+   "3d-render"
+  ],
+  "rm-perspective-squeeze": [
+   "kinetic-type"
+  ],
+  "rm-rush-type": [
+   "kinetic-type"
+  ],
+  "rm-scale-down-fade": [
+   "kinetic-type"
+  ],
+  "rm-shadow-sweep-text": [
+   "kinetic-type"
+  ],
+  "rm-shared-axis-y": [
+   "kinetic-type"
+  ],
+  "rm-shared-axis-z": [
+   "kinetic-type"
+  ],
+  "rm-sheen-slide-in": [
+   "shader"
+  ],
+  "rm-shimmer-sweep": [
+   "kinetic-type"
+  ],
+  "rm-short-slide-down": [
+   "kinetic-type"
+  ],
+  "rm-short-slide-right": [
+   "kinetic-type"
+  ],
+  "rm-spring-scale-in": [
+   "kinetic-type"
+  ],
+  "rm-squeeze-in": [
+   "kinetic-type"
+  ],
+  "rm-staggered-fade-up": [
+   "kinetic-type"
+  ],
+  "rm-strikethrough-replace": [
+   "kinetic-type"
+  ],
+  "rm-type-fossil": [
+   "kinetic-type"
+  ],
+  "rm-typed-split-wipe": [
+   "kinetic-type"
+  ],
+  "rm-value-swap": [
+   "kinetic-type"
+  ],
+  "rm-word-push": [
+   "kinetic-type"
+  ],
+  "rm-word-stack": [
+   "kinetic-type"
+  ],
+  "rm-word-stream": [
+   "kinetic-type"
+  ],
+  "rm2-blink-cut": [
+   "editorial"
+  ],
+  "rm2-caret-collapse": [
+   "kinetic-type"
+  ],
+  "rm2-caret-letter": [
+   "kinetic-type"
+  ],
+  "rm2-chromatic-wave": [
+   "shader"
+  ],
+  "rm2-chunk-stack": [
+   "kinetic-type"
+  ],
+  "rm2-clock-sweep": [
+   "kinetic-type"
+  ],
+  "rm2-cooling-type": [
+   "kinetic-type"
+  ],
+  "rm2-cut-off": [
+   "kinetic-type"
+  ],
+  "rm2-dynamic-letter": [
+   "kinetic-type"
+  ],
+  "rm2-echo-stack": [
+   "kinetic-type"
+  ],
+  "rm2-exactly": [
+   "kinetic-type"
+  ],
+  "rm2-filler-cut": [
+   "kinetic-type"
+  ],
+  "rm2-flow-arrow": [
+   "kinetic-type"
+  ],
+  "rm2-focus-front-swap": [
+   "kinetic-type"
+  ],
+  "rm2-glyph-relay": [
+   "kinetic-type"
+  ],
+  "rm2-gravity-grid": [
+   "physics"
+  ],
+  "rm2-grid-cell": [
+   "kinetic-type"
+  ],
+  "rm2-halftone-cut": [
+   "halftone",
+   "grain"
+  ],
+  "rm2-headline-to-line": [
+   "kinetic-type"
+  ],
+  "rm2-heat-trace": [
+   "data-viz"
+  ],
+  "rm2-hook-uncurl": [
+   "kinetic-type"
+  ],
+  "rm2-ink-underline": [
+   "ink"
+  ],
+  "rm2-kinetic-warp": [
+   "kinetic-type"
+  ],
+  "rm2-led-ticker": [
+   "kinetic-type"
+  ],
+  "rm2-letter-gate": [
+   "kinetic-type"
+  ],
+  "rm2-light-trail-write": [
+   "kinetic-type"
+  ],
+  "rm2-line-cascade": [
+   "kinetic-type"
+  ],
+  "rm2-line-relief": [
+   "3d-render"
+  ],
+  "rm2-moire-reveal": [
+   "glitch"
+  ],
+  "rm2-not-yet": [
+   "kinetic-type"
+  ],
+  "rm2-number-mosaic": [
+   "kinetic-type"
+  ],
+  "rm2-period-drop": [
+   "kinetic-type"
+  ],
+  "rm2-ring-text": [
+   "kinetic-type"
+  ],
+  "rm2-round-slam": [
+   "impact"
+  ],
+  "rm2-rubberband-word": [
+   "kinetic-type"
+  ],
+  "rm2-scan-reveal": [
+   "glitch"
+  ],
+  "rm2-script-cut": [
+   "kinetic-type"
+  ],
+  "rm2-slit-reveal": [
+   "ui-mockup"
+  ],
+  "rm2-slit-scan": [
+   "kinetic-type"
+  ],
+  "rm2-spine-turn": [
+   "kinetic-type"
+  ],
+  "rm2-split-word": [
+   "kinetic-type"
+  ],
+  "rm2-stripe-mask": [
+   "kinetic-type"
+  ],
+  "rm2-stripe-type": [
+   "kinetic-type"
+  ],
+  "rm2-strobe-words": [
+   "impact"
+  ],
+  "rm2-thread-weave": [
+   "kinetic-type"
+  ],
+  "rm2-tittle-drop": [
+   "kinetic-type"
+  ],
+  "rm2-type-repeater": [
+   "kinetic-type"
+  ],
+  "rm2-type-wall": [
+   "kinetic-type"
+  ],
+  "rm2-unit-grid": [
+   "kinetic-type"
+  ],
+  "rm2-weight-cut": [
+   "kinetic-type"
+  ],
+  "rm2-weight-wave": [
+   "kinetic-type"
+  ],
+  "rough-marker-doodle": [
+   "hand-drawn"
+  ],
+  "split-text-stagger": [
+   "kinetic-type"
+  ],
+  "text-column-converge": [
+   "kinetic-type"
+  ],
+  "title-demote-to-label": [
+   "kinetic-type"
+  ],
+  "type-caption-rounded-box": [
+   "kinetic-type"
+  ],
+  "type-karaoke-highlight": [
+   "kinetic-type"
+  ],
+  "type-shimmer-sweep": [
+   "shader"
+  ],
+  "vb-bold-type": [
+   "kinetic-type"
+  ],
+  "vb-chalkboard": [
+   "hand-drawn"
+  ],
+  "vb-letters3d": [
+   "3d-render"
+  ],
+  "vb-newsclip": [
+   "paper",
+   "halftone"
+  ],
+  "vb-pencilnote": [
+   "hand-drawn",
+   "halftone"
+  ],
+  "vb-risk-alert": [
+   "kinetic-type"
+  ],
+  "vb-us-editorial": [
+   "halftone"
+  ],
+  "vb-weisuo": [
+   "3d-render"
+  ],
+  "vb2-botanical": [
+   "hand-drawn"
+  ],
+  "vb2-doodle": [
+   "shader",
+   "hand-drawn"
+  ],
+  "vb2-howtoretro": [
+   "kinetic-type"
+  ],
+  "vb2-inkpoem": [
+   "ink"
+  ],
+  "vb2-jinshu": [
+   "shader"
+  ],
+  "vb2-poster": [
+   "hand-drawn",
+   "editorial"
+  ],
+  "vb2-ukiyoe": [
+   "ink",
+   "data-viz"
+  ],
+  "vertical-word-roll-blur-cycle": [
+   "kinetic-type"
+  ],
+  "vk-archive-paper": [
+   "paper",
+   "grain"
+  ],
+  "vk-artdeco": [
+   "editorial"
+  ],
+  "vk-artnouveau": [
+   "hand-drawn"
+  ],
+  "vk-baimiao": [
+   "ink"
+  ],
+  "vk-botanical": [
+   "hand-drawn"
+  ],
+  "vk-chibi": [
+   "cartoon"
+  ],
+  "vk-collage": [
+   "paper"
+  ],
+  "vk-crayon": [
+   "hand-drawn"
+  ],
+  "vk-doodle": [
+   "hand-drawn"
+  ],
+  "vk-foodillu": [
+   "hand-drawn"
+  ],
+  "vk-ghibli": [
+   "anime"
+  ],
+  "vk-gongbi": [
+   "ink"
+  ],
+  "vk-grainy": [
+   "grain"
+  ],
+  "vk-guochao": [
+   "paper",
+   "impact"
+  ],
+  "vk-jianzhi": [
+   "paper"
+  ],
+  "vk-kidsbook": [
+   "hand-drawn"
+  ],
+  "vk-linecolor": [
+   "hand-drawn"
+  ],
+  "vk-minline": [
+   "minimal-vector"
+  ],
+  "vk-nordic": [
+   "minimal-vector"
+  ],
+  "vk-papercraft": [
+   "3d-render",
+   "paper"
+  ],
+  "vk-pop": [
+   "halftone",
+   "anime",
+   "cartoon"
+  ],
+  "vk-qinglv": [
+   "ink"
+  ],
+  "vk-riso": [
+   "halftone"
+  ],
+  "vk-shuimo": [
+   "ink"
+  ],
+  "vk-silhouette": [
+   "paper"
+  ],
+  "vk-swiss-grid": [
+   "swiss-grid"
+  ],
+  "vk-thickatmo": [
+   "cinematic"
+  ],
+  "vk-ukiyoe": [
+   "ink"
+  ],
+  "vk-vintageposter": [
+   "halftone",
+   "grain"
+  ],
+  "vk-watercolor": [
+   "hand-drawn"
+  ],
+  "vk-whiteboard": [
+   "hand-drawn"
+  ],
+  "vk-woodcut": [
+   "halftone"
+  ],
+  "word-relay-filmstrip": [
+   "kinetic-type"
+  ],
+  "word-relay-geometry": [
+   "shader"
+  ],
+  "autolayout-gap-dial": [
+   "ui-mockup"
+  ],
+  "avatar-bracket-carousel": [
+   "ui-mockup"
+  ],
+  "bento-light-up": [
+   "ui-mockup"
+  ],
+  "bezier-source-converge-merge": [
+   "ui-mockup"
+  ],
+  "card-stack": [
+   "ui-mockup"
+  ],
+  "carousel-3d": [
+   "ui-mockup"
+  ],
+  "cast-ensemble": [
+   "ui-mockup"
+  ],
+  "chip-grid-single-select-blackout": [
+   "ui-mockup"
+  ],
+  "cloner-depth-echo": [
+   "ui-mockup"
+  ],
+  "contact-shadow-lift": [
+   "paper"
+  ],
+  "doc-park-left-pill-deal": [
+   "ui-mockup"
+  ],
+  "fy-dot-grid": [
+   "procedural"
+  ],
+  "glass-pill-dictation-typing": [
+   "shader"
+  ],
+  "hashtag-to-pill-materialize": [
+   "ui-mockup"
+  ],
+  "insp-bauhaus-flag-grid": [
+   "ui-mockup"
+  ],
+  "integration-hub-map": [
+   "ui-mockup"
+  ],
+  "list-reveal": [
+   "ui-mockup"
+  ],
+  "neon-frame-orbit-drop": [
+   "neon-cyber"
+  ],
+  "palette-theme-ripple": [
+   "ui-mockup"
+  ],
+  "panel-to-canvas": [
+   "ui-mockup"
+  ],
+  "picker-carousel-feature-cycle": [
+   "ui-mockup"
+  ],
+  "product-card-progressive-assemble": [
+   "ui-mockup"
+  ],
+  "radial-wave": [
+   "ui-mockup"
+  ],
+  "rm-cursor-gravity": [
+   "ui-mockup"
+  ],
+  "rm-exploded-view": [
+   "impact"
+  ],
+  "rm-rolodex-flip": [
+   "ui-mockup"
+  ],
+  "rm-search-reveal": [
+   "ui-mockup"
+  ],
+  "rm2-agent-run": [
+   "ui-mockup"
+  ],
+  "rm2-audit-boxes": [
+   "data-viz"
+  ],
+  "rm2-border-beam": [
+   "ui-mockup"
+  ],
+  "rm2-card-fan": [
+   "ui-mockup"
+  ],
+  "rm2-card-push-line": [
+   "ui-mockup"
+  ],
+  "rm2-card-swipe-cover": [
+   "ui-mockup"
+  ],
+  "rm2-code-morph": [
+   "ui-mockup"
+  ],
+  "rm2-device-grows-around": [
+   "ui-mockup"
+  ],
+  "rm2-disc-pop": [
+   "ui-mockup"
+  ],
+  "rm2-drop-upload": [
+   "ui-mockup"
+  ],
+  "rm2-github-sponsors": [
+   "ui-mockup"
+  ],
+  "rm2-glass-code-block": [
+   "shader"
+  ],
+  "rm2-glow-born-card": [
+   "ui-mockup"
+  ],
+  "rm2-heat-drain-reveal": [
+   "ui-mockup"
+  ],
+  "rm2-infinite-bento-pan": [
+   "ui-mockup"
+  ],
+  "rm2-keystroke": [
+   "ui-mockup"
+  ],
+  "rm2-layout-guides": [
+   "editorial"
+  ],
+  "rm2-live-code-compilation": [
+   "ui-mockup"
+  ],
+  "rm2-macro-tab-name": [
+   "ui-mockup"
+  ],
+  "rm2-moves-up": [
+   "ui-mockup"
+  ],
+  "rm2-node-trail": [
+   "ui-mockup"
+  ],
+  "rm2-phrase-list-bridge": [
+   "ui-mockup"
+  ],
+  "rm2-redline-measure": [
+   "ui-mockup"
+  ],
+  "rm2-reels-feed": [
+   "ui-mockup"
+  ],
+  "rm2-rim-draw-card": [
+   "ui-mockup"
+  ],
+  "rm2-scan-fix": [
+   "ui-mockup"
+  ],
+  "rm2-selection-snap": [
+   "ui-mockup"
+  ],
+  "rm2-swipe-deck": [
+   "paper"
+  ],
+  "rm2-terminal-simulator": [
+   "ui-mockup"
+  ],
+  "rm2-toolbar-unfurl": [
+   "ui-mockup"
+  ],
+  "rm2-window-trail": [
+   "ui-mockup"
+  ],
+  "segmented-thumb-hero": [
+   "ui-mockup"
+  ],
+  "value-stagger-gradient": [
+   "ui-mockup"
+  ],
+  "vb-feltnotes": [
+   "ui-mockup"
+  ],
+  "vb-kanban": [
+   "ui-mockup"
+  ],
+  "vb-kapian": [
+   "ui-mockup"
+  ],
+  "vb-pincards": [
+   "ui-mockup"
+  ],
+  "vb-steplist": [
+   "ui-mockup"
+  ],
+  "vb2-biji": [
+   "hand-drawn"
+  ],
+  "vb2-doodleh": [
+   "hand-drawn",
+   "ui-mockup"
+  ],
+  "vk-scifi": [
+   "neon-cyber",
+   "glitch",
+   "ui-mockup"
+  ],
+  "voice-waveform-live": [
+   "ui-mockup"
+  ],
+  "wireframe-draw-on": [
+   "ui-mockup"
+  ],
+  "basic-3d-scene": [
+   "3d-render"
+  ],
+  "bullet-time-freeze-orbit": [
+   "cinematic"
+  ],
+  "cursor-flyover": [
+   "ui-mockup"
+  ],
+  "drone-dive-landing": [
+   "3d-render",
+   "impact"
+  ],
+  "exploded-view": [
+   "3d-render",
+   "impact"
+  ],
+  "graze-face-tour": [
+   "ui-mockup"
+  ],
+  "insp-auditorium-beam": [
+   "cinematic"
+  ],
+  "insp-porthole-cosmos": [
+   "shader"
+  ],
+  "overhead-tabletop-drop": [
+   "cinematic"
+  ],
+  "pull-back-isolation": [
+   "cinematic"
+  ],
+  "rm-dolly-zoom": [
+   "cinematic"
+  ],
+  "rm-parallax-depth": [
+   "cinematic"
+  ],
+  "rm2-block-city": [
+   "cinematic"
+  ],
+  "rm2-caret-dolly": [
+   "cinematic"
+  ],
+  "rm2-focus-pan-text": [
+   "cinematic"
+  ],
+  "rm2-glass-code-walk": [
+   "cinematic"
+  ],
+  "rm2-macro-letter-pan": [
+   "cinematic"
+  ],
+  "rm2-terminal-cursor-zoom": [
+   "cinematic"
+  ],
+  "steep-tilt-glide": [
+   "3d-render"
+  ],
+  "terminal-3d": [
+   "3d-render"
+  ],
+  "three-wire-terrain": [
+   "3d-render"
+  ],
+  "tilt-reveal": [
+   "cinematic"
+  ],
+  "vk-lowpoly": [
+   "low-poly"
+  ],
+  "fy-flow-field": [
+   "procedural"
+  ],
+  "fy-grain-noise": [
+   "grain",
+   "procedural"
+  ],
+  "fy-particle-atmosphere": [
+   "grain",
+   "procedural"
+  ],
+  "la-canal": [
+   "ink"
+  ],
+  "la-daynight": [
+   "ink"
+  ],
+  "la-runner": [
+   "ink"
+  ],
+  "la-tiphat": [
+   "ink"
+  ],
+  "la-walker": [
+   "ink"
+  ],
+  "la-wind": [
+   "ink"
+  ],
+  "mat-chrome-orb": [
+   "shader"
+  ],
+  "mat-glass-dispersion": [
+   "shader"
+  ],
+  "physics-sand-drop": [
+   "physics"
+  ],
+  "rm2-backdrop": [
+   "cinematic"
+  ],
+  "rm2-dot-globe": [
+   "cinematic"
+  ],
+  "rm2-polaroid": [
+   "hand-drawn"
+  ],
+  "rm2-stage": [
+   "3d-render"
+  ],
+  "rm2-tiny-planet": [
+   "cinematic"
+  ],
+  "rm2-turntable": [
+   "3d-render"
+  ],
+  "rough-pencil-sketch": [
+   "hand-drawn"
+  ],
+  "three-particle-nebula": [
+   "3d-render"
+  ],
+  "vb2-govservice": [
+   "paper"
+  ],
+  "vb2-quanjing": [
+   "procedural"
+  ],
+  "vb2-scene": [
+   "cinematic"
+  ],
+  "vb2-weisuogeneral": [
+   "cinematic"
+  ],
+  "vb2-zhuomian": [
+   "ui-mockup"
+  ],
+  "vk-cubism": [
+   "3d-render",
+   "anime"
+  ],
+  "vk-flatvector": [
+   "minimal-vector",
+   "data-viz"
+  ],
+  "vk-gradient": [
+   "shader",
+   "procedural"
+  ],
+  "vk-haring": [
+   "hand-drawn",
+   "cartoon"
+  ],
+  "vk-matisse": [
+   "paper"
+  ],
+  "vk-mbe": [
+   "cartoon"
+  ],
+  "vk-monet": [
+   "hand-drawn"
+  ],
+  "vk-munch": [
+   "anime"
+  ],
+  "vk-seurat": [
+   "halftone"
+  ],
+  "axis-rescale-shock": [
+   "data-viz"
+  ],
+  "before-after-slider-scrub": [
+   "data-viz"
+  ],
+  "brake-reticle-lock": [
+   "data-viz"
+  ],
+  "changelog-scroll-brake": [
+   "data-viz"
+  ],
+  "needle-sweep-selftest": [
+   "data-viz"
+  ],
+  "oscilloscope-stream": [
+   "data-viz"
+  ],
+  "rc-abacus-count": [
+   "data-viz"
+  ],
+  "rc-galton-stack": [
+   "data-viz"
+  ],
+  "rm-animated-bar-chart": [
+   "data-viz"
+  ],
+  "rm-animated-line-chart": [
+   "data-viz"
+  ],
+  "rm-isometric-build": [
+   "data-viz"
+  ],
+  "rm-orbit-lock": [
+   "data-viz"
+  ],
+  "rm-slot-machine-roll": [
+   "data-viz"
+  ],
+  "rm2-abacus-count": [
+   "spotlight"
+  ],
+  "rm2-activity-rings": [
+   "data-viz"
+  ],
+  "rm2-area-compare": [
+   "data-viz"
+  ],
+  "rm2-balance-beam": [
+   "data-viz"
+  ],
+  "rm2-beeswarm": [
+   "data-viz"
+  ],
+  "rm2-candle-rally": [
+   "impact"
+  ],
+  "rm2-concentric-scale": [
+   "data-viz"
+  ],
+  "rm2-contribution-heatmap": [
+   "data-viz"
+  ],
+  "rm2-distribution-shift": [
+   "data-viz"
+  ],
+  "rm2-domino-run": [
+   "physics"
+  ],
+  "rm2-dot-map": [
+   "data-viz"
+  ],
+  "rm2-dot-sort": [
+   "data-viz"
+  ],
+  "rm2-dumbbell-shift": [
+   "data-viz"
+  ],
+  "rm2-figure-to-label": [
+   "data-viz"
+  ],
+  "rm2-fourier-sum": [
+   "data-viz"
+  ],
+  "rm2-galton-stack": [
+   "data-viz"
+  ],
+  "rm2-graph-relayout": [
+   "data-viz"
+  ],
+  "rm2-hex-fill": [
+   "data-viz"
+  ],
+  "rm2-ipo-open": [
+   "data-viz"
+  ],
+  "rm2-leaderboard-climb": [
+   "data-viz"
+  ],
+  "rm2-log-rescale": [
+   "data-viz"
+  ],
+  "rm2-number-wheel": [
+   "data-viz"
+  ],
+  "rm2-pixel-bars": [
+   "pixel",
+   "data-viz"
+  ],
+  "rm2-quadrant-plot": [
+   "data-viz"
+  ],
+  "rm2-radar-compare": [
+   "data-viz"
+  ],
+  "rm2-radial-bars": [
+   "data-viz"
+  ],
+  "rm2-rank-climb": [
+   "data-viz"
+  ],
+  "rm2-ridgeline": [
+   "data-viz"
+  ],
+  "rm2-rolling-number": [
+   "data-viz"
+  ],
+  "rm2-sankey-flow": [
+   "data-viz"
+  ],
+  "rm2-slope-chart": [
+   "data-viz"
+  ],
+  "rm2-sparkline-thread": [
+   "data-viz"
+  ],
+  "rm2-stacked-shift": [
+   "data-viz"
+  ],
+  "rm2-streamgraph": [
+   "data-viz"
+  ],
+  "rm2-token-tags": [
+   "ui-mockup"
+  ],
+  "rm2-treemap-split": [
+   "data-viz"
+  ],
+  "rm2-uptime-strip": [
+   "glitch"
+  ],
+  "rm2-venn-merge": [
+   "data-viz"
+  ],
+  "rm2-waterfall-chart": [
+   "data-viz"
+  ],
+  "rm2-x-followers-overview": [
+   "ui-mockup"
+  ],
+  "tape-scroll-fixed-pointer": [
+   "data-viz"
+  ],
+  "timeline-travel": [
+   "data-viz"
+  ],
+  "unit-dot-swarm-regroup": [
+   "data-viz"
+  ],
+  "vb-cascade": [
+   "data-viz"
+  ],
+  "vb-dataflat": [
+   "data-viz"
+  ],
+  "vb-datahook": [
+   "data-viz"
+  ],
+  "vb-datailus": [
+   "data-viz"
+  ],
+  "vb-flowpurple": [
+   "data-viz"
+  ],
+  "vb-jiegou": [
+   "data-viz"
+  ],
+  "vb-linearflow": [
+   "data-viz"
+  ],
+  "vb-mindmap": [
+   "data-viz"
+  ],
+  "vb-sanlan": [
+   "data-viz"
+  ],
+  "vb-seriftimeline": [
+   "data-viz"
+  ],
+  "vb-xunhuan": [
+   "cartoon"
+  ],
+  "vb-zhuzhuang": [
+   "data-viz"
+  ],
+  "vb2-isometric": [
+   "3d-render",
+   "ui-mockup"
+  ],
+  "vb2-nutrition": [
+   "data-viz"
+  ],
+  "vb2-shangwu": [
+   "swiss-grid"
+  ],
+  "vk-infographic": [
+   "data-viz"
+  ],
+  "vk-iso": [
+   "3d-render",
+   "minimal-vector"
+  ],
+  "barn-door-split": [
+   "kinetic-type"
+  ],
+  "beat-step-list-theme-cycle": [
+   "kinetic-type"
+  ],
+  "blinds-slice": [
+   "3d-render"
+  ],
+  "bottom-push-stack-wipe": [
+   "physics"
+  ],
+  "card-flip-reveal": [
+   "3d-render",
+   "ui-mockup"
+  ],
+  "card-flock-tumble": [
+   "shader",
+   "3d-render",
+   "ui-mockup"
+  ],
+  "circle-match-iris": [
+   "data-viz"
+  ],
+  "comic-panel-split": [
+   "anime"
+  ],
+  "flash-cut": [
+   "kinetic-type"
+  ],
+  "glitch-displace": [
+   "glitch"
+  ],
+  "gradient-transition": [
+   "kinetic-type"
+  ],
+  "ink-bleed-reveal": [
+   "kinetic-type"
+  ],
+  "invisible-cut": [
+   "kinetic-type"
+  ],
+  "jump-cut-punch-in": [
+   "kinetic-type"
+  ],
+  "letterform-zoom": [
+   "kinetic-type"
+  ],
+  "light-leak-burn": [
+   "kinetic-type"
+  ],
+  "line-carry-transition": [
+   "kinetic-type"
+  ],
+  "mask-wipe": [
+   "kinetic-type"
+  ],
+  "mosaic-reframe": [
+   "kinetic-type"
+  ],
+  "paparazzi-flash": [
+   "kinetic-type"
+  ],
+  "quad-split-parallel-scenes": [
+   "kinetic-type"
+  ],
+  "rc-icon-scatter": [
+   "kinetic-type"
+  ],
+  "rc-iris-wipe": [
+   "kinetic-type"
+  ],
+  "rc-whip-pan": [
+   "kinetic-type"
+  ],
+  "rm-cloth-reveal": [
+   "physics"
+  ],
+  "rm-puzzle-snap": [
+   "kinetic-type"
+  ],
+  "rm2-band-open": [
+   "kinetic-type"
+  ],
+  "rm2-band-shift": [
+   "kinetic-type"
+  ],
+  "rm2-chart-morph": [
+   "data-viz"
+  ],
+  "rm2-chat-to-preview-layout": [
+   "editorial",
+   "ui-mockup"
+  ],
+  "rm2-chore-fold": [
+   "kinetic-type"
+  ],
+  "rm2-crash-zoom": [
+   "impact"
+  ],
+  "rm2-ember-burn": [
+   "kinetic-type"
+  ],
+  "rm2-flood-sting": [
+   "kinetic-type"
+  ],
+  "rm2-gear-shift": [
+   "kinetic-type"
+  ],
+  "rm2-hot-slab-morph": [
+   "shader"
+  ],
+  "rm2-hyperspace": [
+   "kinetic-type"
+  ],
+  "rm2-iris-wipe": [
+   "kinetic-type"
+  ],
+  "rm2-light-leak": [
+   "kinetic-type"
+  ],
+  "rm2-paper-tear": [
+   "kinetic-type"
+  ],
+  "rm2-path-ride": [
+   "kinetic-type"
+  ],
+  "rm2-press-warp-dive": [
+   "kinetic-type"
+  ],
+  "rm2-slash-wipe": [
+   "kinetic-type"
+  ],
+  "rm2-slide-doors": [
+   "kinetic-type"
+  ],
+  "rm2-thin-slab": [
+   "kinetic-type"
+  ],
+  "rm2-tv-power-off": [
+   "kinetic-type"
+  ],
+  "rm2-venetian-blinds": [
+   "kinetic-type"
+  ],
+  "rm2-wake-wipe": [
+   "kinetic-type"
+  ],
+  "sakuga-timing-shift": [
+   "kinetic-type"
+  ],
+  "tr-clock-iris": [
+   "kinetic-type"
+  ],
+  "tr-flip-card-3d": [
+   "3d-render"
+  ],
+  "tr-wipe-bars": [
+   "kinetic-type"
+  ],
+  "trailer-bumper": [
+   "kinetic-type"
+  ],
+  "versus-slam": [
+   "kinetic-type"
+  ],
+  "white-flash-logo-simplify-cut": [
+   "shader"
+  ],
+  "assemble-then-type-flyin": [
+   "3d-render"
+  ],
+  "attention-bounce": [
+   "spotlight"
+  ],
+  "aurora-bloom-bg-flip": [
+   "spotlight"
+  ],
+  "brand-frame-snap": [
+   "spotlight"
+  ],
+  "fx-camera-motion-blur": [
+   "spotlight"
+  ],
+  "fx-light-leak": [
+   "spotlight"
+  ],
+  "fx-motion-blur-trail": [
+   "spotlight"
+  ],
+  "fx-starburst-flare": [
+   "spotlight"
+  ],
+  "hit-counter": [
+   "anime",
+   "impact"
+  ],
+  "impact-burst-kit": [
+   "impact"
+  ],
+  "insp-handdrawn-garden": [
+   "hand-drawn"
+  ],
+  "insp-paper-collage": [
+   "paper"
+  ],
+  "insp-rgb-tear-title": [
+   "glitch"
+  ],
+  "mat-smoke-fluid": [
+   "shader"
+  ],
+  "misregistration-hit": [
+   "halftone",
+   "impact"
+  ],
+  "orb-flyline-relay": [
+   "spotlight"
+  ],
+  "physics-block-collapse": [
+   "physics"
+  ],
+  "physics-newton-cradle": [
+   "physics"
+  ],
+  "radial-ripple-phone-chips": [
+   "spotlight"
+  ],
+  "rc-crt-wordmark": [
+   "glitch"
+  ],
+  "reticle-lock-on": [
+   "ui-mockup"
+  ],
+  "rm-anamorphic-flare": [
+   "spotlight"
+  ],
+  "rm-brick-mosaic": [
+   "spotlight"
+  ],
+  "rm-comic-panels": [
+   "anime",
+   "impact"
+  ],
+  "rm-confetti": [
+   "physics"
+  ],
+  "rm-drift": [
+   "spotlight"
+  ],
+  "rm-duotone-beat": [
+   "halftone"
+  ],
+  "rm-ecosystem-constellation": [
+   "spotlight"
+  ],
+  "rm-flock-form": [
+   "spotlight"
+  ],
+  "rm-gravity-pile": [
+   "physics"
+  ],
+  "rm-impact-shake": [
+   "impact"
+  ],
+  "rm-inflate": [
+   "spotlight"
+  ],
+  "rm-life-grid": [
+   "spotlight"
+  ],
+  "rm-liquid-fill": [
+   "shader"
+  ],
+  "rm-long-shadow": [
+   "3d-render"
+  ],
+  "rm-mondrian-split": [
+   "spotlight"
+  ],
+  "rm-pendulum-wave": [
+   "spotlight"
+  ],
+  "rm-phyllotaxis": [
+   "spotlight"
+  ],
+  "rm-radial-burst": [
+   "spotlight"
+  ],
+  "rm-rgb-glitch-text": [
+   "glitch"
+  ],
+  "rm-riso-print": [
+   "halftone",
+   "grain"
+  ],
+  "rm-shader-caustics": [
+   "shader"
+  ],
+  "rm-shader-light-tunnel": [
+   "spotlight"
+  ],
+  "rm-shader-strata": [
+   "spotlight"
+  ],
+  "rm-shader-text-reveal": [
+   "shader"
+  ],
+  "rm-shader-weave": [
+   "physics"
+  ],
+  "rm-squiggle": [
+   "hand-drawn"
+  ],
+  "rm-squircle-wave": [
+   "spotlight"
+  ],
+  "rm-string-art": [
+   "spotlight"
+  ],
+  "rm-synthwave": [
+   "spotlight"
+  ],
+  "rm-topo-lines": [
+   "spotlight"
+  ],
+  "rm-trim-burst": [
+   "spotlight"
+  ],
+  "rm-truchet-flip": [
+   "spotlight"
+  ],
+  "rm2-ascii-render": [
+   "spotlight"
+  ],
+  "rm2-beam-split": [
+   "spotlight"
+  ],
+  "rm2-beam-sweep": [
+   "ui-mockup"
+  ],
+  "rm2-bloom-ring": [
+   "spotlight"
+  ],
+  "rm2-blueprint": [
+   "hand-drawn"
+  ],
+  "rm2-boss-bar": [
+   "impact"
+  ],
+  "rm2-camera-lens": [
+   "spotlight"
+  ],
+  "rm2-crt-screen": [
+   "glitch",
+   "swiss-grid"
+  ],
+  "rm2-crumple-toss": [
+   "spotlight"
+  ],
+  "rm2-halftone-print": [
+   "halftone"
+  ],
+  "rm2-hologram": [
+   "shader"
+  ],
+  "rm2-ink-bloom": [
+   "spotlight"
+  ],
+  "rm2-intelligence-glow": [
+   "spotlight"
+  ],
+  "rm2-light-burn-to-line": [
+   "spotlight"
+  ],
+  "rm2-line-boil": [
+   "hand-drawn"
+  ],
+  "rm2-neon-sign": [
+   "neon-cyber"
+  ],
+  "rm2-paper-sticker": [
+   "paper",
+   "grain"
+  ],
+  "rm2-paper-wobble": [
+   "paper"
+  ],
+  "rm2-pixel-sort": [
+   "spotlight"
+  ],
+  "rm2-scribble-circle": [
+   "hand-drawn",
+   "grain"
+  ],
+  "rm2-security-cam": [
+   "grain"
+  ],
+  "rm2-speed-lines": [
+   "spotlight"
+  ],
+  "rm2-sustained-glitch": [
+   "glitch"
+  ],
+  "rm2-underwater-ripple": [
+   "spotlight"
+  ],
+  "rm2-vhs-filter": [
+   "glitch",
+   "grain"
+  ],
+  "rm2-x-ray-scan": [
+   "hand-drawn",
+   "glitch"
+  ],
+  "scan-bracket-sweep": [
+   "spotlight"
+  ],
+  "scanline-annotate-focus": [
+   "glitch"
+  ],
+  "scanline-assemble-flyin": [
+   "glitch"
+  ],
+  "sheen-sweep": [
+   "spotlight"
+  ],
+  "spotlight-sweep": [
+   "spotlight"
+  ]
+ }
+}
