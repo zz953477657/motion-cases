@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 35
+   "count": 40
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 26
+   "count": 27
   },
   {
    "key": "physics",
@@ -104,12 +104,12 @@
   {
    "key": "glitch",
    "zh": "故障显像",
-   "count": 15
+   "count": 17
   },
   {
    "key": "grain",
    "zh": "胶片颗粒",
-   "count": 12
+   "count": 13
   },
   {
    "key": "spotlight",
@@ -943,6 +943,9 @@
   "segmented-thumb-hero": [
    "ui-mockup"
   ],
+  "three-outline-select": [
+   "3d-render"
+  ],
   "value-stagger-gradient": [
    "ui-mockup"
   ],
@@ -1112,6 +1115,14 @@
   ],
   "rough-pencil-sketch": [
    "hand-drawn"
+  ],
+  "three-film-grain": [
+   "3d-render",
+   "glitch",
+   "grain"
+  ],
+  "three-gtao-ambient": [
+   "3d-render"
   ],
   "three-marching-blob": [
    "shader",
@@ -1835,11 +1846,19 @@
   "three-bloom-rings": [
    "3d-render"
   ],
+  "three-glitch-digital": [
+   "shader",
+   "3d-render",
+   "glitch"
+  ],
   "three-halftone-solid": [
    "3d-render",
    "halftone"
   ],
   "three-instance-wave": [
+   "3d-render"
+  ],
+  "three-lens-flare": [
    "3d-render"
   ],
   "three-tube-light": [

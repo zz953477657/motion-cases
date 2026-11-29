@@ -595,5 +595,10 @@
  "three-bloom-rings": 2.6,
  "three-dof-bokeh": 2.4,
  "three-halftone-solid": 2.6,
- "three-afterimage-trail": 2.8
+ "three-afterimage-trail": 2.8,
+ "three-gtao-ambient": 2.6,
+ "three-film-grain": 2.4,
+ "three-lens-flare": 2.2,
+ "three-outline-select": 2.4,
+ "three-glitch-digital": 2.2
 }
