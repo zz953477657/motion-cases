@@ -1154,7 +1154,7 @@ function hopThemes(t) {
     list.forEach(th => {
       const key = th.mode + ':' + th.theme;
       if (seen.has(key) || names.has(th.name)) return;
-      seen.add(key);
+      seen.add(key); names.add(th.name);      // 全局按名字去重：同名画风只出现一次
       out.push({ mode: th.mode, theme: th.theme, name: th.name, via: c.name, id: c.id });
     });
   });
