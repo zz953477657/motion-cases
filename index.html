@@ -52,6 +52,11 @@
   .linkbar button:hover{background:rgba(255,255,255,.12)}
   .tcards{margin-top:8px;background:rgba(224,178,92,.14);border:1px solid rgba(224,178,92,.4);color:#EBD9B4;font-size:12px;padding:5px 10px;border-radius:7px;cursor:pointer}
   .tcards:hover{background:rgba(224,178,92,.24)}
+  .thop{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:9px;padding-top:9px;border-top:1px dashed rgba(255,255,255,.08)}
+  .thop>span{color:#6b6b78;font-size:11.5px;letter-spacing:.02em}
+  .thop button{font:inherit;font-size:11.5px;padding:4px 9px;border-radius:7px;cursor:pointer;
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.11);color:#b9b9c4}
+  .thop button:hover{background:rgba(224,178,92,.12);border-color:rgba(224,178,92,.45);color:#EBD9B4}
   .tcards[disabled]{opacity:.45;cursor:default}
   .chip.sep{margin-left:8px}
   .exp{margin-top:12px;border:1px solid #26262e;border-radius:10px;padding:12px 14px;background:#111116}
@@ -1136,6 +1141,35 @@ function renderThemeChips() {
   const mc = themeModes();
   Object.keys(TMODE_ZH).filter(k => k !== 'all').forEach(k => { if (mc[k]) box.appendChild(mk(`${TMODE_ZH[k]} ${mc[k]}`, k)); });
 }
+// 这张画风推荐的 3 张卡，各自还适合哪些别的调子 —— 用「同一张卡」把画风连成网
+function hopThemes(t) {
+  const rec = TC[t.mode + ':' + t.id];
+  if (!rec || !rec.cards || !CARDTH) return [];
+  const self = t.mode + ':' + t.id;
+  const seen = new Set([self]);
+  const names = new Set([t.name]);          // 同名画风（freeform / replica 各一份）不互相跳，避免看起来像自己
+  const out = [];
+  rec.cards.forEach(c => {
+    const list = (CARDTH[c.id] && CARDTH[c.id].themes) || [];
+    list.forEach(th => {
+      const key = th.mode + ':' + th.theme;
+      if (seen.has(key) || names.has(th.name)) return;
+      seen.add(key);
+      out.push({ mode: th.mode, theme: th.theme, name: th.name, via: c.name, id: c.id });
+    });
+  });
+  return out.slice(0, 5);
+}
+
+function hopHtml(t) {
+  const hops = hopThemes(t);
+  if (!hops.length) return '';
+  const btns = hops.map(h =>
+    `<button data-hop="${esc(h.theme)}" data-hop-mode="${esc(h.mode)}" data-hop-name="${esc(h.name)}" title="因为「${esc(h.via)}」这张卡也适合这个调子">↗ ${esc(h.name)}</button>`
+  ).join('');
+  return `<div class="thop"><span>这些卡也适合：</span>${btns}</div>`;
+}
+
 function renderThemes() {
   const kw = Q.toLowerCase();
   const list = TH.filter(t => (TMODE === 'all' || t.mode === TMODE) &&
@@ -1157,9 +1191,13 @@ function renderThemes() {
         <div>${tags}${variants}</div>
         <div class="tid"><code>${t.id}</code><button data-tid="${t.id}">复制 id</button></div>
         ${(TC[t.mode + ':' + t.id] && TC[t.mode + ':' + t.id].cards.length) ? `<button class="tcards" data-tkey="${t.mode}:${t.id}">看同调的 ${TC[t.mode + ':' + t.id].cards.length} 张形式卡 →</button>` : ''}
+        ${hopHtml(t)}
       </div>`;
     const tl = el.querySelector('[data-tkey]');
     if (tl) tl.onclick = () => showLinked(tl.dataset.tkey);
+    el.querySelectorAll('[data-hop]').forEach(b => {
+      b.onclick = () => openTheme(b.dataset.hopMode, b.dataset.hop, b.dataset.hopName);
+    });
     el.querySelector('[data-tid]').onclick = async (e) => {
       const v = e.target.dataset.tid;
       try { await navigator.clipboard.writeText(v); e.target.textContent = '已复制'; }
