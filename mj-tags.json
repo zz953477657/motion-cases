@@ -4,17 +4,17 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 25
+   "count": 35
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 22
+   "count": 26
   },
   {
    "key": "physics",
    "zh": "物理仿真",
-   "count": 11
+   "count": 12
   },
   {
    "key": "neon-cyber",
@@ -49,7 +49,7 @@
   {
    "key": "halftone",
    "zh": "网点丝印",
-   "count": 13
+   "count": 14
   },
   {
    "key": "pixel",
@@ -1041,6 +1041,10 @@
   "terminal-3d": [
    "3d-render"
   ],
+  "three-dof-bokeh": [
+   "shader",
+   "3d-render"
+  ],
   "three-wire-terrain": [
    "3d-render"
   ],
@@ -1109,7 +1113,22 @@
   "rough-pencil-sketch": [
    "hand-drawn"
   ],
+  "three-marching-blob": [
+   "shader",
+   "3d-render"
+  ],
+  "three-mirror-floor": [
+   "shader",
+   "3d-render"
+  ],
   "three-particle-nebula": [
+   "3d-render"
+  ],
+  "three-sky-dusk": [
+   "physics",
+   "3d-render"
+  ],
+  "three-water-ripple": [
    "3d-render"
   ],
   "vb2-govservice": [
@@ -1809,6 +1828,23 @@
   ],
   "spotlight-sweep": [
    "spotlight"
+  ],
+  "three-afterimage-trail": [
+   "3d-render"
+  ],
+  "three-bloom-rings": [
+   "3d-render"
+  ],
+  "three-halftone-solid": [
+   "3d-render",
+   "halftone"
+  ],
+  "three-instance-wave": [
+   "3d-render"
+  ],
+  "three-tube-light": [
+   "shader",
+   "3d-render"
   ]
  }
 }

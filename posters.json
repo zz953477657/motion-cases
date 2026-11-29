@@ -585,5 +585,15 @@
  "mat-ink-water": 3.0,
  "mat-water-caustics": 2.6,
  "mat-glass-droplets": 2.4,
- "mat-frosted-panel": 2.4
+ "mat-frosted-panel": 2.4,
+ "three-sky-dusk": 3.2,
+ "three-mirror-floor": 2.4,
+ "three-water-ripple": 2.8,
+ "three-instance-wave": 2.6,
+ "three-tube-light": 2.4,
+ "three-marching-blob": 3.0,
+ "three-bloom-rings": 2.6,
+ "three-dof-bokeh": 2.4,
+ "three-halftone-solid": 2.6,
+ "three-afterimage-trail": 2.8
 }

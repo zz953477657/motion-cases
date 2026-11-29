@@ -9387,6 +9387,29 @@
   }
  },
  {
+  "recipe": "金属环 TorusGeometry(0.95, 0.2, 20, 120) 距相机 2.1 米、自转发亮；背景 70 颗 SphereGeometry(0.075~0.195) 基本色小灯排在 −7 米平面；EffectComposer + BokehPass(focus 3.0、aperture 0.0042、maxblur 0.014) + OutputPass；主体沿 x 从 −0.6 扫到 0.6，相机固定 6.2 米，曝光 1.3 保证高光不过曝。",
+  "code": "scenes/three-dof-bokeh.tsx",
+  "id": "three-dof-bokeh",
+  "name": "景深推焦 · 前景实背景虚",
+  "category": "camera",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "前景的金属环清晰，背景七十颗彩色小灯化成一圈圈光斑，焦点固定、主体横扫过画面。",
+  "use": "做「只看这一件」的强调，或产品特写的空镜；比纯虚化贴图有真实焦外形状。",
+  "energy": "低",
+  "component": "ThreeDofBokehCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-dof-bokeh",
+  "prompt": {
+   "visual": "前景的金属环清晰，背景七十颗彩色小灯化成一圈圈光斑，焦点固定、主体横扫过画面。适合用在：做「只看这一件」的强调，或产品特写的空镜；比纯虚化贴图有真实焦外形状。节奏低，画面主色 按原卡配色，有明确的三维纵深与透视，镜头在动，不要全平贴的画面。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】景深推焦 · 前景实背景虚\n【一句话】前景的金属环清晰，背景七十颗彩色小灯化成一圈圈光斑，焦点固定、主体横扫过画面。\n【怎么动】\n- 金属环 TorusGeometry(0.95, 0.2, 20, 120) 距相机 2.1 米、自转发亮；背景 70 颗 SphereGeometry(0.075~0.195) 基本色小灯排在 −7 米平面；EffectComposer + BokehPass(focus 3.0、aperture 0.0042、maxblur 0.014) + OutputPass；主体沿 x 从 −0.6 扫到 0.6，相机固定 6.2 米，曝光 1.3 保证高光不过曝。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-dof-bokeh"
+  }
+ },
+ {
   "recipe": "three.js PlaneGeometry(46,46,78,78) rotateX -90 + MeshBasicMaterial wireframe 透明；顶点 y = sin(x*0.28+t*4.2)*cos(z*0.22-t*2.6)*1.55 + sin((x+z)*0.14+t*1.8)*0.75；Fog 12–34；相机 z 13→8.8、y 3.4→2.5",
   "code": "scenes/three-wire-terrain.tsx",
   "id": "three-wire-terrain",
@@ -10090,6 +10113,52 @@
   }
  },
  {
+  "recipe": "MarchingCubes（分辨率 48、可容纳 8 万三角面）每帧 reset 后加 5 个球，球心绕 0.5±0.085 的圆缓慢移动、strength 0.95 / subtract 6.0 保证彼此粘成一团；网格 scale 2.8，材质 #a9b6c6、metalness 0.7、roughness 0.34；方向光 1.9 + 冷点光 9 + 暖点光 6，相机 7.4 米处缓慢环绕。",
+  "code": "scenes/three-marching-blob.tsx",
+  "id": "three-marching-blob",
+  "name": "融合球体 · 液面形变",
+  "category": "scene",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "五个 metaball 在同一个场里融合成一团，表面随位置移动缓慢起伏，像一滴会呼吸的液体金属。",
+  "use": "做「融合」「聚成一个整体」的隐喻；也适合科技感的空镜。",
+  "energy": "低",
+  "component": "ThreeMarchingBlobCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-marching-blob",
+  "prompt": {
+   "visual": "五个 metaball 在同一个场里融合成一团，表面随位置移动缓慢起伏，像一滴会呼吸的液体金属。适合用在：做「融合」「聚成一个整体」的隐喻；也适合科技感的空镜。节奏低，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】融合球体 · 液面形变\n【一句话】五个 metaball 在同一个场里融合成一团，表面随位置移动缓慢起伏，像一滴会呼吸的液体金属。\n【怎么动】\n- MarchingCubes（分辨率 48、可容纳 8 万三角面）每帧 reset 后加 5 个球，球心绕 0.5±0.085 的圆缓慢移动、strength 0.95 / subtract 6.0 保证彼此粘成一团；网格 scale 2.8，材质 #a9b6c6、metalness 0.7、roughness 0.34；方向光 1.9 + 冷点光 9 + 暖点光 6，相机 7.4 米处缓慢环绕。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-marching-blob"
+  }
+ },
+ {
+  "recipe": "Reflector（6×6 米平面、textureWidth/Height 取合成尺寸、clipBias 0.003、color #8a97a8）铺在 y=-1.15；上方 TorusKnotGeometry(0.95, 0.3, 200, 26, 2, 3) 金属 #d9dee6、metalness 1、roughness 0.14 持续自转；三颗球 #e2794a / #4a86e2 / #8ee24a 上下浮动；方向光 2.4 + 两盏点光 40 与 26 打出双色轮廓。",
+  "code": "scenes/three-mirror-floor.tsx",
+  "id": "three-mirror-floor",
+  "name": "镜面地台 · 实物倒影",
+  "category": "scene",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "镜面地板实时反射上方的金属结与三颗彩球，倒影和实物同框。",
+  "use": "展示「产品落地」或「空间感」；比普通倒影贴图更真实，因为倒影是逐帧重算的。",
+  "energy": "中",
+  "component": "ThreeMirrorFloorCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-mirror-floor",
+  "prompt": {
+   "visual": "镜面地板实时反射上方的金属结与三颗彩球，倒影和实物同框。适合用在：展示「产品落地」或「空间感」；比普通倒影贴图更真实，因为倒影是逐帧重算的。节奏中，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】镜面地台 · 实物倒影\n【一句话】镜面地板实时反射上方的金属结与三颗彩球，倒影和实物同框。\n【怎么动】\n- Reflector（6×6 米平面、textureWidth/Height 取合成尺寸、clipBias 0.003、color #8a97a8）铺在 y=-1.15；上方 TorusKnotGeometry(0.95, 0.3, 200, 26, 2, 3) 金属 #d9dee6、metalness 1、roughness 0.14 持续自转；三颗球 #e2794a / #4a86e2 / #8ee24a 上下浮动；方向光 2.4 + 两盏点光 40 与 26 打出双色轮廓。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-mirror-floor"
+  }
+ },
+ {
   "recipe": "three.js PointsMaterial（size 0.028、vertexColors、AdditiveBlending、depthWrite false）；6000 点球壳分布 r=1.2–6.4、y 轴压到 0.42；FogExp2(0.055)；相机沿 z 由 9.2 推到 6.8",
   "code": "scenes/three-particle-nebula.tsx",
   "id": "three-particle-nebula",
@@ -10110,6 +10179,52 @@
   "prompt": {
    "visual": "6000 个彩色粒子铺成星云，边自转边向中心收拢，核心一颗白点呼吸。适合用在：科技/宇宙/数据体量的抽象底；适合做片头或章节过渡。节奏中，画面主色 #04060b · #7fb2ff · #ff8f6b，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
    "code": "【形式】粒子星云 · 向心收拢\n【一句话】6000 个彩色粒子铺成星云，边自转边向中心收拢，核心一颗白点呼吸\n【怎么动】\n- three.js PointsMaterial（size 0.028、vertexColors、AdditiveBlending、depthWrite false）；6000 点球壳分布 r=1.2–6.4、y 轴压到 0.42；FogExp2(0.055)；相机沿 z 由 9.2 推到 6.8\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】#04060b · #7fb2ff · #ff8f6b\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】mrdoob/three.js（MIT）"
+  }
+ },
+ {
+  "recipe": "Sky 网格缩放 450，uniforms：turbidity 8→14、rayleigh 2.2→4.4、mieCoefficient 0.016→0.028、mieDirectionalG 0.9；太阳方位用球坐标每帧重算（phi 96°→84°、theta 190°→168°）压到地平线附近；地面 #080c12 平面 + 8 个四棱锥 #0a0f16 剪影，透视相机 38° 缓慢前推。",
+  "code": "scenes/three-sky-dusk.tsx",
+  "id": "three-sky-dusk",
+  "name": "日落大气 · 天空渐变",
+  "category": "scene",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "用物理大气散射渲染的天空，太阳从高空沉到地平线，前方是 8 座四棱锥剪影山。",
+  "use": "做开场的「时间流逝」或收尾的「天黑了」；也适合给整片定调做无字底。",
+  "energy": "中",
+  "component": "ThreeSkyDuskCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-sky-dusk",
+  "prompt": {
+   "visual": "用物理大气散射渲染的天空，太阳从高空沉到地平线，前方是 8 座四棱锥剪影山。适合用在：做开场的「时间流逝」或收尾的「天黑了」；也适合给整片定调做无字底。节奏中，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】日落大气 · 天空渐变\n【一句话】用物理大气散射渲染的天空，太阳从高空沉到地平线，前方是 8 座四棱锥剪影山。\n【怎么动】\n- Sky 网格缩放 450，uniforms：turbidity 8→14、rayleigh 2.2→4.4、mieCoefficient 0.016→0.028、mieDirectionalG 0.9；太阳方位用球坐标每帧重算（phi 96°→84°、theta 190°→168°）压到地平线附近；地面 #080c12 平面 + 8 个四棱锥 #0a0f16 剪影，透视相机 38° 缓慢前推。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-sky-dusk"
+  }
+ },
+ {
+  "recipe": "Water（120×120 平面，textureWidth/Height 1024）铺在 y=-1.0；waterNormals 用 512² DataTexture 现算——4 个正弦叠加成高度场再求梯度编码成法线，所以不需要任何外部贴图；sunColor #ffcf9c、waterColor #04141c、distortionScale 1.7；time 每帧 +0.02 推动波纹；相机 y 从 2.9 抬到 3.3、z 从 8.0 推到 7.0。",
+  "code": "scenes/three-water-ripple.tsx",
+  "id": "three-water-ripple",
+  "name": "海面晨光 · 水面反射",
+  "category": "scene",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "带真实反射与法线扰动的海面，太阳从低角度打出一条碎光带，镜头贴着水面缓慢前进。",
+  "use": "做「旅程开始」「数据海洋」的隐喻底；也适合纪录片调子的过场。",
+  "energy": "低",
+  "component": "ThreeWaterRippleCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-water-ripple",
+  "prompt": {
+   "visual": "带真实反射与法线扰动的海面，太阳从低角度打出一条碎光带，镜头贴着水面缓慢前进。适合用在：做「旅程开始」「数据海洋」的隐喻底；也适合纪录片调子的过场。节奏低，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】海面晨光 · 水面反射\n【一句话】带真实反射与法线扰动的海面，太阳从低角度打出一条碎光带，镜头贴着水面缓慢前进。\n【怎么动】\n- Water（120×120 平面，textureWidth/Height 1024）铺在 y=-1.0；waterNormals 用 512² DataTexture 现算——4 个正弦叠加成高度场再求梯度编码成法线，所以不需要任何外部贴图；sunColor #ffcf9c、waterColor #04141c、distortionScale 1.7；time 每帧 +0.02 推动波纹；相机 y 从 2.9 抬到 3.3、z 从 8.0 推到 7.0。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-water-ripple"
   }
  },
  {
@@ -17015,6 +17130,121 @@
   "prompt": {
    "visual": "光效两式——聚光扫字、单点扫光。适合用在：把光当另一种笔触（扫/擦）：暗场标题揭示（甲）、主角卡加冕（乙）。节奏前段 中 / B 低，画面主色 #10121a · #1a0a0d · #0f0507，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5.7 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
    "code": "【形式】聚光扫字 · 光到即亮\n【一句话】光效两式——聚光扫字、单点扫光\n【怎么动】\n- 总长 170 帧（约 5.7 秒），单镜头一气做完，不做切镜。\n- 起止状态与动作顺序按【一句话】实现；这张卡的配方没有单独抽取，具体缓动与偏移以源码为准（抽屉里有「看源码」）。\n【规格】1920×1080 · 30 帧/秒 · 170 帧（5.7 秒）\n【配色】#10121a · #1a0a0d · #0f0507\n【可替换文案】主文案（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。"
+  }
+ },
+ {
+  "recipe": "14 层残影 + 1 个主体，共用 BoxGeometry(0.82)；残影各自 opacity 0.10→0.44、emissive #2f8fdd 强度 2.4k²（k 为层序衰减），主体 #f2f6fb、emissive #54b4ff 强度 3.2、metalness 0.8；位置函数 place(t) = (cos(a)×1.8, sin(a×1.6)×0.72, sin(a)×1.25)，a = t×π×3.1，残影取 t − 0.16×(i+1)/14 的时刻；外加一圈细环做轨道参照。",
+  "code": "scenes/three-afterimage-trail.tsx",
+  "id": "three-afterimage-trail",
+  "name": "运动残影 · 实体拖尾",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "一个发光方块沿三维轨道高速运动，身后拖着十四层逐渐变淡、变透明的实体残影。",
+  "use": "做「速度」「连拍」「一拳打出去」的强调；残影是真实几何体，不是模糊。",
+  "energy": "高",
+  "component": "ThreeAfterimageTrailCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-afterimage-trail",
+  "prompt": {
+   "visual": "一个发光方块沿三维轨道高速运动，身后拖着十四层逐渐变淡、变透明的实体残影。适合用在：做「速度」「连拍」「一拳打出去」的强调；残影是真实几何体，不是模糊。节奏高，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】运动残影 · 实体拖尾\n【一句话】一个发光方块沿三维轨道高速运动，身后拖着十四层逐渐变淡、变透明的实体残影。\n【怎么动】\n- 14 层残影 + 1 个主体，共用 BoxGeometry(0.82)；残影各自 opacity 0.10→0.44、emissive #2f8fdd 强度 2.4k²（k 为层序衰减），主体 #f2f6fb、emissive #54b4ff 强度 3.2、metalness 0.8；位置函数 place(t) = (cos(a)×1.8, sin(a×1.6)×0.72, sin(a)×1.25)，a = t×π×3.1，残影取 t − 0.16×(i+1)/14 的时刻；外加一圈细环做轨道参照。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-afterimage-trail"
+  }
+ },
+ {
+  "recipe": "七圈 TorusGeometry(2.25→0.63、管径 0.02、260 段) 沿 z 每圈后退 0.42；材质 #0d1016 + emissive 六色（#35d3ff #ff5aa8 #ffd05a #7cffb2 #a06bff #5aa8ff #ff8a5a）、强度 2.4；EffectComposer → RenderPass → UnrealBloomPass(strength 1.15、radius 0.7、threshold 0.32) → OutputPass；每圈绕 y 轴小幅摆动、y 方向浮动 0.1，相机在 6.6 米处缓慢下移。",
+  "code": "scenes/three-bloom-rings.tsx",
+  "id": "three-bloom-rings",
+  "name": "同心光环 · 辉光叠加",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "七道彩色圆环前后叠放，自发光经真实的 bloom 后处理扩散成柔光，随呼吸轻微缩放。",
+  "use": "做发布会开场、倒计时、或「聚焦」的强调；亮度天然吸睛。",
+  "energy": "高",
+  "component": "ThreeBloomRingsCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-bloom-rings",
+  "prompt": {
+   "visual": "七道彩色圆环前后叠放，自发光经真实的 bloom 后处理扩散成柔光，随呼吸轻微缩放。适合用在：做发布会开场、倒计时、或「聚焦」的强调；亮度天然吸睛。节奏高，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】同心光环 · 辉光叠加\n【一句话】七道彩色圆环前后叠放，自发光经真实的 bloom 后处理扩散成柔光，随呼吸轻微缩放。\n【怎么动】\n- 七圈 TorusGeometry(2.25→0.63、管径 0.02、260 段) 沿 z 每圈后退 0.42；材质 #0d1016 + emissive 六色（#35d3ff #ff5aa8 #ffd05a #7cffb2 #a06bff #5aa8ff #ff8a5a）、强度 2.4；EffectComposer → RenderPass → UnrealBloomPass(strength 1.15、radius 0.7、threshold 0.32) → OutputPass；每圈绕 y 轴小幅摆动、y 方向浮动 0.1，相机在 6.6 米处缓慢下移。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-bloom-rings"
+  }
+ },
+ {
+  "recipe": "球 SphereGeometry(1.35, 96, 96) 金属 #8e97a4、metalness 0.55、roughness 0.42，细环 TorusGeometry(2.0, 0.075, 14, 200)；EffectComposer + HalftonePass(shape 1 圆点、radius 4.2、scatter 0.18、三通道旋转 15°/30°/45°、blendingMode 1) + OutputPass；曝光压到 0.85 让中间调落在网点可见的区间；球体自转、环绕轴旋转。",
+  "code": "scenes/three-halftone-solid.tsx",
+  "id": "three-halftone-solid",
+  "name": "实体网点 · 印刷化立体",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "一个立体球和一道细环被后处理成印刷网点，暗处网点变密、亮处断开，像放大看印厂样张。",
+  "use": "做「印刷」「复古工业」的质感；和纯平面网点卡不同，它的网点是跟着三维光照走的。",
+  "energy": "中",
+  "component": "ThreeHalftoneSolidCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-halftone-solid",
+  "prompt": {
+   "visual": "一个立体球和一道细环被后处理成印刷网点，暗处网点变密、亮处断开，像放大看印厂样张。适合用在：做「印刷」「复古工业」的质感；和纯平面网点卡不同，它的网点是跟着三维光照走的。节奏中，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】实体网点 · 印刷化立体\n【一句话】一个立体球和一道细环被后处理成印刷网点，暗处网点变密、亮处断开，像放大看印厂样张。\n【怎么动】\n- 球 SphereGeometry(1.35, 96, 96) 金属 #8e97a4、metalness 0.55、roughness 0.42，细环 TorusGeometry(2.0, 0.075, 14, 200)；EffectComposer + HalftonePass(shape 1 圆点、radius 4.2、scatter 0.18、三通道旋转 15°/30°/45°、blendingMode 1) + OutputPass；曝光压到 0.85 让中间调落在网点可见的区间；球体自转、环绕轴旋转。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-halftone-solid"
+  }
+ },
+ {
+  "recipe": "InstancedMesh 196 个 BoxGeometry(0.42) 实例，材质 metalness 0.55、roughness 0.32；每帧对每个实例算 y = sin(半径×3.1 − t×π×5.2)×0.85×e^(−半径×0.08)，再 setMatrixAt 写入位置/统一小幅自转 t×0.45/缩放 0.72+max(0,y)×0.5；instanceColor 从 #1d3a5c 线性插值到 #66e0ff；相机 3.6 米高、缓慢侧移。",
+  "code": "scenes/three-instance-wave.tsx",
+  "id": "three-instance-wave",
+  "name": "方块阵列 · 波动起伏",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "196 个方块组成 14×14 矩阵，从中心向外漾起波，方块按高度缩放并从深蓝过渡到青。",
+  "use": "做「系统被激活」「批量处理」的图形化表达；比条形图更有空间感。",
+  "energy": "中",
+  "component": "ThreeInstanceWaveCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-instance-wave",
+  "prompt": {
+   "visual": "196 个方块组成 14×14 矩阵，从中心向外漾起波，方块按高度缩放并从深蓝过渡到青。适合用在：做「系统被激活」「批量处理」的图形化表达；比条形图更有空间感。节奏中，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】方块阵列 · 波动起伏\n【一句话】196 个方块组成 14×14 矩阵，从中心向外漾起波，方块按高度缩放并从深蓝过渡到青。\n【怎么动】\n- InstancedMesh 196 个 BoxGeometry(0.42) 实例，材质 metalness 0.55、roughness 0.32；每帧对每个实例算 y = sin(半径×3.1 − t×π×5.2)×0.85×e^(−半径×0.08)，再 setMatrixAt 写入位置/统一小幅自转 t×0.45/缩放 0.72+max(0,y)×0.5；instanceColor 从 #1d3a5c 线性插值到 #66e0ff；相机 3.6 米高、缓慢侧移。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-instance-wave"
+  }
+ },
+ {
+  "recipe": "CatmullRomCurve3 五个控制点（tension 0.5）→ TubeGeometry(260 段、半径 0.085、14 面)，材质 #9fb4c8、metalness 0.9、roughness 0.22；三颗球 #ffd9a8、emissive #ff9440、强度 3.2，位置取 curve.getPointAt(u)，u = t×1.15 + 索引×0.33 取模 1；每颗球各带一盏 22 强度点光，跟随球心照亮管道；相机缓慢绕行并推近。",
+  "code": "scenes/three-tube-light.tsx",
+  "id": "three-tube-light",
+  "name": "管道追光 · 光球沿曲线跑",
+  "category": "effects",
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "summary": "一条金属管道沿三维曲线铺开，三颗光球沿着管道奔跑，把管道照出暖色高光。",
+  "use": "做「流程」「数据流」「路径」的动效；比箭头线更贵气。",
+  "energy": "中",
+  "component": "ThreeTubeLightCard",
+  "durationText": "5 秒",
+  "slots": [],
+  "source": "three-js",
+  "ref": "three.js（MIT）官方 addons：three-tube-light",
+  "prompt": {
+   "visual": "一条金属管道沿三维曲线铺开，三颗光球沿着管道奔跑，把管道照出暖色高光。适合用在：做「流程」「数据流」「路径」的动效；比箭头线更贵气。节奏中，画面主色 按原卡配色，整体是平面图形与文字排版，不要真实拍摄质感。全长约 5 秒，一个动作从头连贯做到尾，不要镜头切换，不要额外解说文字。",
+   "code": "【形式】管道追光 · 光球沿曲线跑\n【一句话】一条金属管道沿三维曲线铺开，三颗光球沿着管道奔跑，把管道照出暖色高光。\n【怎么动】\n- CatmullRomCurve3 五个控制点（tension 0.5）→ TubeGeometry(260 段、半径 0.085、14 面)，材质 #9fb4c8、metalness 0.9、roughness 0.22；三颗球 #ffd9a8、emissive #ff9440、强度 3.2，位置取 curve.getPointAt(u)，u = t×1.15 + 索引×0.33 取模 1；每颗球各带一盏 22 强度点光，跟随球心照亮管道；相机缓慢绕行并推近。\n【规格】1920×1080 · 30 帧/秒 · 150 帧（5 秒）\n【配色】按原卡配色\n【可替换文案】品牌名（整句替换，不要拆成单字）\n【实现约束】用 Remotion（React）实现：一个 1920×1080 的合成组件，渲染函数只依赖当前帧号，是纯函数；不依赖外部字体、图片、网络资源或样式文件；文案通过属性注入；同一份输入必须逐帧可复现；动效只用位移旋转缩放、不透明度、裁剪路径、矢量描画这类可并行光栅化的手段，避免布局抖动。\n【参考】three.js（MIT）官方 addons：three-tube-light"
   }
  }
 ]
