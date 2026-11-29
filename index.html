@@ -1339,6 +1339,7 @@ $('#iCopy').onclick = async () => {
   $('#q').oninput = e => { Q = e.target.value.trim(); MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp()); };
   renderChips(); render();
   setMode('cases');
+  const MJ_P = fetch('mj-tags.json').then(r => r.json()).catch(() => null);   // 与下面的串行请求并行，标签行早点出来
   try {
     FILM = await (await fetch('film.json')).json();
     if (!Array.isArray(FILM.clips)) FILM.clips = [];
@@ -1355,9 +1356,8 @@ $('#iCopy').onclick = async () => {
   try { DUPES = await (await fetch('dupes.json')).json(); } catch { DUPES = {}; }
   try { CARDTH = await (await fetch('card-themes.json')).json(); } catch { CARDTH = {}; }
   try {
-    const mj = await (await fetch('mj-tags.json')).json();
-    MJ = mj.cards || {}; MJTAGS = mj.tags || [];
-    MJORD = {}; (mj.order || []).forEach((k, i) => MJORD[k] = i);
+    const mj = await MJ_P;
+    if (mj) { MJ = mj.cards || {}; MJTAGS = mj.tags || []; MJORD = {}; (mj.order || []).forEach((k, i) => MJORD[k] = i); }
   } catch (e) { console.warn('mj-tags 载入失败', e); }
   renderChips(); render();   // 风格标签是后加载的，重画一次筛选行与网格
   try {
