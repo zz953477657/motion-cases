@@ -84,6 +84,7 @@
   .sec p{margin:0 0 8px;font-size:13.5px;color:#cfcfd8;line-height:1.6}
   .slots{display:grid;gap:10px}
   .dupes{display:flex;flex-wrap:wrap;gap:8px}
+  .gnote{color:#8f8fa0;margin-left:10px}
   .dupes button{font:inherit;font-size:12.5px;padding:7px 11px;border-radius:9px;cursor:pointer;
     background:rgba(214,180,90,.08);border:1px solid rgba(214,180,90,.3);color:#e4d6ae;text-align:left;max-width:100%}
   .dupes button:hover{background:rgba(214,180,90,.16);border-color:rgba(214,180,90,.55)}
@@ -303,6 +304,10 @@
       <h3>同机制的变体 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（同一件事的其他做法，挑一张就够）</span></h3>
       <div class="dupes" id="dDupes"></div>
     </div>
+    <div class="sec" id="dThemeSec" style="display:none">
+      <h3>适合配的整片画风 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（同一张卡，配上不同调子就是不同片子）</span></h3>
+      <div class="dupes" id="dThemes"></div>
+    </div>
     <div class="sec" id="dRecipeSec">
       <h3>这套动作的配方 <button class="ghost" id="dCopyRecipe" style="margin-left:8px;padding:3px 9px;font-size:11.5px">复制</button></h3>
       <p id="dRecipe" style="white-space:pre-wrap;color:#b9b9c4;font-size:13px"></p>
@@ -388,7 +393,7 @@
 
 <script>
 const CAT_ZH = {opening:'开场与收尾',typography:'文字与字卡',ui:'界面与交互',camera:'运镜与空间',scene:'人物与场景',data:'数据与指标',transition:'转场与节奏',effects:'光效与冲击'};
-let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {};
+let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {}, CARDTH = {};
 let IO = null;
 let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
 const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解','lineart-animation':'墨线动画','three-js':'三维 3D','matter-js':'物理仿真','rough':'手绘粗糙','glsl':'着色器材质'};
@@ -449,7 +454,7 @@ function render() {
     (SRC === 'all' || (c.source || 'shotcraft') === SRC) &&
     (!LINK || LINK.includes(c.id)) &&
     (!FAVONLY || FAV.has(c.id)) &&
-    (!Q || (c.name + c.summary + (c.use || '') + c.id).toLowerCase().includes(Q.toLowerCase())));
+    (!Q || matchesKeyword(c, Q)));
   if (LINK) list = list.slice().sort((a, b) => LINK.indexOf(a.id) - LINK.indexOf(b.id));
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
@@ -530,6 +535,19 @@ function open(c, clipIdx) {
       dupBox.appendChild(b);
     });
   } else { dupSec.style.display = 'none'; }
+  const thSec = $('#dThemeSec'), thBox = $('#dThemes');
+  const ct = (CARDTH[c.id] && CARDTH[c.id].themes) || [];
+  if (ct.length) {
+    thBox.innerHTML = '';
+    thSec.style.display = '';
+    ct.forEach(t => {
+      const b = document.createElement('button');
+      b.textContent = '🎨 ' + t.name;
+      b.title = t.why || '';
+      b.onclick = () => openTheme(t.mode, t.theme, t.name);
+      thBox.appendChild(b);
+    });
+  } else { thSec.style.display = 'none'; }
   const refBox = $('#dRef');
   if (c.ref) { refBox.style.display = ''; refBox.href = c.ref; }
   else { refBox.style.display = 'none'; }
@@ -1171,9 +1189,27 @@ function clearLink() {
   render(); renderChips();
 }
 
-function matchCases(q) { const s = q.toLowerCase(); return ALL.filter(c => ((c.name + ' ' + c.summary + ' ' + (c.use || '') + ' ' + c.id).toLowerCase().includes(s))); }
+function openTheme(mode, tid, name) {
+  close();
+  setMode('themes');
+  Q = name; $('#q').value = name;
+  renderThemes(); renderXSearch();
+}
+
+function matchesKeyword(c, q) {
+  const s = q.toLowerCase();
+  if ((c.name + ' ' + c.summary + ' ' + (c.use || '') + ' ' + c.id).toLowerCase().includes(s)) return true;
+  const g = DUPES[c.id] && DUPES[c.id].group;      // 搜机制组名（如「体积流体」）时整组都算命中
+  return !!(g && g.toLowerCase().includes(s));
+}
+
+function matchCases(q) { return ALL.filter(c => matchesKeyword(c, q)); }
 function matchInsp(q) { const s = q.toLowerCase(); return INSP.filter(x => ((x.title + ' ' + (x.alt || '') + ' ' + (x.model || '') + ' ' + (x.prompt || '') + ' ' + (x.tags || []).join(' ')).toLowerCase().includes(s))); }
 function matchThemes(q) { const s = q.toLowerCase(); return TH.filter(t => ((t.name + ' ' + (t.desc || '') + ' ' + t.id + ' ' + (t.tags || []).join(' ')).toLowerCase().includes(s))); }
+function groupFlag() {
+  if (!Q) return false;
+  return [...new Set(matchCases(Q).map(c => (DUPES[c.id] || {}).group).filter(Boolean))].length > 0;
+}
 function renderXSearch() {
   const box = $('#xsearch');
   if (!Q) { box.style.display = 'none'; box.innerHTML = ''; return; }
@@ -1181,8 +1217,10 @@ function renderXSearch() {
   if (MODE !== 'cases') { const n = matchCases(Q).length; if (n) parts.push(`<button data-x="cases">形式卡里还有 ${n} 条 →</button>`); }
   if (MODE !== 'insp') { const n = matchInsp(Q).length; if (n) parts.push(`<button data-x="insp">灵感里还有 ${n} 条 →</button>`); }
   if (MODE !== 'themes') { const n = matchThemes(Q).length; if (n) parts.push(`<button data-x="themes">画风里还有 ${n} 条 →</button>`); }
-  if (!parts.length) { box.style.display = 'none'; box.innerHTML = ''; return; }
-  box.innerHTML = `<span>「${esc(Q)}」在其他页签：</span>` + parts.join('');
+  if (!parts.length && !(MODE === 'cases' && groupFlag())) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  const groups = [...new Set(matchCases(Q).map(c => (DUPES[c.id] || {}).group).filter(Boolean))];
+  const gNote = groups.length ? `<span class="gnote">机制组命中：「${groups.slice(0, 3).map(esc).join('」「')}」整组都列出</span>` : '';
+  box.innerHTML = (parts.length ? `<span>「${esc(Q)}」在其他页签：</span>` + parts.join('') : '') + gNote;
   box.style.display = '';
   box.querySelectorAll('button').forEach(b => b.onclick = () => {
     const q = Q;
@@ -1249,6 +1287,7 @@ $('#iCopy').onclick = async () => {
   } catch (e) { $('#nInsp').textContent = '0'; }
   try { TC = await (await fetch('theme-cards.json')).json(); } catch { TC = {}; }
   try { DUPES = await (await fetch('dupes.json')).json(); } catch { DUPES = {}; }
+  try { CARDTH = await (await fetch('card-themes.json')).json(); } catch { CARDTH = {}; }
   try {
     const rt = await (await fetch('vibeknow-themes.json')).json();
     TH = [];
