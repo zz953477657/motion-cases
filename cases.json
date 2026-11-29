@@ -1673,7 +1673,7 @@
   "id": "pill-slot-cycle",
   "name": "句中词槽轮换",
   "category": "typography",
-  "durationInFrames": 12,
+  "durationInFrames": 200,
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -1681,7 +1681,7 @@
   "use": "「功能列举」类文案的最优雅解法（比逐条列表快、比字符级滚动有语义）；一句话卖点加多个动词短语的段落",
   "energy": "中（稳定节拍器，无峰值）",
   "component": "PillSlotCycle",
-  "durationText": "0.4 秒",
+  "durationText": "6.7 秒",
   "slots": [
    {
     "key": "t1",
@@ -1932,18 +1932,7 @@
   "energy": "低",
   "component": "RmFadeThrough",
   "durationText": "3 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "Calm transitions."
-   },
-   {
-    "key": "t2",
-    "label": "次文案",
-    "original": "Fade through content."
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/fade-through",
   "prompt": {
@@ -2401,13 +2390,7 @@
   "energy": "很低（60 帧只有一个缓动）",
   "component": "RmMicroScaleFade",
   "durationText": "2 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "Welcome to motion."
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/micro-scale-fade",
   "prompt": {
@@ -2464,13 +2447,7 @@
   "energy": "中（字母级错峰）",
   "component": "RmPerCharacterRise",
   "durationText": "2 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "One more thing."
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/per-character-rise",
   "prompt": {
@@ -2613,13 +2590,7 @@
   "energy": "低",
   "component": "RmScaleDownFade",
   "durationText": "3 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "Quietly refined."
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/scale-down-fade",
   "prompt": {
@@ -2671,18 +2642,7 @@
   "energy": "中（词级错峰）",
   "component": "RmSharedAxisY",
   "durationText": "3 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "Layered navigation."
-   },
-   {
-    "key": "t2",
-    "label": "次文案",
-    "original": "Hierarchy made clear."
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/shared-axis-y",
   "prompt": {
@@ -2919,13 +2879,7 @@
   "energy": "中",
   "component": "RmSqueezeIn",
   "durationText": "2 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "Remocn"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/squeeze-in",
   "prompt": {
@@ -2948,13 +2902,7 @@
   "energy": "低中",
   "component": "RmStaggeredFadeUp",
   "durationText": "3 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "Ship faster with remocn"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/staggered-fade-up",
   "prompt": {
@@ -3011,13 +2959,7 @@
   "energy": "中",
   "component": "RmTrackingIn",
   "durationText": "3 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "tracking in"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/tracking-in",
   "prompt": {
@@ -3209,19 +3151,14 @@
   "durationText": "5 秒",
   "slots": [
    {
-    "label": "第一个词",
-    "original": "Cut",
+    "label": "大号的词",
+    "original": "粗体",
     "key": "t1"
    },
    {
-    "label": "光束底那个词",
-    "original": "Sharp",
+    "label": "收尾说明行",
+    "original": "用 React 做的发布片。",
     "key": "t2"
-   },
-   {
-    "label": "收尾那行说明",
-    "original": "Launch films, built in Remotion.",
-    "key": "t3"
    }
   ],
   "source": "remocn",
@@ -4627,13 +4564,7 @@
   "energy": "中",
   "component": "Rm2TypeRepeater",
   "durationText": "5 秒",
-  "slots": [
-   {
-    "label": "重复字",
-    "original": "Repeat",
-    "key": "t1"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "Remocn registry: type-repeater",
   "prompt": {
@@ -7790,13 +7721,7 @@
   "energy": "中",
   "component": "RmSearchReveal",
   "durationText": "3.6 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "remocn"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/search-reveal",
   "prompt": {
@@ -8155,18 +8080,7 @@
   "energy": "中",
   "component": "Rm2GithubSponsors",
   "durationText": "5 秒",
-  "slots": [
-   {
-    "label": "感谢语",
-    "original": "Thank you",
-    "key": "t1"
-   },
-   {
-    "label": "账号名",
-    "original": "remocn",
-    "key": "t2"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "Remocn registry: github-sponsors",
   "prompt": {
@@ -8189,13 +8103,7 @@
   "energy": "低",
   "component": "Rm2GlassCodeBlock",
   "durationText": "5 秒",
-  "slots": [
-   {
-    "label": "标题文案",
-    "original": "首屏.tsx",
-    "key": "t1"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "Remocn registry: glass-code-block",
   "prompt": {
@@ -8641,13 +8549,7 @@
   "energy": "高",
   "component": "Rm2SelectionSnap",
   "durationText": "5 秒",
-  "slots": [
-   {
-    "label": "选中词",
-    "original": "Frame",
-    "key": "t1"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "Remocn registry: selection-snap",
   "prompt": {
@@ -11383,18 +11285,7 @@
   "energy": "中（滚 40 帧后急停）",
   "component": "RmSlotMachineRoll",
   "durationText": "3 秒",
-  "slots": [
-   {
-    "key": "t1",
-    "label": "主文案",
-    "original": "¥99"
-   },
-   {
-    "key": "t2",
-    "label": "次文案",
-    "original": "¥199"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/slot-machine-roll",
   "prompt": {
@@ -11419,14 +11310,9 @@
   "durationText": "5 秒",
   "slots": [
    {
-    "label": "标题文案",
-    "original": "48216",
-    "key": "t1"
-   },
-   {
     "label": "辅助文案",
-    "original": "renders this week",
-    "key": "t2"
+    "original": "本周渲染量",
+    "key": "t1"
    }
   ],
   "source": "remocn",
@@ -12107,14 +11993,9 @@
   "durationText": "5 秒",
   "slots": [
    {
-    "label": "品牌位",
-    "original": "remocn",
-    "key": "t1"
-   },
-   {
     "label": "辅助文案",
     "original": "风筝",
-    "key": "t2"
+    "key": "t1"
    }
   ],
   "source": "remocn",
@@ -12395,13 +12276,8 @@
   "slots": [
    {
     "label": "辅助文案",
-    "original": "of new projects",
+    "original": "新项目占比",
     "key": "t1"
-   },
-   {
-    "label": "品牌位",
-    "original": "remocn",
-    "key": "t2"
    }
   ],
   "source": "remocn",
@@ -12575,13 +12451,7 @@
   "energy": "低",
   "component": "Rm2XFollowersOverview",
   "durationText": "5 秒",
-  "slots": [
-   {
-    "label": "账号",
-    "original": "remocn",
-    "key": "t1"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "Remocn registry: x-followers-overview",
   "prompt": {
@@ -17335,13 +17205,7 @@
   "energy": "中",
   "component": "Rm2XRayScan",
   "durationText": "5 秒",
-  "slots": [
-   {
-    "label": "标题文案",
-    "original": "锂电池 4500 毫安时",
-    "key": "t1"
-   }
-  ],
+  "slots": [],
   "source": "remocn",
   "ref": "Remocn registry: x-ray-scan",
   "prompt": {
