@@ -1367,14 +1367,21 @@ $('#iCopy').onclick = async () => {
     if (mj) { MJ = mj.cards || {}; MJTAGS = mj.tags || []; MJORD = {}; (mj.order || []).forEach((k, i) => MJORD[k] = i); }
   } catch (e) { console.warn('mj-tags 载入失败', e); }
   renderChips(); render();   // 风格标签是后加载的，重画一次筛选行与网格
+  // 深链要尽早处理：后面还有 themes 的 fetch，慢一点就会让 #id 打不开
+  const applyHash = () => {
+    const id = location.hash.slice(1);
+    if (!id) return;
+    const c = ALL.find(x => x.id === id);
+    if (c && (!CUR || CUR.id !== id)) open(c);
+  };
+  applyHash();
   try {
     const rt = await (await fetch('vibeknow-themes.json')).json();
     TH = [];
     Object.entries(rt.modes || {}).forEach(([m, v]) => (v.themes || []).forEach(t => TH.push(Object.assign({ mode: m }, t))));
     $('#nThemes').textContent = TH.length;
   } catch (e) { $('#nThemes').textContent = '0'; }
-  const hash = location.hash.slice(1);
-  if (hash) { const c = ALL.find(x => x.id === hash); if (c) open(c); }
+  applyHash();
   // 地址栏里粘新 hash / 前进后退时也能开卡（replaceState 不触发 hashchange，所以不会回环）
   window.addEventListener('hashchange', () => {
     const id = location.hash.slice(1);
