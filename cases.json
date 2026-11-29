@@ -1602,7 +1602,18 @@
   "energy": "低（呼吸位，隔开两段高能镜头）",
   "component": "PaperTitleCard",
   "durationText": "1.8 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "把镜头"
+   },
+   {
+    "key": "t2",
+    "label": "中标题",
+    "original": "模型。"
+   }
+  ],
   "source": "shotcraft",
   "ref": "",
   "prompt": {
@@ -1932,7 +1943,13 @@
   "energy": "低",
   "component": "RmFadeThrough",
   "durationText": "3 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "内容流转自如。"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/fade-through",
   "prompt": {
@@ -2390,7 +2407,13 @@
   "energy": "很低（60 帧只有一个缓动）",
   "component": "RmMicroScaleFade",
   "durationText": "2 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "欢迎来到动效。"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/micro-scale-fade",
   "prompt": {
@@ -2447,7 +2470,13 @@
   "energy": "中（字母级错峰）",
   "component": "RmPerCharacterRise",
   "durationText": "2 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "还有一件事。"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/per-character-rise",
   "prompt": {
@@ -2590,7 +2619,13 @@
   "energy": "低",
   "component": "RmScaleDownFade",
   "durationText": "3 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "克制而精致。"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/scale-down-fade",
   "prompt": {
@@ -2642,7 +2677,13 @@
   "energy": "中（词级错峰）",
   "component": "RmSharedAxisY",
   "durationText": "3 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "层级 分明。"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/shared-axis-y",
   "prompt": {
@@ -2902,7 +2943,13 @@
   "energy": "低中",
   "component": "RmStaggeredFadeUp",
   "durationText": "3 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "用 你的品牌 更快 交付"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/staggered-fade-up",
   "prompt": {
@@ -2959,7 +3006,13 @@
   "energy": "中",
   "component": "RmTrackingIn",
   "durationText": "3 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "字距收紧"
+   }
+  ],
   "source": "remocn",
   "ref": "参考：https://github.com/Remocn/remocn/tree/main/registry/remocn/tracking-in",
   "prompt": {
@@ -3418,7 +3471,13 @@
   "energy": "中",
   "component": "Rm2EchoStack",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "大标题",
+    "original": "粗体。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: echo-stack",
   "prompt": {
@@ -3761,7 +3820,13 @@
   "energy": "中",
   "component": "Rm2HookUncurl",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "把片子做出来。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: hook-uncurl",
   "prompt": {
@@ -4473,7 +4538,13 @@
   "energy": "高",
   "component": "Rm2StrobeWords",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "大标题",
+    "original": "发布。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: strobe-words",
   "prompt": {
@@ -14262,7 +14333,28 @@
   "energy": "中",
   "component": "Rm2ChoreFold",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "中标题",
+    "original": "导出音频。"
+   },
+   {
+    "key": "t2",
+    "label": "中标题",
+    "original": "发出去转文字。"
+   },
+   {
+    "key": "t3",
+    "label": "中标题",
+    "original": "一条条手动对时间。"
+   },
+   {
+    "key": "t4",
+    "label": "中标题",
+    "original": "逐行调样式。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: chore-fold",
   "prompt": {
@@ -14582,7 +14674,13 @@
   "energy": "高",
   "component": "Rm2SlashWipe",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "小标签",
+    "original": "切点踩在拍子上。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: slash-wipe",
   "prompt": {
@@ -14605,7 +14703,18 @@
   "energy": "中",
   "component": "Rm2SlideDoors",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "大标题",
+    "original": "会动的画面。"
+   },
+   {
+    "key": "t2",
+    "label": "大标题",
+    "original": "代码归你。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: slide-doors",
   "prompt": {
@@ -14697,7 +14806,13 @@
   "energy": "中",
   "component": "Rm2WakeWipe",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "大标题",
+    "original": "转场，落得稳。"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: wake-wipe",
   "prompt": {
@@ -16889,7 +17004,13 @@
   "energy": "低",
   "component": "Rm2IntelligenceGlow",
   "durationText": "5 秒",
-  "slots": [],
+  "slots": [
+   {
+    "key": "t1",
+    "label": "大标题",
+    "original": "周五要发一支发布片，来得及吗？"
+   }
+  ],
   "source": "remocn",
   "ref": "Remocn registry: intelligence-glow",
   "prompt": {
