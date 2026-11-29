@@ -1339,7 +1339,14 @@ $('#iCopy').onclick = async () => {
   $('#q').oninput = e => { Q = e.target.value.trim(); MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp()); };
   renderChips(); render();
   setMode('cases');
-  const MJ_P = fetch('mj-tags.json').then(r => r.json()).catch(() => null);   // 与下面的串行请求并行，标签行早点出来
+  // 风格标签与下面的串行请求并行加载；一拿到就重画筛选行，不等其它请求
+  const MJ_P = fetch('mj-tags.json').then(r => r.json()).catch(() => null).then(mj => {
+    if (!mj) return null;
+    MJ = mj.cards || {}; MJTAGS = mj.tags || [];
+    MJORD = {}; (mj.order || []).forEach((k, i) => MJORD[k] = i);
+    try { renderChips(); render(); } catch (e) { console.warn('重画失败', e); }
+    return mj;
+  });
   try {
     FILM = await (await fetch('film.json')).json();
     if (!Array.isArray(FILM.clips)) FILM.clips = [];
