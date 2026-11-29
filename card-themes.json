@@ -1875,8 +1875,8 @@
    },
    {
     "mode": "image",
-    "theme": "outdoor",
-    "name": "户外清单",
+    "theme": "life_entry",
+    "name": "童趣极简",
     "why": "同调：知识科普"
    }
   ]
@@ -2245,14 +2245,14 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "mindmap",
-    "name": "思维导图",
+    "theme": "cascade",
+    "name": "裂变星图",
     "why": "同调：流程步骤"
    },
    {
     "mode": "image",
-    "theme": "linear_flow",
-    "name": "线性流程",
+    "theme": "serif_timeline",
+    "name": "时间轴",
     "why": "同调：流程步骤"
    }
   ]
@@ -2290,12 +2290,6 @@
     "theme": "howto_retro",
     "name": "复古教程",
     "why": "同调：流程步骤·知识科普"
-   },
-   {
-    "mode": "image",
-    "theme": "life_entry",
-    "name": "童趣极简",
-    "why": "同调：知识科普"
    }
   ]
  },
@@ -3126,12 +3120,6 @@
  "carousel-3d": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "serif_timeline",
-    "name": "时间轴",
-    "why": "同调：流程步骤"
-   },
-   {
     "mode": "handdraw",
     "theme": "woodcut",
     "name": "黑白木刻",
@@ -3823,9 +3811,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "sleep_memory",
-    "name": "理性严谨",
-    "why": "同调：健康医疗·知识科普"
+    "theme": "scene",
+    "name": "纪实图鉴",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -3852,6 +3840,28 @@
     "theme": "swiss",
     "name": "瑞士网格",
     "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-outline-select": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "kanban",
+    "name": "复古看板",
+    "why": "同调：信息图表·流程步骤"
+   },
+   {
+    "mode": "image",
+    "theme": "mindmap",
+    "name": "思维导图",
+    "why": "同调：流程步骤"
+   },
+   {
+    "mode": "image",
+    "theme": "linear_flow",
+    "name": "线性流程",
+    "why": "同调：流程步骤"
    }
   ]
  },
@@ -3903,8 +3913,8 @@
    },
    {
     "mode": "image",
-    "theme": "flow_purple",
-    "name": "发散卡片",
+    "theme": "linear_flow",
+    "name": "线性流程",
     "why": "同调：流程步骤"
    },
    {
@@ -3947,8 +3957,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "kanban",
-    "name": "复古看板",
+    "theme": "jiegou",
+    "name": "结构总览",
     "why": "同调：信息图表·流程步骤"
    },
    {
@@ -3969,26 +3979,26 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "jiegou",
-    "name": "结构总览",
-    "why": "同调：信息图表·流程步骤"
-   },
-   {
-    "mode": "image",
     "theme": "step_list",
     "name": "清单步骤",
     "why": "就是这个画风的落地卡"
    },
    {
     "mode": "image",
-    "theme": "linear_flow",
-    "name": "线性流程",
+    "theme": "cascade",
+    "name": "裂变星图",
     "why": "同调：流程步骤"
    },
    {
     "mode": "image",
-    "theme": "doodle_map",
-    "name": "涂鸦地图",
+    "theme": "serif_timeline",
+    "name": "时间轴",
+    "why": "同调：流程步骤"
+   },
+   {
+    "mode": "image",
+    "theme": "howto_retro",
+    "name": "复古教程",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -3997,8 +4007,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "howto_retro",
-    "name": "复古教程",
+    "theme": "nature_plan",
+    "name": "自然拼贴",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -4369,6 +4379,22 @@
    }
   ]
  },
+ "three-dof-bokeh": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "three-wire-terrain": {
   "themes": [
    {
@@ -4721,7 +4747,151 @@
    }
   ]
  },
+ "three-day-cycle": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-film-grain": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-gtao-ambient": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-marching-blob": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-mirror-floor": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "three-particle-nebula": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-pmrem-gallery": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-sky-dusk": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-soft-shadow": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-water-ripple": {
   "themes": [
    {
     "mode": "freeform",
@@ -4741,20 +4911,14 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "cascade",
-    "name": "裂变星图",
+    "theme": "xunhuan",
+    "name": "卡通循环",
     "why": "同调：流程步骤"
    },
    {
     "mode": "image",
-    "theme": "serif_timeline",
-    "name": "时间轴",
-    "why": "同调：流程步骤"
-   },
-   {
-    "mode": "image",
-    "theme": "nature_plan",
-    "name": "自然拼贴",
+    "theme": "doodle_map",
+    "name": "涂鸦地图",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -5219,8 +5383,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "cascade",
-    "name": "裂变星图",
+    "theme": "xunhuan",
+    "name": "卡通循环",
     "why": "同调：流程步骤"
    },
    {
@@ -5403,8 +5567,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "xunhuan",
-    "name": "卡通循环",
+    "theme": "flow_purple",
+    "name": "发散卡片",
     "why": "同调：流程步骤"
    }
   ]
@@ -5413,8 +5577,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "scene",
-    "name": "纪实图鉴",
+    "theme": "doodleh",
+    "name": "豆豆讲堂",
     "why": "同调：知识科普"
    }
   ]
@@ -5577,8 +5741,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "doodleh",
-    "name": "豆豆讲堂",
+    "theme": "weisuo-general",
+    "name": "微缩世界",
     "why": "同调：知识科普"
    }
   ]
@@ -5619,8 +5783,8 @@
    },
    {
     "mode": "image",
-    "theme": "health_watercolor",
-    "name": "健康水彩",
+    "theme": "sleep_memory",
+    "name": "理性严谨",
     "why": "同调：健康医疗·知识科普"
    }
   ]
@@ -5703,8 +5867,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "weisuo-general",
-    "name": "微缩世界",
+    "theme": "outdoor",
+    "name": "户外清单",
     "why": "同调：知识科普"
    }
   ]
@@ -5949,12 +6113,6 @@
  },
  "vb-linearflow": {
   "themes": [
-   {
-    "mode": "image",
-    "theme": "flow_purple",
-    "name": "发散卡片",
-    "why": "同调：流程步骤"
-   },
    {
     "mode": "image",
     "theme": "linear_flow",
@@ -6629,9 +6787,9 @@
    },
    {
     "mode": "image",
-    "theme": "isometric",
-    "name": "等距3D",
-    "why": "同调：信息图表·工业科技"
+    "theme": "health_watercolor",
+    "name": "健康水彩",
+    "why": "同调：健康医疗·知识科普"
    },
    {
     "mode": "image",
@@ -6713,8 +6871,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "xunhuan",
-    "name": "卡通循环",
+    "theme": "flow_purple",
+    "name": "发散卡片",
     "why": "同调：流程步骤"
    }
   ]
@@ -7238,6 +7396,54 @@
   ]
  },
  "insp-rgb-tear-title": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "lottie-badge-morph": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "lottie-path-draw": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "lottie-shape-burst": {
   "themes": [
    {
     "mode": "freeform",
@@ -8356,6 +8562,128 @@
   ]
  },
  "spotlight-sweep": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-afterimage-trail": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-bloom-rings": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-glitch-digital": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "isometric",
+    "name": "等距3D",
+    "why": "同调：信息图表·工业科技"
+   }
+  ]
+ },
+ "three-halftone-solid": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-instance-wave": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-lens-flare": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-spot-projection": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-tube-light": {
   "themes": [
    {
     "mode": "freeform",

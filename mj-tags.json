@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 40
+   "count": 44
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 27
+   "count": 28
   },
   {
    "key": "physics",
@@ -74,7 +74,7 @@
   {
    "key": "minimal-vector",
    "zh": "极简矢量",
-   "count": 6
+   "count": 9
   },
   {
    "key": "swiss-grid",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 46
+   "count": 47
   },
   {
    "key": "procedural",
@@ -1116,6 +1116,9 @@
   "rough-pencil-sketch": [
    "hand-drawn"
   ],
+  "three-day-cycle": [
+   "3d-render"
+  ],
   "three-film-grain": [
    "3d-render",
    "glitch",
@@ -1135,8 +1138,15 @@
   "three-particle-nebula": [
    "3d-render"
   ],
+  "three-pmrem-gallery": [
+   "shader",
+   "3d-render"
+  ],
   "three-sky-dusk": [
    "physics",
+   "3d-render"
+  ],
+  "three-soft-shadow": [
    "3d-render"
   ],
   "three-water-ripple": [
@@ -1619,6 +1629,15 @@
   "insp-rgb-tear-title": [
    "glitch"
   ],
+  "lottie-badge-morph": [
+   "minimal-vector"
+  ],
+  "lottie-path-draw": [
+   "minimal-vector"
+  ],
+  "lottie-shape-burst": [
+   "minimal-vector"
+  ],
   "mat-smoke-fluid": [
    "shader"
   ],
@@ -1860,6 +1879,10 @@
   ],
   "three-lens-flare": [
    "3d-render"
+  ],
+  "three-spot-projection": [
+   "3d-render",
+   "spotlight"
   ],
   "three-tube-light": [
    "shader",

@@ -600,5 +600,12 @@
  "three-film-grain": 2.4,
  "three-lens-flare": 2.2,
  "three-outline-select": 2.4,
- "three-glitch-digital": 2.2
+ "three-glitch-digital": 2.2,
+ "three-pmrem-gallery": 2.6,
+ "three-day-cycle": 3.0,
+ "three-soft-shadow": 2.8,
+ "three-spot-projection": 2.4,
+ "lottie-shape-burst": 2.6,
+ "lottie-path-draw": 2.6,
+ "lottie-badge-morph": 2.8
 }
