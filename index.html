@@ -50,7 +50,10 @@
   .card:hover{transform:translateY(-2px);border-color:#3a3a46}
   .thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
   .thumb video,.thumb img.tp{width:100%;height:100%;object-fit:cover;display:block}
-  .thumb video.gridvid{position:absolute;inset:0}
+  .thumb video.gridvid{position:absolute;inset:0;opacity:0;transition:opacity .35s}
+  .thumb.playing video.gridvid{opacity:1}
+  .filterToggle.off{color:#f0a05a;border-color:#5a3a24}
+  @media (prefers-reduced-motion: reduce){.thumb video.gridvid{transition:none}}
   .badge{position:absolute;right:8px;bottom:8px;background:rgba(6,6,9,.86);color:#ddd;font-size:11px;padding:2px 7px;border-radius:5px;letter-spacing:.03em}
   .card-body{padding:11px 13px 13px}
   .card-name{font-size:14px;font-weight:600;margin-bottom:4px}
@@ -258,6 +261,7 @@
       <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
     </div>
     <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
+    <button class="filterToggle" id="pvToggle" title="列表里的卡片是否自动播放小预览">动效 开</button>
     <button class="filterToggle" id="filterToggle" title="展开 / 收起筛选">筛选 ▾</button>
   </div>
 </header>
@@ -480,6 +484,63 @@ function renderChips() {
   box.appendChild(mrow);
 }
 
+// ── 动态预览调度：只有可见的才播，最多同时 8 条；关掉开关就全停 ──
+const PV_MAX = 8;
+const PV_VISIBLE = new Set();
+let PV_ON = localStorage.getItem('mcAnim') !== '0';
+const PV = new IntersectionObserver(ents => {
+  ents.forEach(e => {
+    const el = e.target, st = el._pv;
+    if (!st) return;
+    if (e.isIntersecting && e.intersectionRatio > 0.35) {
+      PV_VISIBLE.add(el);
+      startPreview(el);
+      trimPreviews();
+    } else {
+      PV_VISIBLE.delete(el);
+      if (st.video) st.video.pause();
+    }
+  });
+}, { rootMargin: '0px 0px -8% 0px', threshold: [0, 0.35] });
+
+function startPreview(el) {
+  if (!PV_ON) return;
+  const st = el._pv;
+  if (!st.video) {
+    const v = document.createElement('video');
+    v.className = 'gridvid';
+    v.muted = true; v.loop = true; v.playsInline = true;
+    v.preload = 'auto';
+    v.src = `previews/${st.id}.mp4`;
+    v.addEventListener('loadeddata', () => { try { v.currentTime = st.at; } catch (_) {} }, { once: true });
+    v.addEventListener('playing', () => st.thumbEl.classList.add('playing'));
+    st.thumbEl.appendChild(v);
+    st.video = v;
+  }
+  st.video.play().catch(() => {});
+}
+
+// 同时播放的不超过 PV_MAX 条：超出就把最早那条暂停（只暂停，不销毁，滚回来能立刻续上）
+function trimPreviews() {
+  const live = [...PV_VISIBLE].filter(el => el._pv && el._pv.video && !el._pv.video.paused);
+  for (let i = 0; i < live.length - PV_MAX; i++) live[i]._pv.video.pause();
+}
+
+function setPreviewOn(on) {
+  PV_ON = on;
+  localStorage.setItem('mcAnim', on ? '1' : '0');
+  document.body.classList.toggle('noanim', !on);
+  document.querySelectorAll('#grid .card').forEach(el => {
+    const st = el._pv;
+    if (!st) return;
+    if (on && PV_VISIBLE.has(el)) startPreview(el);
+    else if (st.video) st.video.pause();
+  });
+  const b = $('#pvToggle');
+  if (b) { b.textContent = on ? '动效 开' : '动效 关'; b.classList.toggle('off', !on); }
+  if (on) trimPreviews();
+}
+
 function render() {
   let list = ALL.filter(c => (CAT === 'all' || c.category === CAT) &&
     (SRC === 'all' || (c.source || 'shotcraft') === SRC) &&
@@ -492,6 +553,9 @@ function render() {
     const ka = MJORD[(MJ[a.id] || [])[0]] ?? 99, kb = MJORD[(MJ[b.id] || [])[0]] ?? 99;
     return ka - kb || (MJ[a.id] || []).length - (MJ[b.id] || []).length || a.name.localeCompare(b.name, 'zh');
   });
+  // 重绘前先摘掉旧的观察与播放，避免旧卡片还在后台播
+  document.querySelectorAll('#grid .card').forEach(el => { if (el._pv) { PV.unobserve(el); if (el._pv.video) el._pv.video.pause(); } });
+  PV_VISIBLE.clear();
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
   renderXSearch();
@@ -512,23 +576,12 @@ function render() {
         <div class="card-name">${c.name}</div>
         <div class="card-sum">${c.summary || ''}</div>
       </div>`;
-    // 缩略图是静态 webp；鼠标移上来才挂 video（一次只下这一张，离开就暂停）
+    // 缩略图：先出静态 webp；滚进视口就挂 480p 小预览自动播放（25KB/条），离开暂停
     const thumbEl = el.querySelector('.thumb');
-    let gv = null, gvAt = null;
-    const posterAt = () => { const t = POSTERS[c.id]; return (t != null) ? t : 0; };
-    thumbEl.addEventListener('mouseenter', () => {
-      if (!gv) {
-        gv = document.createElement('video');
-        gv.className = 'gridvid';
-        gv.src = `media/${c.id}.mp4`;
-        gv.muted = true; gv.loop = true; gv.playsInline = true; gv.preload = 'auto';
-        gvAt = posterAt();
-        gv.addEventListener('loadeddata', () => { try { gv.currentTime = gvAt; } catch (_) {} }, { once: true });
-        thumbEl.appendChild(gv);
-      }
-      gv.play().catch(()=>{});
-    });
-    thumbEl.addEventListener('mouseleave', () => { if (gv) gv.pause(); });
+    el._pv = { id: c.id, thumbEl, video: null, at: (POSTERS[c.id] ?? 0), playing: false };
+    PV.observe(el);
+    thumbEl.addEventListener('mouseenter', () => { if (el._pv.video) el._pv.video.play().catch(()=>{}); });
+    thumbEl.addEventListener('mouseleave', () => { if (el._pv.video && !PV_VISIBLE.has(el)) el._pv.video.pause(); });
     el.draggable = true;
     el.addEventListener('dragstart', (ev) => {
       ev.dataTransfer.setData('text/card', c.id);
@@ -1437,6 +1490,11 @@ $('#iCopy').onclick = async () => {
     const c = ALL.find(x => x.id === id);
     if (c && (!CUR || CUR.id !== id)) open(c);
   });
+
+  // 动态预览开关
+  setPreviewOn(PV_ON);
+  const pvBtn = $('#pvToggle');
+  if (pvBtn) pvBtn.onclick = () => setPreviewOn(!PV_ON);
 })();
 </script>
 </body>
