@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 70
+   "count": 73
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 32
+   "count": 33
   },
   {
    "key": "physics",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 70
+   "count": 71
   },
   {
    "key": "ui-mockup",
@@ -1182,6 +1182,9 @@
   "three-gear-train": [
    "3d-render"
   ],
+  "three-grass-field": [
+   "3d-render"
+  ],
   "three-gtao-ambient": [
    "3d-render"
   ],
@@ -1217,6 +1220,14 @@
   "three-mirror-floor": [
    "shader",
    "3d-render"
+  ],
+  "three-morph-blob": [
+   "shader",
+   "3d-render"
+  ],
+  "three-origami-fold": [
+   "3d-render",
+   "data-viz"
   ],
   "three-param-structure": [
    "3d-render"

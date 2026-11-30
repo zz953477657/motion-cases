@@ -666,5 +666,8 @@
  "three-liquid-surface": 2.8,
  "three-volumetric-rays": 2.6,
  "three-procedural-texture": 2.6,
- "three-skin-bend": 2.6
+ "three-skin-bend": 2.6,
+ "three-morph-blob": 2.4,
+ "three-grass-field": 2.4,
+ "three-origami-fold": 3.4
 }
