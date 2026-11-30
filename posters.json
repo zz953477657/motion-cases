@@ -699,5 +699,8 @@
  "three-site-plan": 2.6,
  "three-god-rays": 2.6,
  "three-volumetric-cone": 2.6,
- "three-sun-burst": 2.8
+ "three-sun-burst": 2.8,
+ "three-cloth-selfcollide": 2.6,
+ "three-rope-pillar": 2.0,
+ "three-chain-break": 3.0
 }

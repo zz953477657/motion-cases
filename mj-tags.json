@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 102
+   "count": 105
   },
   {
    "key": "shader",
@@ -14,7 +14,7 @@
   {
    "key": "physics",
    "zh": "物理仿真",
-   "count": 22
+   "count": 23
   },
   {
    "key": "neon-cyber",
@@ -1161,6 +1161,9 @@
   "three-building-section": [
    "3d-render"
   ],
+  "three-chain-break": [
+   "3d-render"
+  ],
   "three-chain-wave": [
    "3d-render"
   ],
@@ -1171,6 +1174,10 @@
    "3d-render"
   ],
   "three-cloth-flag": [
+   "3d-render"
+  ],
+  "three-cloth-selfcollide": [
+   "physics",
    "3d-render"
   ],
   "three-cloth-sim": [
@@ -1300,6 +1307,9 @@
    "3d-render"
   ],
   "three-procedural-texture": [
+   "3d-render"
+  ],
+  "three-rope-pillar": [
    "3d-render"
   ],
   "three-rope-swing": [
