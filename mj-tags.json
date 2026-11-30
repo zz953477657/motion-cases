@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 61
+   "count": 64
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 30
+   "count": 31
   },
   {
    "key": "physics",
@@ -1152,6 +1152,9 @@
   "rough-pencil-sketch": [
    "hand-drawn"
   ],
+  "three-cloth-flag": [
+   "3d-render"
+  ],
   "three-csg-carve": [
    "3d-render"
   ],
@@ -1197,6 +1200,10 @@
    "shader",
    "3d-render"
   ],
+  "three-metal-splash": [
+   "shader",
+   "3d-render"
+  ],
   "three-mirror-floor": [
    "shader",
    "3d-render"
@@ -1212,6 +1219,9 @@
    "3d-render"
   ],
   "three-pointcloud-morph": [
+   "3d-render"
+  ],
+  "three-procedural-city": [
    "3d-render"
   ],
   "three-sdf-sculpture": [

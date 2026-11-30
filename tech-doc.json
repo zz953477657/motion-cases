@@ -4,7 +4,7 @@
   {
    "key": "three",
    "zh": "Three.js",
-   "count": 38,
+   "count": 41,
    "good": [
     "真三维空间、相机与透视",
     "金属 / 玻璃 / 透射这类材质",
@@ -124,24 +124,28 @@
    "code": "// p5 实例模式：noLoop + Remotion 帧号驱动，不用 rAF\nconst ref = useRef<HTMLDivElement>(null);\nconst sketch = useRef<any>(null);\nuseLayoutEffect(() => {\n  const p5 = new P5((p: any) => {\n    p.setup = () => { p.createCanvas(width, height); p.noLoop(); p.frameRate(30); };\n    p.draw = () => { p.background(10, 12, 18); p.circle(960, 540, 400); };\n  }, ref.current!);\n  return () => p5.remove();\n}, []);\nuseLayoutEffect(() => {\n  const p = sketch.current;\n  if (!p) return;\n  p.randomSeed(seed + frame * 13);  // 固定种子 → 逐帧可复现\n  p.redraw();                       // ← 关键：由帧号触发重画\n}, [frame]);",
    "reps": [
     {
+     "id": "p5-pixel-mosaic",
+     "name": "像素拼贴 · 2304 块",
+     "secs": 5.0,
+     "stack": "p5.js 草图",
+     "facts": [
+      "顶点网格 48×27 = 1296 个顶点"
+     ],
+     "methods": []
+    },
+    {
+     "id": "p5-contour-lines",
+     "name": "等值线 · 地形扫描",
+     "secs": 5.0,
+     "stack": "p5.js 草图",
+     "facts": [
+      "顶点网格 62×34 = 2108 个顶点"
+     ],
+     "methods": []
+    },
+    {
      "id": "p5-word-cloud",
      "name": "文字云 · 字号即权重",
-     "secs": 5.0,
-     "stack": "p5.js 草图",
-     "facts": [],
-     "methods": []
-    },
-    {
-     "id": "p5-spirograph",
-     "name": "万花尺 · 三组内摆线",
-     "secs": 5.0,
-     "stack": "p5.js 草图",
-     "facts": [],
-     "methods": []
-    },
-    {
-     "id": "p5-growing-tree",
-     "name": "递归树 · 七层分枝",
      "secs": 5.0,
      "stack": "p5.js 草图",
      "facts": [],
@@ -339,6 +343,19 @@
      ]
     },
     {
+     "id": "rm2-cta-collapse-mark",
+     "name": "文案碎成像素标记",
+     "secs": 5.0,
+     "stack": "Canvas 2D",
+     "facts": [
+      "顶点网格 12×13 = 156 个顶点"
+     ],
+     "methods": [
+      "spring",
+      "stagger"
+     ]
+    },
+    {
      "id": "rm2-phrase-list-bridge",
      "name": "短语让位 · 面板架桥",
      "secs": 5.0,
@@ -348,17 +365,6 @@
       "trim",
       "spring",
       "stagger"
-     ]
-    },
-    {
-     "id": "rm2-letter-gate",
-     "name": "字门开启",
-     "secs": 5.0,
-     "stack": "Canvas 2D",
-     "facts": [],
-     "methods": [
-      "trim",
-      "spring"
      ]
     }
    ]

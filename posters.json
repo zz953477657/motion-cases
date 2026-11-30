@@ -657,5 +657,8 @@
  "three-pointcloud-morph": 2.4,
  "three-sdf-sculpture": 2.2,
  "three-param-structure": 4.2,
- "three-displace-relief": 3.4
+ "three-displace-relief": 3.4,
+ "three-cloth-flag": 2.4,
+ "three-procedural-city": 4.2,
+ "three-metal-splash": 2.2
 }
