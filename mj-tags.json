@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 87
+   "count": 90
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 38
+   "count": 39
   },
   {
    "key": "physics",
@@ -1158,6 +1158,9 @@
   "three-assembly-snap": [
    "3d-render"
   ],
+  "three-clip-section": [
+   "3d-render"
+  ],
   "three-cloth-flag": [
    "3d-render"
   ],
@@ -1201,6 +1204,9 @@
   "three-helix-scaffold": [
    "3d-render"
   ],
+  "three-interior-light": [
+   "3d-render"
+  ],
   "three-iso-contour": [
    "3d-render"
   ],
@@ -1226,6 +1232,10 @@
    "3d-render"
   ],
   "three-marching-blob": [
+   "shader",
+   "3d-render"
+  ],
+  "three-material-set": [
    "shader",
    "3d-render"
   ],

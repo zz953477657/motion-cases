@@ -684,5 +684,8 @@
  "three-lattice-dome": 3.6,
  "three-shadow-cast": 2.8,
  "three-iso-contour": 3.4,
- "three-twist-tower": 3.4
+ "three-twist-tower": 3.4,
+ "three-clip-section": 4.0,
+ "three-material-set": 2.8,
+ "three-interior-light": 2.6
 }
