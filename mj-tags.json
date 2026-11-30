@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 44
+   "count": 52
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 28
+   "count": 30
   },
   {
    "key": "physics",
@@ -39,7 +39,7 @@
   {
    "key": "hand-drawn",
    "zh": "手绘涂写",
-   "count": 32
+   "count": 33
   },
   {
    "key": "paper",
@@ -1155,12 +1155,33 @@
   "three-day-cycle": [
    "3d-render"
   ],
+  "three-extrude-emblem": [
+   "shader",
+   "3d-render"
+  ],
   "three-film-grain": [
    "3d-render",
    "glitch",
    "grain"
   ],
+  "three-fracture-cube": [
+   "3d-render"
+  ],
   "three-gtao-ambient": [
+   "3d-render"
+  ],
+  "three-helix-scaffold": [
+   "3d-render"
+  ],
+  "three-klein-bottle": [
+   "shader",
+   "3d-render",
+   "hand-drawn"
+  ],
+  "three-lathe-vase": [
+   "3d-render"
+  ],
+  "three-lattice-tower": [
    "3d-render"
   ],
   "three-marching-blob": [
@@ -1183,6 +1204,12 @@
    "3d-render"
   ],
   "three-soft-shadow": [
+   "3d-render"
+  ],
+  "three-supershape": [
+   "3d-render"
+  ],
+  "three-vertex-morph": [
    "3d-render"
   ],
   "three-water-ripple": [

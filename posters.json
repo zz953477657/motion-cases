@@ -640,5 +640,13 @@
  "rapier-chain": 1.6,
  "rapier-seesaw": 1.9,
  "rapier-domino-ramp": 1.9,
- "rapier-crowd-hit": 1.7
+ "rapier-crowd-hit": 1.7,
+ "three-lathe-vase": 2.1,
+ "three-klein-bottle": 2.5,
+ "three-extrude-emblem": 3.0,
+ "three-vertex-morph": 3.7,
+ "three-helix-scaffold": 1.6,
+ "three-fracture-cube": 3.0,
+ "three-lattice-tower": 2.3,
+ "three-supershape": 2.7
 }
