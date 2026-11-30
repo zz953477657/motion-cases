@@ -654,5 +654,8 @@
  "three-terrain-erosion": 2.4,
  "three-lsystem-grow": 4.2,
  "three-sweep-ribbon": 3.4,
- "three-pointcloud-morph": 2.4
+ "three-pointcloud-morph": 2.4,
+ "three-sdf-sculpture": 2.2,
+ "three-param-structure": 4.2,
+ "three-displace-relief": 3.4
 }

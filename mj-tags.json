@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 58
+   "count": 61
   },
   {
    "key": "shader",
@@ -1158,6 +1158,9 @@
   "three-day-cycle": [
    "3d-render"
   ],
+  "three-displace-relief": [
+   "3d-render"
+  ],
   "three-extrude-emblem": [
    "shader",
    "3d-render"
@@ -1198,6 +1201,9 @@
    "shader",
    "3d-render"
   ],
+  "three-param-structure": [
+   "3d-render"
+  ],
   "three-particle-nebula": [
    "3d-render"
   ],
@@ -1206,6 +1212,9 @@
    "3d-render"
   ],
   "three-pointcloud-morph": [
+   "3d-render"
+  ],
+  "three-sdf-sculpture": [
    "3d-render"
   ],
   "three-sky-dusk": [
