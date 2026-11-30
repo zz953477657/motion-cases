@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 64
+   "count": 67
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 31
+   "count": 32
   },
   {
    "key": "physics",
@@ -1158,6 +1158,9 @@
   "three-csg-carve": [
    "3d-render"
   ],
+  "three-curve-network": [
+   "3d-render"
+  ],
   "three-day-cycle": [
    "3d-render"
   ],
@@ -1176,6 +1179,9 @@
   "three-fracture-cube": [
    "3d-render"
   ],
+  "three-gear-train": [
+   "3d-render"
+  ],
   "three-gtao-ambient": [
    "3d-render"
   ],
@@ -1191,6 +1197,10 @@
    "3d-render"
   ],
   "three-lattice-tower": [
+   "3d-render"
+  ],
+  "three-liquid-surface": [
+   "shader",
    "3d-render"
   ],
   "three-lsystem-grow": [

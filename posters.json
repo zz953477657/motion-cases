@@ -660,5 +660,8 @@
  "three-displace-relief": 3.4,
  "three-cloth-flag": 2.4,
  "three-procedural-city": 4.2,
- "three-metal-splash": 2.2
+ "three-metal-splash": 2.2,
+ "three-curve-network": 2.6,
+ "three-gear-train": 2.8,
+ "three-liquid-surface": 2.8
 }
