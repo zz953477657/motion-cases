@@ -672,5 +672,8 @@
  "three-origami-fold": 3.4,
  "three-particle-fountain": 2.2,
  "three-assembly-snap": 4.4,
- "three-texture-scroll": 2.4
+ "three-texture-scroll": 2.4,
+ "three-voxel-stack": 3.4,
+ "three-track-chain": 2.6,
+ "three-terrain-forest": 3.0
 }

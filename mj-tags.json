@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 76
+   "count": 79
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 34
+   "count": 35
   },
   {
    "key": "physics",
@@ -59,7 +59,7 @@
   {
    "key": "low-poly",
    "zh": "低多边形",
-   "count": 1
+   "count": 2
   },
   {
    "key": "anime",
@@ -1278,7 +1278,15 @@
   "three-terrain-erosion": [
    "3d-render"
   ],
+  "three-terrain-forest": [
+   "3d-render",
+   "low-poly"
+  ],
   "three-texture-scroll": [
+   "3d-render"
+  ],
+  "three-track-chain": [
+   "shader",
    "3d-render"
   ],
   "three-vertex-morph": [
@@ -1288,6 +1296,9 @@
    "3d-render"
   ],
   "three-voronoi-fracture": [
+   "3d-render"
+  ],
+  "three-voxel-stack": [
    "3d-render"
   ],
   "three-water-ripple": [
