@@ -39,7 +39,7 @@
   {
    "key": "hand-drawn",
    "zh": "手绘涂写",
-   "count": 31
+   "count": 32
   },
   {
    "key": "paper",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 49
+   "count": 54
   },
   {
    "key": "procedural",
@@ -257,6 +257,9 @@
   ],
   "brace-expand": [
    "kinetic-type"
+  ],
+  "canvas-chalk-smear": [
+   "hand-drawn"
   ],
   "canvas-riso-overprint": [
    "halftone"
@@ -1613,8 +1616,14 @@
   "canvas-brush-ink": [
    "spotlight"
   ],
+  "canvas-dry-brush": [
+   "spotlight"
+  ],
   "canvas-paper-grain": [
    "ink"
+  ],
+  "canvas-wet-edge": [
+   "spotlight"
   ],
   "fx-camera-motion-blur": [
    "spotlight"
@@ -1631,7 +1640,16 @@
   "glsl-ink-bleed": [
    "ink"
   ],
+  "glsl-linen-weave": [
+   "spotlight"
+  ],
   "glsl-paper-fiber": [
+   "spotlight"
+  ],
+  "glsl-porcelain-glaze": [
+   "spotlight"
+  ],
+  "glsl-terrazzo": [
    "spotlight"
   ],
   "hit-counter": [
