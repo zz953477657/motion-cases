@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 73
+   "count": 76
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 33
+   "count": 34
   },
   {
    "key": "physics",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 54
+   "count": 55
   },
   {
    "key": "procedural",
@@ -1152,6 +1152,9 @@
   "rough-pencil-sketch": [
    "hand-drawn"
   ],
+  "three-assembly-snap": [
+   "3d-render"
+  ],
   "three-cloth-flag": [
    "3d-render"
   ],
@@ -1232,6 +1235,11 @@
   "three-param-structure": [
    "3d-render"
   ],
+  "three-particle-fountain": [
+   "shader",
+   "3d-render",
+   "spotlight"
+  ],
   "three-particle-nebula": [
    "3d-render"
   ],
@@ -1268,6 +1276,9 @@
    "3d-render"
   ],
   "three-terrain-erosion": [
+   "3d-render"
+  ],
+  "three-texture-scroll": [
    "3d-render"
   ],
   "three-vertex-morph": [

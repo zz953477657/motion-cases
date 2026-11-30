@@ -669,5 +669,8 @@
  "three-skin-bend": 2.6,
  "three-morph-blob": 2.4,
  "three-grass-field": 2.4,
- "three-origami-fold": 3.4
+ "three-origami-fold": 3.4,
+ "three-particle-fountain": 2.2,
+ "three-assembly-snap": 4.4,
+ "three-texture-scroll": 2.4
 }

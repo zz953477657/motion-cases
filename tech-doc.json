@@ -4,7 +4,7 @@
   {
    "key": "three",
    "zh": "Three.js",
-   "count": 50,
+   "count": 53,
    "good": [
     "真三维空间、相机与透视",
     "金属 / 玻璃 / 透射这类材质",
@@ -34,6 +34,21 @@
      ]
     },
     {
+     "id": "three-particle-fountain",
+     "name": "粒子喷泉 · 解析弹道",
+     "secs": 5.0,
+     "stack": "Three.js",
+     "facts": [
+      "150 粒粒子",
+      "2 盏光源",
+      "2400 个实例",
+      "金属度 0.35"
+     ],
+     "methods": [
+      "instance"
+     ]
+    },
+    {
      "id": "three-volumetric-rays",
      "name": "体积光 · 百叶天窗",
      "secs": 5.0,
@@ -47,19 +62,6 @@
       "points",
       "flare"
      ]
-    },
-    {
-     "id": "three-curve-network",
-     "name": "曲线网络 · 细丝束",
-     "secs": 5.0,
-     "stack": "Three.js",
-     "facts": [
-      "46 节",
-      "2 盏光源",
-      "18 条曲线",
-      "金属度 0.55"
-     ],
-     "methods": []
     }
    ]
   },
