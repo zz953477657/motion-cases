@@ -4,7 +4,7 @@
   {
    "key": "three",
    "zh": "Three.js",
-   "count": 67,
+   "count": 70,
    "good": [
     "真三维空间、相机与透视",
     "金属 / 玻璃 / 透射这类材质",
@@ -18,6 +18,22 @@
    ],
    "code": "// Remotion 里跑 three.js：每帧按下标显式渲染，不用 rAF\nconst ref = useRef<HTMLCanvasElement>(null);\nuseLayoutEffect(() => {\n  const renderer = new THREE.WebGLRenderer({ canvas: ref.current!, antialias: true });\n  renderer.setPixelRatio(1);\n  renderer.setSize(width, height, false);\n  const scene = new THREE.Scene();\n  const camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);\n  camera.position.set(0, 0.6, 5);\n  scene.add(new THREE.Mesh(new THREE.TorusKnotGeometry(1, 0.32, 200, 24),\n    new THREE.MeshStandardMaterial({ metalness: 1, roughness: 0.12 })));\n  scene.add(new THREE.HemisphereLight(0xbcd4f2, 0x2a2a30, 1.6));\n  return () => renderer.dispose();\n}, []);\nuseLayoutEffect(() => {\n  const t = frame / Math.max(1, durationInFrames - 1);\n  mesh.rotation.y = t * Math.PI * 2;\n  renderer.render(scene, camera);   // ← 关键：显式渲染\n}, [frame]);",
    "reps": [
+    {
+     "id": "three-composite-scene",
+     "name": "综合场景 · 材质叠光",
+     "secs": 5.0,
+     "stack": "Three.js",
+     "facts": [
+      "后处理链 RenderPass + UnrealBloomPass + OutputPass",
+      "13×13 = 169 个单元",
+      "3 盏光源",
+      "金属度 0.95"
+     ],
+     "methods": [
+      "bloom",
+      "instance"
+     ]
+    },
     {
      "id": "three-grass-field",
      "name": "实例化草场 · 万株",
@@ -46,21 +62,6 @@
      ],
      "methods": [
       "instance"
-     ]
-    },
-    {
-     "id": "three-volumetric-rays",
-     "name": "体积光 · 百叶天窗",
-     "secs": 5.0,
-     "stack": "Three.js",
-     "facts": [
-      "900 粒粒子",
-      "程序化贴图 32×256（不加载图片）",
-      "金属度 0.25"
-     ],
-     "methods": [
-      "points",
-      "flare"
      ]
     }
    ]

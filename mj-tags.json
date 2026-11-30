@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 90
+   "count": 93
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 39
+   "count": 40
   },
   {
    "key": "physics",
@@ -29,7 +29,7 @@
   {
    "key": "impact",
    "zh": "冲击动效",
-   "count": 17
+   "count": 18
   },
   {
    "key": "ink",
@@ -1164,6 +1164,10 @@
   "three-cloth-flag": [
    "3d-render"
   ],
+  "three-composite-scene": [
+   "shader",
+   "3d-render"
+  ],
   "three-csg-carve": [
    "3d-render"
   ],
@@ -1179,6 +1183,10 @@
   ],
   "three-displace-relief": [
    "3d-render"
+  ],
+  "three-explode-view": [
+   "3d-render",
+   "impact"
   ],
   "three-extrude-emblem": [
    "shader",
@@ -1341,6 +1349,9 @@
    "3d-render"
   ],
   "three-wave-surface": [
+   "3d-render"
+  ],
+  "three-wire-to-solid": [
    "3d-render"
   ],
   "vb2-govservice": [

@@ -687,5 +687,8 @@
  "three-twist-tower": 3.4,
  "three-clip-section": 4.0,
  "three-material-set": 2.8,
- "three-interior-light": 2.6
+ "three-interior-light": 2.6,
+ "three-wire-to-solid": 2.4,
+ "three-explode-view": 3.2,
+ "three-composite-scene": 3.0
 }
