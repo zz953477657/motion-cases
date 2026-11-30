@@ -59,7 +59,10 @@
   .card-name{font-size:14px;font-weight:600;margin-bottom:4px}
   .card-sum{color:var(--muted);font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .techline{margin-top:7px;padding-top:7px;border-top:1px dashed #24242c;color:#8f8fa4;font-size:11.5px;line-height:1.45;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .techline::before{content:"";}
+  .techline{cursor:pointer}
+  .techline b{color:#b9b9cf;font-weight:600}
+  .techline:hover b{color:#e6c169}
+  .tf{display:inline-block;margin:6px 6px 0 0;padding:3px 8px;border:1px solid #33333f;border-radius:6px;color:#9a9ab0;font-size:11.5px;white-space:nowrap}
   .empty{color:var(--muted);text-align:center;padding:80px 0}
   .badge.src{right:auto;left:8px;background:rgba(6,6,9,.86);color:#a8b6c8}
   .linkbar{display:flex;align-items:center;gap:10px;margin:10px 0 2px;padding:9px 14px;border-radius:10px;background:rgba(224,178,92,.10);border:1px solid rgba(224,178,92,.35);color:#EBD9B4;font-size:13px}
@@ -322,6 +325,7 @@
   <div class="drawer-body">
     <div class="dnote" id="dTlNote" style="display:none"></div>
     <video class="preview" id="dVideo" muted loop playsinline controls></video>
+  <div class="sec" id="dTechSec"><h3>技术栈</h3><p class="ptext" id="dTech"></p></div>
     <div class="sec" id="dStartSec">
       <h3>从这里开始</h3>
       <ol class="steps">
@@ -340,8 +344,7 @@
       <h3>适合配的整片画风 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（同一张卡，配上不同调子就是不同片子）</span></h3>
       <div class="dupes" id="dThemes"></div>
     </div>
-    <div class="sec" id="dTechSec"><h3>技术栈</h3><p class="ptext" id="dTech"></p></div>
-  <div class="sec" id="dRecipeSec">
+    <div class="sec" id="dRecipeSec">
       <h3>这套动作的配方 <button class="ghost" id="dCopyRecipe" style="margin-left:8px;padding:3px 9px;font-size:11.5px">复制</button></h3>
       <p id="dRecipe" style="white-space:pre-wrap;color:#b9b9c4;font-size:13px"></p>
       <div class="row" style="display:flex;gap:10px;margin-top:6px">
@@ -427,7 +430,7 @@
 <script>
 const CAT_ZH = {opening:'开场与收尾',typography:'文字与字卡',ui:'界面与交互',camera:'运镜与空间',scene:'人物与场景',data:'数据与指标',transition:'转场与节奏',effects:'光效与冲击'};
 let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {}, CARDTH = {};
-let TECH = {}, TSTACKS = [], TSTK = 'all';   // 技术栈：TECH[id]={stack,stackZh,methods,line,detail}
+let TECH = {}, TSTACKS = [], TSTK = 'all', TECH_ZH = {};   // 技术栈：TECH[id]={stack,stackZh,methods,line,detail}
 let MJ = {}, MJTAGS = [], MJORD = {}, MJTOP = 'all';
 let IO = null;
 let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
@@ -464,12 +467,6 @@ function renderChips() {
   fb.textContent = (FAVONLY ? '★ 只看收藏' : '☆ 只看收藏') + ' ' + FAV.size;
   fb.onclick = () => { FAVONLY = !FAVONLY; renderChips(); render(); };
   box.appendChild(fb);
-  const row = document.createElement('div'); row.className = 'srow';
-  const lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = '来源';
-  row.appendChild(lbl);
-  ['all', 'shotcraft', 'remotion-official', 'penny-inspired', 'remocn', 'three-js', 'lottie', 'matter-js', 'rough', 'glsl', 'fy-code-animation', 'vibeknow-theme', 'vibeknow-image', 'lineart-animation'].forEach(k => row.appendChild(srcChip(SRC_ZH[k], k)));
-  box.appendChild(row);
-
   const trow = document.createElement('div'); trow.className = 'srow techrow';
   const tlbl = document.createElement('span'); tlbl.className = 'lbl'; tlbl.textContent = '技术';
   trow.appendChild(tlbl);
@@ -487,6 +484,13 @@ function renderChips() {
     trow.appendChild(b);
   });
   box.appendChild(trow);
+
+  const row = document.createElement('div'); row.className = 'srow';
+  const lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = '来源';
+  row.appendChild(lbl);
+  ['all', 'shotcraft', 'remotion-official', 'penny-inspired', 'remocn', 'three-js', 'lottie', 'matter-js', 'rough', 'glsl', 'fy-code-animation', 'vibeknow-theme', 'vibeknow-image', 'lineart-animation'].forEach(k => row.appendChild(srcChip(SRC_ZH[k], k)));
+  box.appendChild(row);
+
 
   const mrow = document.createElement('div'); mrow.className = 'srow mjrow';
   const mlbl = document.createElement('span'); mlbl.className = 'lbl'; mlbl.textContent = '风格';
@@ -588,6 +592,14 @@ function render() {
     (!Q || matchesKeyword(c, Q)));
   if (LINK) list = list.slice().sort((a, b) => LINK.indexOf(a.id) - LINK.indexOf(b.id));
   else list = list.slice().sort((a, b) => {
+    const STACK_SORT = ['glsl', 'three', 'matter', 'rough', 'lottie', 'canvas2d', 'svg', 'dom'];
+    const srank = id => {
+      const st = TECH[id] && TECH[id].stack;
+      const i = STACK_SORT.indexOf(st);
+      return i < 0 ? 99 : i;
+    };
+    const sa = srank(a.id) < 0 ? 99 : srank(a.id), sb = srank(b.id) < 0 ? 99 : srank(b.id);
+    if (sa !== sb) return sa - sb;
     const ka = MJORD[(MJ[a.id] || [])[0]] ?? 99, kb = MJORD[(MJ[b.id] || [])[0]] ?? 99;
     return ka - kb || (MJ[a.id] || []).length - (MJ[b.id] || []).length || a.name.localeCompare(b.name, 'zh');
   });
@@ -613,7 +625,7 @@ function render() {
       <div class="card-body">
         <div class="card-name">${c.name}</div>
         <div class="card-sum">${c.summary || ''}</div>
-        ${TECH[c.id] ? `<div class="techline" title="${escHtml(TECH[c.id].detail || '')}">${escHtml(TECH[c.id].line || '')}</div>` : ''}
+        ${TECH[c.id] ? `<div class="techline" data-stack="${TECH[c.id].stack}" title="${escHtml(TECH[c.id].detail || '')}｜点一下只看这个技术栈"><b>${escHtml(TECH[c.id].stackZh)}</b>${(TECH[c.id].methods || []).slice(0,2).map(m => ' · ' + escHtml(TECH_ZH[m] || m)).join('')}</div>` : ''}
       </div>`;
     // 缩略图：先出静态 webp；滚进视口就挂 480p 小预览自动播放（25KB/条），离开暂停
     const thumbEl = el.querySelector('.thumb');
@@ -627,7 +639,11 @@ function render() {
       ev.dataTransfer.effectAllowed = 'copy';
     });
     el.querySelector('.fav').onclick = (ev) => { ev.stopPropagation(); toggleFav(c.id); };
-    el.onclick = () => open(c);
+    el.querySelector('.techline') && el.querySelector('.techline').addEventListener('click', (ev) => {
+    ev.stopPropagation();
+    TSTK = TECH[c.id].stack; renderChips(); render();
+  });
+  el.onclick = () => open(c);
     grid.appendChild(el);
   });
 }
@@ -681,7 +697,11 @@ function open(c, clipIdx) {
   const v = $('#dVideo'); v.src = `media/${c.id}.mp4`; v.play().catch(()=>{});
   $('#dSummary').textContent = c.summary || '';
   const tk = TECH[c.id];
-  if (tk) { $('#dTechSec').style.display = ''; $('#dTech').textContent = tk.detail + '。'; }
+  if (tk) {
+    $('#dTechSec').style.display = '';
+    $('#dTech').innerHTML = `<b>${escHtml(tk.stackZh)}</b> · ` + escHtml(tk.base || '') + '。' +
+      (tk.facts || []).map(f => ` <span class="tf">${escHtml(f)}</span>`).join('');
+  }
   else { $('#dTechSec').style.display = 'none'; }
   $('#dRecipe').textContent = c.recipe || '（这张卡的配方没抽到，直接看源码）';
   const code = $('#dCode'); code.href = c.code || '#'; code.style.display = c.code ? '' : 'none';
@@ -1481,6 +1501,7 @@ $('#iCopy').onclick = async () => {
   fetch('tech-stack.json').then(r => r.ok ? r.json() : null).then(ts => {
     if (!ts) return;
     TECH = ts.cards || {}; TSTACKS = ts.stacks || [];
+    TECH_ZH = {}; (ts.methods || []).forEach(m => TECH_ZH[m.key] = m.zh);
     try { renderChips(); render(); } catch (e) { console.warn('技术栈重画失败', e); }
   }).catch(() => {});
   // 深链进来时如果抽屉已开，补一次技术栈
