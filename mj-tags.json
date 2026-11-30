@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 20
+   "count": 22
   },
   {
    "key": "impact",
@@ -34,7 +34,7 @@
   {
    "key": "ink",
    "zh": "水墨笔意",
-   "count": 16
+   "count": 18
   },
   {
    "key": "hand-drawn",
@@ -49,7 +49,7 @@
   {
    "key": "halftone",
    "zh": "网点丝印",
-   "count": 14
+   "count": 15
   },
   {
    "key": "pixel",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 47
+   "count": 49
   },
   {
    "key": "procedural",
@@ -257,6 +257,9 @@
   ],
   "brace-expand": [
    "kinetic-type"
+  ],
+  "canvas-riso-overprint": [
+   "halftone"
   ],
   "countdown-arc-scatter": [
    "kinetic-type"
@@ -1068,6 +1071,9 @@
    "grain",
    "procedural"
   ],
+  "iso-parts-assemble": [
+   "cinematic"
+  ],
   "la-canal": [
    "ink"
   ],
@@ -1091,6 +1097,9 @@
   ],
   "mat-glass-dispersion": [
    "shader"
+  ],
+  "math-construction": [
+   "cinematic"
   ],
   "physics-sand-drop": [
    "physics"
@@ -1601,6 +1610,12 @@
   "brand-frame-snap": [
    "spotlight"
   ],
+  "canvas-brush-ink": [
+   "spotlight"
+  ],
+  "canvas-paper-grain": [
+   "ink"
+  ],
   "fx-camera-motion-blur": [
    "spotlight"
   ],
@@ -1611,6 +1626,12 @@
    "spotlight"
   ],
   "fx-starburst-flare": [
+   "spotlight"
+  ],
+  "glsl-ink-bleed": [
+   "ink"
+  ],
+  "glsl-paper-fiber": [
    "spotlight"
   ],
   "hit-counter": [
