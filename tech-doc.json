@@ -1,0 +1,394 @@
+{
+ "updated": "2026-11-30",
+ "stacks": [
+  {
+   "key": "three",
+   "zh": "Three.js",
+   "count": 21,
+   "good": [
+    "真三维空间、相机与透视",
+    "金属 / 玻璃 / 透射这类材质",
+    "光照与阴影、后处理链（辉光、景深、AO）",
+    "上千个实例或粒子的批量绘制"
+   ],
+   "bad": [
+    "大段中文排版（字要摆进 DOM 更省事）",
+    "需要像素级精确的 2D 图形",
+    "单帧就要完整画面的「图形设计」类需求"
+   ],
+   "code": "// Remotion 里跑 three.js：每帧按下标显式渲染，不用 rAF\nconst ref = useRef<HTMLCanvasElement>(null);\nuseLayoutEffect(() => {\n  const renderer = new THREE.WebGLRenderer({ canvas: ref.current!, antialias: true });\n  renderer.setPixelRatio(1);\n  renderer.setSize(width, height, false);\n  const scene = new THREE.Scene();\n  const camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);\n  camera.position.set(0, 0.6, 5);\n  scene.add(new THREE.Mesh(new THREE.TorusKnotGeometry(1, 0.32, 200, 24),\n    new THREE.MeshStandardMaterial({ metalness: 1, roughness: 0.12 })));\n  scene.add(new THREE.HemisphereLight(0xbcd4f2, 0x2a2a30, 1.6));\n  return () => renderer.dispose();\n}, []);\nuseLayoutEffect(() => {\n  const t = frame / Math.max(1, durationInFrames - 1);\n  mesh.rotation.y = t * Math.PI * 2;\n  renderer.render(scene, camera);   // ← 关键：显式渲染\n}, [frame]);",
+   "reps": [
+    {
+     "id": "three-dof-bokeh",
+     "name": "景深推焦 · 前景实背景虚",
+     "secs": 5.0,
+     "stack": "Three.js",
+     "facts": [
+      "后处理链 RenderPass + BokehPass + OutputPass",
+      "金属度 0.9"
+     ],
+     "methods": [
+      "dof"
+     ]
+    },
+    {
+     "id": "three-film-grain",
+     "name": "胶片颗粒 · 吊灯夜谈",
+     "secs": 5.0,
+     "stack": "Three.js",
+     "facts": [
+      "后处理链 RenderPass + FilmPass + OutputPass",
+      "金属度 0.1"
+     ],
+     "methods": [
+      "film"
+     ]
+    },
+    {
+     "id": "three-bloom-rings",
+     "name": "同心光环 · 辉光叠加",
+     "secs": 5.0,
+     "stack": "Three.js",
+     "facts": [
+      "后处理链 RenderPass + UnrealBloomPass + OutputPass",
+      "粗糙度 0.4"
+     ],
+     "methods": [
+      "bloom"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "glsl",
+   "zh": "自写 GLSL",
+   "count": 7,
+   "good": [
+    "液体、烟雾、玻璃、金属这类连续介质",
+    "光线步进做的隐式几何（球、融合、扭结）",
+    "程序化纹理与材质，不依赖任何贴图",
+    "单帧即完整画面、体积极小（几十 KB 源片）"
+   ],
+   "bad": [
+    "文字排版（汉字要自己画字形，几乎不可行）",
+    "精确的 UI 与图表",
+    "复杂场景组织（多物体交互交给 three.js 更合适）"
+   ],
+   "code": "const frag = `\n  uniform float uTime; uniform vec2 uRes;\n  varying vec2 vUv;\n  float map(vec3 p){ return length(p) - (1.0 + 0.03 * sin(uTime * 2.0 + p.y * 3.0)); }\n  void main(){\n    vec2 uv = (vUv - 0.5) * vec2(uRes.x / uRes.y, 1.0);\n    vec3 ro = vec3(0, 0.2, 4.2), rd = normalize(vec3(uv, -1.6));\n    float d = 0.0;\n    for (int i = 0; i < 96; i++) d += map(ro + rd * d);   // 光线步进\n    float edge = smoothstep(0.02, 0.0, d);\n    gl_FragColor = vec4(vec3(0.62, 0.74, 0.9) * edge, 1.0);\n  }`;",
+   "reps": [
+    {
+     "id": "mat-chrome-orb",
+     "name": "镜面球 · 影棚灯箱",
+     "secs": 5.0,
+     "stack": "自写 GLSL",
+     "facts": [
+      "光线步进 110 步"
+     ],
+     "methods": []
+    },
+    {
+     "id": "mat-glass-dispersion",
+     "name": "玻璃球 · 色散边",
+     "secs": 5.0,
+     "stack": "自写 GLSL",
+     "facts": [
+      "光线步进 96 步"
+     ],
+     "methods": []
+    },
+    {
+     "id": "rm-rush-type",
+     "name": "疾速报词 · 一秒一词",
+     "secs": 3.5,
+     "stack": "自写 GLSL",
+     "facts": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "key": "matter",
+   "zh": "Matter.js 物理",
+   "count": 3,
+   "good": [
+    "连锁反应：多米诺、牛顿摆、堆叠倒塌",
+    "颗粒流、沙堆、布料这类「不精确才像」的运动",
+    "一次写好、任意单帧可复现的确定性物理"
+   ],
+   "bad": [
+    "需要精确落点的运动（物理不受你指挥）",
+    "大量刚体（>500 会掉帧）",
+    "文字与排版"
+   ],
+   "code": "// 从第 0 帧重放：任意单帧都能独立渲染，不依赖真实时钟\nconst engine = useMemo(() => Matter.Engine.create({ gravity: { y: 1 } }), []);\nuseLayoutEffect(() => {\n  for (let f = 0; f <= frame; f++) Matter.Engine.update(engine, 1000 / 30);\n}, [frame]);   // 150 帧 ≈ 150 次步进，代价可接受",
+   "reps": [
+    {
+     "id": "physics-sand-drop",
+     "name": "物理沙落 · 三堆分流",
+     "secs": 5.0,
+     "stack": "Matter.js 物理",
+     "facts": [],
+     "methods": []
+    },
+    {
+     "id": "physics-newton-cradle",
+     "name": "牛顿摆 · 能量传递",
+     "secs": 5.0,
+     "stack": "Matter.js 物理",
+     "facts": [],
+     "methods": []
+    },
+    {
+     "id": "physics-block-collapse",
+     "name": "积木塔 · 一击塌落",
+     "secs": 5.0,
+     "stack": "Matter.js 物理",
+     "facts": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "key": "rough",
+   "zh": "Rough.js",
+   "count": 2,
+   "good": [
+    "手绘涂写、批注圈画、箭头",
+    "纸感、印章、蜡笔质感",
+    "「不完美」本身就是表达的场景"
+   ],
+   "bad": [
+    "精确对齐的排版",
+    "需要清晰可读的小字（抖动会糊）",
+    "大面积填充的计算量"
+   ],
+   "code": "const rc = rough.canvas(canvas);\n// seed 固定：每帧重画都是同一条手绘线，否则会抖成噪点\nrc.circle(480, 300, 220, { seed: 7, roughness: 1.6, bowing: 1.2, stroke: '#c0392b' });\nrc.line(200, 300, 760, 300, { seed: 11, roughness: 2.2, strokeWidth: 3 });",
+   "reps": [
+    {
+     "id": "rough-marker-doodle",
+     "name": "马克笔涂鸦 · 三道高亮",
+     "secs": 5.0,
+     "stack": "Rough.js 手绘",
+     "facts": [],
+     "methods": []
+    },
+    {
+     "id": "rough-pencil-sketch",
+     "name": "铅笔素描 · 一杯咖啡",
+     "secs": 5.0,
+     "stack": "Rough.js 手绘",
+     "facts": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "key": "lottie",
+   "zh": "Lottie 时间轴",
+   "count": 3,
+   "good": [
+    "把设计稿动效原样搬进代码（JSON 即动画）",
+    "路径变形、Trim Path 描边生长",
+    "只需要「播到第几帧」的确定性回放"
+   ],
+   "bad": [
+    "程序化 / 物理 / 三维",
+    "需要在运行时按数据变化的内容",
+    "超大动画体积（JSON 会膨胀）"
+   ],
+   "code": "const box = useRef<HTMLDivElement>(null);\nconst anim = useRef<any>(null);\nuseLayoutEffect(() => {\n  anim.current = lottie.loadAnimation({\n    container: box.current!, renderer: 'svg', loop: false, autoplay: false, animationData: DATA,\n  });\n  return () => anim.current?.destroy();\n}, []);\nuseLayoutEffect(() => {\n  anim.current?.goToAndStop(frame, true);   // ← 关键：按帧跳，不自动播\n}, [frame]);",
+   "reps": [
+    {
+     "id": "lottie-path-draw",
+     "name": "Lottie · 描边生长",
+     "secs": 5.0,
+     "stack": "Lottie 时间轴",
+     "facts": [],
+     "methods": []
+    },
+    {
+     "id": "lottie-badge-morph",
+     "name": "Lottie · 形状变形",
+     "secs": 5.0,
+     "stack": "Lottie 时间轴",
+     "facts": [],
+     "methods": []
+    },
+    {
+     "id": "lottie-shape-burst",
+     "name": "Lottie · 形状散开",
+     "secs": 5.0,
+     "stack": "Lottie 时间轴",
+     "facts": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "key": "canvas2d",
+   "zh": "Canvas 2D",
+   "count": 45,
+   "good": [
+    "逐帧绘制：点阵、地图、曲线、粒子",
+    "像素化 / 抖色 / 网点这类需要操控单个像素的效果",
+    "文字宽度可实测、布局可精确控制"
+   ],
+   "bad": [
+    "真三维",
+    "高分辨率大面积的逐像素运算（会慢）",
+    "组件化的复杂 UI"
+   ],
+   "code": "useLayoutEffect(() => {\n  const ctx = canvas.getContext('2d')!;\n  ctx.clearRect(0, 0, w, h);               // 每帧清屏重画\n  for (let i = 0; i < 240; i++) {\n    const x = seeded(i, 1) * w;            // 固定种子，不用 Math.random()\n    const y = h * 0.5 + Math.sin(i * 0.3 + frame * 0.08) * h * 0.2;\n    ctx.fillRect(x, y, 4, 4);\n  }\n}, [frame]);",
+   "reps": [
+    {
+     "id": "rm2-hook-uncurl",
+     "name": "钩锁展开",
+     "secs": 5.0,
+     "stack": "Canvas 2D",
+     "facts": [
+      "光线步进 120 步"
+     ],
+     "methods": [
+      "spring",
+      "stagger"
+     ]
+    },
+    {
+     "id": "neon-triple-marquee",
+     "name": "三行对向霓虹跑马灯回顾",
+     "secs": 5.0,
+     "stack": "Canvas 2D",
+     "facts": [
+      "286 个点/粒子"
+     ],
+     "methods": [
+      "spring",
+      "stagger"
+     ]
+    },
+    {
+     "id": "rm2-phrase-list-bridge",
+     "name": "短语让位 · 面板架桥",
+     "secs": 5.0,
+     "stack": "Canvas 2D",
+     "facts": [],
+     "methods": [
+      "trim",
+      "spring",
+      "stagger"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "svg",
+   "zh": "SVG + CSS 排版",
+   "count": 361,
+   "good": [
+    "大段中文排版与字卡（换行、字距、描边都可控）",
+    "图标、矢量图形、界面模拟",
+    "大量元素同时动：错峰、弹簧、遮罩"
+   ],
+   "bad": [
+    "逐像素效果（网点、颗粒、噪波）",
+    "真三维与真实材质",
+    "上千个元素的极端性能场景"
+   ],
+   "code": "<div style={{ fontFamily: '\"PingFang SC\", sans-serif' }}>\n  <h1 style={{ opacity: ease(frame, [0, 18], [0, 1]),\n               transform: `translateY(${ease(frame, [0, 22], [28, 0])}px)`,\n               fontSize: 116, letterSpacing: '-0.02em' }}>把话说大</h1>\n  <svg viewBox=\"0 0 1200 24\"><path d=\"M0 12 H1200\"\n    stroke=\"#e6c169\" strokeWidth={3}\n    strokeDasharray={1200} strokeDashoffset={1200 * (1 - ease(frame, [12, 40], [0, 1]))} /></svg>\n</div>",
+   "reps": [
+    {
+     "id": "panel-to-canvas",
+     "name": "行倒卡 · 表格行飞成画布卡",
+     "secs": 5.0,
+     "stack": "SVG + CSS 排版",
+     "facts": [
+      "光线步进 116 步"
+     ],
+     "methods": [
+      "trim",
+      "spring",
+      "stagger"
+     ]
+    },
+    {
+     "id": "word-relay-geometry",
+     "name": "三个利益词各带一套专属几何接力",
+     "secs": 6.0,
+     "stack": "SVG + CSS 排版",
+     "facts": [
+      "218×218 = 47524 个单元"
+     ],
+     "methods": [
+      "trim",
+      "spring",
+      "stagger"
+     ]
+    },
+    {
+     "id": "rm-trim-burst",
+     "name": "细芒迸出 · 短促",
+     "secs": 1.4,
+     "stack": "SVG + CSS 排版",
+     "facts": [
+      "光线步进 45 步",
+      "2000 个点/粒子"
+     ],
+     "methods": [
+      "stagger"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dom",
+   "zh": "React 排版",
+   "count": 119,
+   "good": [
+    "组件化排版与微交互（按钮、卡片、列表）",
+    "需要按数据变化的文案与结构",
+    "和设计系统对齐的界面演示"
+   ],
+   "bad": [
+    "逐像素 / 逐帧自由绘制",
+    "三维与材质",
+    "大量 DOM 节点的连续重排"
+   ],
+   "code": "const p = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });\n<div style={{ display: 'grid', gap: 12,\n             transform: `translateY(${(1 - p) * 32}px)`, opacity: p }}>\n  {items.map((it, i) => <Row key={i} item={it}\n    style={{ transition: 'none', opacity: clamp01(p - i * 0.12) }} />)}\n</div>",
+   "reps": [
+    {
+     "id": "type-karaoke-highlight",
+     "name": "逐词跟唱 · 跟着念",
+     "secs": 3.7,
+     "stack": "React 排版",
+     "facts": [
+      "光线步进 11 步"
+     ],
+     "methods": [
+      "spring"
+     ]
+    },
+    {
+     "id": "rm-fog-rise",
+     "name": "雾中升起 · 巨字浮现",
+     "secs": 3.0,
+     "stack": "React 排版",
+     "facts": [],
+     "methods": [
+      "spring",
+      "stagger"
+     ]
+    },
+    {
+     "id": "vb-kanban",
+     "name": "复古看板 · 卡片挪列",
+     "secs": 4.4,
+     "stack": "React 排版",
+     "facts": [],
+     "methods": [
+      "spring"
+     ]
+    }
+   ]
+  }
+ ]
+}

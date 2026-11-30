@@ -229,6 +229,25 @@
   .icard .ibadge{position:absolute;left:8px;top:8px;z-index:2;background:rgba(10,10,14,.78);border:1px solid rgba(255,255,255,.14);color:#cfcbd8;border-radius:5px;padding:1px 6px;font-size:10.5px;letter-spacing:.02em}
 .mjbadge{position:absolute;left:8px;bottom:8px;font-size:11px;line-height:1;padding:4px 7px;border-radius:6px;color:#0d0d0f;background:rgba(226,193,169,.92);font-weight:600;letter-spacing:.02em;pointer-events:none}
 .mjrow .chip{opacity:.92}
+  /* 技术栈说明书 */
+  #grid.docmode{display:block;max-width:1180px}
+  .dcard{border:1px solid #26262e;border-radius:14px;background:#16161a;padding:20px 22px;margin:0 0 18px}
+  .dhead{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+  .dhead h2{margin:0;font-size:19px;color:#ececf2;font-weight:600}
+  .dcount{color:#8f8fa4;font-size:12.5px}
+  .dcols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .dcol h3{margin:0 0 7px;font-size:12px;letter-spacing:.1em;color:#8f8fa4;font-weight:600}
+  .dcol ul{margin:0;padding-left:17px;line-height:1.8;font-size:13.5px;color:#c9c9d6}
+  .dgood h3{color:#7fd1a6}.dbad h3{color:#e08b7a}
+  .dreps{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+  .drep{width:158px;border:1px solid #26262e;border-radius:10px;overflow:hidden;cursor:pointer;background:#111114}
+  .drep:hover{border-color:#e6c169}
+  .drep img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#0d0d10}
+  .drep span{display:block;padding:6px 8px;font-size:11.5px;color:#c9c9d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dcode{margin-top:15px;position:relative}
+  .dcode pre{margin:0;padding:14px 16px;background:#0d0d10;border:1px solid #22222a;border-radius:10px;overflow:auto;font:12px/1.7 ui-monospace,Menlo,monospace;color:#b9c7d6}
+  .dcopy{position:absolute;right:10px;top:10px;font-size:11.5px}
+  @media (max-width:720px){ .dcols{grid-template-columns:1fr} }
 </style>
 
 <meta name="description" content="561 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
@@ -264,6 +283,7 @@
       <button class="tab on" data-mode="cases">形式卡 <b id="nCases">0</b></button>
       <button class="tab" data-mode="insp">灵感参考 <b id="nInsp">0</b></button>
       <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
+      <button class="tab" data-mode="tech">技术栈 <b id="nStacks">0</b></button>
     </div>
     <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
     <button class="filterToggle" id="pvToggle" title="列表里的卡片是否自动播放小预览">动效 开</button>
@@ -432,6 +452,7 @@ const CAT_ZH = {opening:'开场与收尾',typography:'文字与字卡',ui:'界�
 let ALL = [], CAT = 'all', SRC = 'all', Q = '', CUR = null, DUPES = {}, CARDTH = {};
 let TECH = {}, TSTACKS = [], TSTK = 'all', TECH_ZH = {};   // 技术栈：TECH[id]={stack,stackZh,methods,line,detail}
 let MJ = {}, MJTAGS = [], MJORD = {}, MJTOP = 'all';
+let DOC = { stacks: [] };
 let IO = null;
 let INSP = [], MODE = 'cases', ICUR = null, POSTERS = {}, ITAG = 'all';
 const SRC_ZH = {all:'全部来源','shotcraft':'代码生成·精选','remotion-official':'官方效果包','penny-inspired':'灵感实现','remocn':'Remocn 开源库', 'fy-code-animation':'fy 代码样例','vibeknow-theme':'VibeKnow 画风','vibeknow-image':'VibeKnow 图解','lineart-animation':'墨线动画','three-js':'三维 3D', 'lottie':'矢量时间轴','matter-js':'物理仿真','rough':'手绘粗糙','glsl':'着色器材质'};
@@ -606,6 +627,7 @@ function render() {
   // 重绘前先摘掉旧的观察与播放，避免旧卡片还在后台播
   document.querySelectorAll('#grid .card').forEach(el => { if (el._pv) { PV.unobserve(el); if (el._pv.video) el._pv.video.pause(); } });
   PV_VISIBLE.clear();
+  grid.classList.remove('docmode');
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
   renderXSearch();
@@ -1253,6 +1275,7 @@ function renderInspChips() {
 function renderInsp() {
   const list = INSP.filter(x => (ITAG === 'all' || (x.tags || []).includes(ITAG)) &&
     (!Q || (x.title + x.alt + x.model + x.prompt + (x.tags || []).join(' ')).toLowerCase().includes(Q.toLowerCase())));
+  grid.classList.remove('docmode');
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
   renderXSearch();
@@ -1350,10 +1373,49 @@ function hopHtml(t) {
   return `<div class="thop"><span>这些卡也适合：</span>${btns}</div>`;
 }
 
+function renderTechDoc() {
+  const grid = $('#grid');
+  grid.classList.remove('docmode');
+  grid.innerHTML = '';
+  grid.classList.add('docmode');
+  grid.style.display = '';
+  if (!$('#grid').classList.contains('docmode')) return;
+  DOC.stacks.forEach(st => {
+    const el = document.createElement('div');
+    el.className = 'dcard';
+    const reps = (st.reps || []).map(r => `
+      <div class="drep" data-goto="${r.id}" title="打开这张卡">
+        <img loading="lazy" src="thumbs/${r.id}.webp" alt="${escHtml(r.name)}">
+        <span>${escHtml(r.name)}</span>
+      </div>`).join('');
+    el.innerHTML = `
+      <div class="dhead"><h2>${escHtml(st.zh)}</h2><span class="dcount">${st.count} 张</span></div>
+      <div class="dcols">
+        <div class="dcol dgood"><h3>擅长</h3><ul>${st.good.map(x => `<li>${escHtml(x)}</li>`).join('')}</ul></div>
+        <div class="dcol dbad"><h3>不擅长</h3><ul>${st.bad.map(x => `<li>${escHtml(x)}</li>`).join('')}</ul></div>
+      </div>
+      <div class="dreps">${reps}</div>
+      <div class="dcode"><button class="ghost dcopy" data-code="${escHtml(st.zh)}">复制骨架</button>
+        <pre>${escHtml(st.code)}</pre></div>`;
+    el.querySelectorAll('[data-goto]').forEach(n => n.onclick = () => {
+      const c = ALL.find(x => x.id === n.dataset.goto);
+      if (c) { setMode('cases'); open(c); }
+    });
+    el.querySelector('.dcopy').onclick = ev => {
+      navigator.clipboard.writeText(st.code).then(() => {
+        ev.target.textContent = '已复制';
+        setTimeout(() => ev.target.textContent = '复制骨架', 1400);
+      });
+    };
+    grid.appendChild(el);
+  });
+}
+
 function renderThemes() {
   const kw = Q.toLowerCase();
   const list = TH.filter(t => (TMODE === 'all' || t.mode === TMODE) &&
     (!kw || (t.name + ' ' + (t.desc || '') + ' ' + (t.tags || []).join(' ') + ' ' + (t.variants || []).map(v => v.name).join(' ') + ' ' + t.id).toLowerCase().includes(kw)));
+  grid.classList.remove('docmode');
   grid.innerHTML = '';
   $('#empty').style.display = list.length ? 'none' : 'block';
   renderXSearch();
@@ -1460,9 +1522,16 @@ function setMode(m) {
   MODE = m; Q = ''; $('#q').value = '';
   $('#quests').style.display = m === 'cases' ? '' : 'none';
   document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
-  document.querySelector('.chips').style.display = '';
+  document.querySelector('.chips').style.display = m === 'tech' ? 'none' : '';
+  $('#linkBar').style.display = 'none';
+  const _xs = $('#xsearch'); if (_xs) _xs.style.display = 'none';
   $('#q').placeholder = m === 'cases' ? '搜索：形式名 / 一句话 / 用途…' : '搜索：标题 / 提示词 / 作者…';
   if (m === 'cases') { $('#sub').textContent = `形式卡：一段 3–5 秒的代码动画 + 可替换文案，共 ${ALL.length} 张。一张卡就是一个动作，复制提示词就能用；想定整片调子去「整片画风」，想看别人怎么组织去「灵感参考」。`; renderChips(); render(); }
+  else if (m === 'tech') {
+    $('#sub').textContent = `技术栈说明书：这个库用 8 种技术栈做出 561 条动作。每一种写清「擅长 / 不擅长 / 代表卡 / 最小可跑骨架」——先选栈，再挑动作，最后把骨架和提示词一起拿走。`;
+    grid.classList.add('docmode');
+    renderTechDoc();
+  }
   else if (m === 'themes') {
     $('#sub').textContent = `整片画风：从 VibeKnow 官方目录拉到的 ${TH.length} 条整片视觉基调。它不是内容，是筛选器 —— 点「看同调的形式卡」就能拿到这个调子下的具体做法；canvas 那几条是逐条写死的美术指导，最适合照着重写。`;
     renderThemeChips(); renderThemes();
@@ -1489,7 +1558,7 @@ $('#iCopy').onclick = async () => {
   ALL = await r.json();
   try { POSTERS = await (await fetch('posters.json')).json(); } catch {}
   $('#nCases').textContent = ALL.length;
-  $('#q').oninput = e => { Q = e.target.value.trim(); MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp()); };
+  $('#q').oninput = e => { Q = e.target.value.trim(); if (MODE === 'tech') return; MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp()); };
   renderChips(); render();
   setMode('cases');
   // 风格标签与下面的串行请求并行加载；一拿到就重画筛选行，不等其它请求
@@ -1503,6 +1572,11 @@ $('#iCopy').onclick = async () => {
     TECH = ts.cards || {}; TSTACKS = ts.stacks || [];
     TECH_ZH = {}; (ts.methods || []).forEach(m => TECH_ZH[m.key] = m.zh);
     try { renderChips(); render(); } catch (e) { console.warn('技术栈重画失败', e); }
+  }).catch(() => {});
+  fetch('tech-doc.json').then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    DOC = d; $('#nStacks').textContent = (d.stacks || []).length;
+    if (MODE === 'tech') renderTechDoc();
   }).catch(() => {});
   // 深链进来时如果抽屉已开，补一次技术栈
 
