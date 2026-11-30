@@ -90,6 +90,7 @@
   .drawer-body{overflow:auto;padding:18px 22px 40px}
   .preview{width:100%;border-radius:10px;background:#000;display:block;aspect-ratio:16/9;max-height:52vh;object-fit:contain}
   .sec{margin-top:20px}
+  .slotph{color:#e6c169;font-weight:600}
   .pblock{background:#141419;border:1px solid #242430;border-radius:9px;padding:9px 11px;margin-top:8px}
   .phead{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#8a8a96;
     text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
@@ -317,8 +318,8 @@
     <div class="sec" id="dStartSec">
       <h3>从这里开始</h3>
       <ol class="steps">
-        <li><b>复制提示词</b>：下面两段都能直接用——"给文生视频"丢给 Sora/可灵这类模型，"给代码复刻"丢给 Claude Code / Cursor 让它写 Remotion 代码。</li>
-        <li><b>换掉槽位里的字</b>：品牌名、标题、副标都换成你的；词数尽量保持原样，字多了会挤。</li>
+        <li><b>① 效果提示词</b>：固定的那一段，描述这条效果怎么做出来、什么规格。丢给 Sora / 可灵这类文生视频模型，或者丢给 Claude Code / Cursor 让它照着重写成 Remotion 代码，都不用改。</li>
+        <li><b>② 提示词模板</b>：带【】的那一段，【】里就是你要换的地方（主标题、副标题、品牌、画风）。填完再发出去；词数尽量和原卡一致，字多了会挤。</li>
         <li><b>要成片就连着用</b>：相邻镜头挑同一画风的卡（页签"整片画风"→"看同调的形式卡"），时长按配方里的节奏对齐。</li>
       </ol>
     </div>
@@ -342,14 +343,14 @@
       </div>
     </div>
     <div class="sec" id="dPromptSec">
-      <h3>提示词 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（两版：直接喂给文生视频，或交给模型照着重写这张卡）</span></h3>
+      <h3>提示词 <span style="color:#5c5c68;text-transform:none;letter-spacing:0">（两段：① 固定的效果描述　② 带【】的模板，只改【】里的）</span></h3>
       <div class="pblock">
-        <div class="phead"><span>① 给文生视频</span><button class="ghost" data-pcopy="visual" style="padding:2px 8px;font-size:11px">复制</button></div>
-        <p class="ptext" id="dPromptVisual"></p>
+        <div class="phead"><span>① 效果提示词 · 固定（做这条效果，照抄不改）</span><button class="ghost" data-pcopy="effect" style="padding:2px 8px;font-size:11px">复制</button></div>
+        <p class="ptext" id="dPromptEffect"></p>
       </div>
       <div class="pblock">
-        <div class="phead"><span>② 给代码复刻</span><button class="ghost" data-pcopy="code" style="padding:2px 8px;font-size:11px">复制</button></div>
-        <p class="ptext mono" id="dPromptCode"></p>
+        <div class="phead"><span>② 提示词模板 · 可改（【】里的换成你自己的）</span><button class="ghost" data-pcopy="template" style="padding:2px 8px;font-size:11px">复制</button></div>
+        <p class="ptext" id="dPromptTpl"></p>
       </div>
     </div>
     <div class="sec" id="dNoteSec" style="display:none">
@@ -539,6 +540,8 @@ function render() {
   });
 }
 
+function escHtml(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]))}
+
 function open(c, clipIdx) {
   CUR = c;
   if (clipIdx == null) setHash(c.id);
@@ -569,8 +572,11 @@ function open(c, clipIdx) {
   const code = $('#dCode'); code.href = c.code || '#'; code.style.display = c.code ? '' : 'none';
   $('#dCopyHint').textContent = '';
   const pr = c.prompt || {};
-  $('#dPromptVisual').textContent = pr.visual || '（这张卡还没写提示词）';
-  $('#dPromptCode').textContent = pr.code || '';
+  $('#dPromptEffect').textContent = pr.effect || '（这张卡还没写提示词）';
+  const tpl = pr.template || '';
+  $('#dPromptTpl').innerHTML = tpl
+    ? escHtml(tpl).replace(/【([^】]+)】/g, '<b class="slotph">【$1】</b>')
+    : '';
   $('#dUse').textContent = c.use || '（未标注）';
   const dupSec = $('#dDupSec'), dupBox = $('#dDupes');
   const du = DUPES[c.id];
@@ -718,7 +724,7 @@ document.addEventListener('click', async e => {
   const txt = (CUR && CUR.prompt && CUR.prompt[kind]) || '';
   if (!txt) return;
   const done = () => {
-    $('#dCopyHint').textContent = kind === 'visual' ? '视觉提示词已复制' : '代码提示词已复制';
+    $('#dCopyHint').textContent = kind === 'effect' ? '效果提示词已复制' : '提示词模板已复制（【】里记得改）';
     b.textContent = '已复制';
     setTimeout(() => { b.textContent = '复制'; }, 1400);
   };
