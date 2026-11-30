@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 81
+   "count": 84
   },
   {
    "key": "shader",
@@ -1209,6 +1209,9 @@
   "three-lathe-vase": [
    "3d-render"
   ],
+  "three-lattice-dome": [
+   "3d-render"
+  ],
   "three-lattice-tower": [
    "3d-render"
   ],
@@ -1294,6 +1297,12 @@
   ],
   "three-track-chain": [
    "shader",
+   "3d-render"
+  ],
+  "three-truss-bridge": [
+   "3d-render"
+  ],
+  "three-vector-flow": [
    "3d-render"
   ],
   "three-vertex-morph": [

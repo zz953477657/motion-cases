@@ -678,5 +678,8 @@
  "three-terrain-forest": 3.0,
  "mat-lava-flow": 3.0,
  "three-wave-surface": 2.6,
- "three-curtain-wall": 3.2
+ "three-curtain-wall": 3.2,
+ "three-vector-flow": 3.0,
+ "three-truss-bridge": 4.2,
+ "three-lattice-dome": 3.6
 }
