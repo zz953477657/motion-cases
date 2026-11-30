@@ -681,5 +681,8 @@
  "three-curtain-wall": 3.2,
  "three-vector-flow": 3.0,
  "three-truss-bridge": 4.2,
- "three-lattice-dome": 3.6
+ "three-lattice-dome": 3.6,
+ "three-shadow-cast": 2.8,
+ "three-iso-contour": 3.4,
+ "three-twist-tower": 3.4
 }
