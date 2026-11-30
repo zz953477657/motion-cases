@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 52
+   "count": 55
   },
   {
    "key": "shader",
@@ -1152,6 +1152,9 @@
   "rough-pencil-sketch": [
    "hand-drawn"
   ],
+  "three-csg-carve": [
+   "3d-render"
+  ],
   "three-day-cycle": [
    "3d-render"
   ],
@@ -1209,7 +1212,13 @@
   "three-supershape": [
    "3d-render"
   ],
+  "three-terrain-erosion": [
+   "3d-render"
+  ],
   "three-vertex-morph": [
+   "3d-render"
+  ],
+  "three-voronoi-fracture": [
    "3d-render"
   ],
   "three-water-ripple": [

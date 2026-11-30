@@ -648,5 +648,8 @@
  "three-helix-scaffold": 1.6,
  "three-fracture-cube": 3.0,
  "three-lattice-tower": 2.3,
- "three-supershape": 2.7
+ "three-supershape": 2.7,
+ "three-csg-carve": 1.9,
+ "three-voronoi-fracture": 2.9,
+ "three-terrain-erosion": 2.4
 }
