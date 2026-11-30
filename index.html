@@ -49,7 +49,8 @@
   .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .16s,border-color .16s}
   .card:hover{transform:translateY(-2px);border-color:#3a3a46}
   .thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
-  .thumb video{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb video,.thumb img.tp{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb video.gridvid{position:absolute;inset:0}
   .badge{position:absolute;right:8px;bottom:8px;background:rgba(6,6,9,.86);color:#ddd;font-size:11px;padding:2px 7px;border-radius:5px;letter-spacing:.03em}
   .card-body{padding:11px 13px 13px}
   .card-name{font-size:14px;font-weight:600;margin-bottom:4px}
@@ -480,19 +481,6 @@ function renderChips() {
 }
 
 function render() {
-  if (IO) { IO.disconnect(); IO = null; }
-  IO = new IntersectionObserver(ents => {
-    ents.forEach(e => {
-      if (!e.isIntersecting) return;
-      const v = e.target;
-      if (v.dataset.ready) return;
-      v.dataset.ready = '1';
-      const at = () => { const t = POSTERS[v.dataset.id]; return (t != null) ? t : (v.duration ? v.duration * 0.75 : 0); };
-      v.preload = 'auto';
-      v.addEventListener('loadeddata', () => { try { v.currentTime = at(); } catch (_) {} }, { once: true });
-      v.load();
-    });
-  }, { rootMargin: '240px' });
   let list = ALL.filter(c => (CAT === 'all' || c.category === CAT) &&
     (SRC === 'all' || (c.source || 'shotcraft') === SRC) &&
     (!LINK || LINK.includes(c.id)) &&
@@ -514,7 +502,7 @@ function render() {
     if (LINK && LINK_WHY[c.id]) el.title = '推荐理由：' + LINK_WHY[c.id];
     el.innerHTML = `
       <div class="thumb">
-        <video src="media/${c.id}.mp4" data-id="${c.id}" muted loop playsinline preload="none"></video>
+        <img class="tp" src="thumbs/${c.id}.webp" loading="lazy" decoding="async" alt="">
         <span class="badge">${secOf(c)}</span>
         <span class="badge src">${SRC_BADGE[c.source] || 'SHOTCRAFT'}</span>
         <span class="mjbadge">${mjName((MJ[c.id] || [])[0]) || ''}</span>
@@ -524,11 +512,23 @@ function render() {
         <div class="card-name">${c.name}</div>
         <div class="card-sum">${c.summary || ''}</div>
       </div>`;
-    const v = el.querySelector('video');
-    const posterAt = () => { const t = POSTERS[c.id]; return (t != null) ? t : (v.duration ? v.duration * 0.75 : 0); };
-    IO.observe(v);
-    v.addEventListener('mouseenter', () => { v.currentTime = 0; v.play().catch(()=>{}); });
-    v.addEventListener('mouseleave', () => { v.pause(); v.currentTime = posterAt(); });
+    // 缩略图是静态 webp；鼠标移上来才挂 video（一次只下这一张，离开就暂停）
+    const thumbEl = el.querySelector('.thumb');
+    let gv = null, gvAt = null;
+    const posterAt = () => { const t = POSTERS[c.id]; return (t != null) ? t : 0; };
+    thumbEl.addEventListener('mouseenter', () => {
+      if (!gv) {
+        gv = document.createElement('video');
+        gv.className = 'gridvid';
+        gv.src = `media/${c.id}.mp4`;
+        gv.muted = true; gv.loop = true; gv.playsInline = true; gv.preload = 'auto';
+        gvAt = posterAt();
+        gv.addEventListener('loadeddata', () => { try { gv.currentTime = gvAt; } catch (_) {} }, { once: true });
+        thumbEl.appendChild(gv);
+      }
+      gv.play().catch(()=>{});
+    });
+    thumbEl.addEventListener('mouseleave', () => { if (gv) gv.pause(); });
     el.draggable = true;
     el.addEventListener('dragstart', (ev) => {
       ev.dataTransfer.setData('text/card', c.id);
@@ -542,6 +542,26 @@ function render() {
 
 function escHtml(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]))}
 
+// 提示词：本地 draft 服务器直接内嵌在 cases.json；静态版剥离到 prompts.json，第一次打开抽屉时取一次
+let PROMPTS = null, PROMPTS_P = null;
+function applyPrompts(pr) {
+  const eff = $('#dPromptEffect'), tplEl = $('#dPromptTpl');
+  if (!eff || !tplEl) return;
+  eff.textContent = (pr && pr.effect) || '（这张卡还没写提示词）';
+  const tpl = (pr && pr.template) || '';
+  tplEl.innerHTML = tpl ? escHtml(tpl).replace(/【([^】]+)】/g, '<b class="slotph">【$1】</b>') : '';
+}
+function ensurePrompts() {
+  if (PROMPTS) return Promise.resolve(PROMPTS);
+  if (!PROMPTS_P) PROMPTS_P = fetch('prompts.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    .then(m => { PROMPTS = m || {}; return PROMPTS; });
+  return PROMPTS_P;
+}
+function fillPrompts(c) {
+  if (c.prompt) { applyPrompts(c.prompt); return; }
+  applyPrompts(null);
+  ensurePrompts().then(m => { if (CUR && CUR.id === c.id) applyPrompts(m[c.id] || null); });
+}
 function open(c, clipIdx) {
   CUR = c;
   if (clipIdx == null) setHash(c.id);
@@ -571,12 +591,7 @@ function open(c, clipIdx) {
   $('#dRecipe').textContent = c.recipe || '（这张卡的配方没抽到，直接看源码）';
   const code = $('#dCode'); code.href = c.code || '#'; code.style.display = c.code ? '' : 'none';
   $('#dCopyHint').textContent = '';
-  const pr = c.prompt || {};
-  $('#dPromptEffect').textContent = pr.effect || '（这张卡还没写提示词）';
-  const tpl = pr.template || '';
-  $('#dPromptTpl').innerHTML = tpl
-    ? escHtml(tpl).replace(/【([^】]+)】/g, '<b class="slotph">【$1】</b>')
-    : '';
+  fillPrompts(c);
   $('#dUse').textContent = c.use || '（未标注）';
   const dupSec = $('#dDupSec'), dupBox = $('#dDupes');
   const du = DUPES[c.id];
