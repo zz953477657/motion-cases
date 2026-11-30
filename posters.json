@@ -620,5 +620,12 @@
  "glsl-linen-weave": 0.9,
  "canvas-dry-brush": 3.7,
  "canvas-wet-edge": 3.7,
- "canvas-chalk-smear": 3.45
+ "canvas-chalk-smear": 3.45,
+ "p5-flow-particles": 2.6,
+ "p5-recursive-squares": 3.0,
+ "p5-drawing-machine": 3.4,
+ "p5-pixel-mosaic": 2.4,
+ "rapier-domino-chain": 4.6,
+ "rapier-double-pendulum": 2.4,
+ "rapier-stack-collapse": 1.6
 }

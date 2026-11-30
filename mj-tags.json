@@ -14,7 +14,7 @@
   {
    "key": "physics",
    "zh": "物理仿真",
-   "count": 12
+   "count": 15
   },
   {
    "key": "neon-cyber",
@@ -44,7 +44,7 @@
   {
    "key": "paper",
    "zh": "纸感拼贴",
-   "count": 15
+   "count": 16
   },
   {
    "key": "halftone",
@@ -119,7 +119,7 @@
   {
    "key": "procedural",
    "zh": "程序化背景",
-   "count": 6
+   "count": 10
   }
  ],
  "order": [
@@ -1104,6 +1104,15 @@
   "math-construction": [
    "cinematic"
   ],
+  "p5-drawing-machine": [
+   "procedural"
+  ],
+  "p5-flow-particles": [
+   "procedural"
+  ],
+  "p5-recursive-squares": [
+   "procedural"
+  ],
   "physics-sand-drop": [
    "physics"
   ],
@@ -1227,6 +1236,10 @@
   ],
   "oscilloscope-stream": [
    "data-viz"
+  ],
+  "p5-pixel-mosaic": [
+   "paper",
+   "procedural"
   ],
   "rc-abacus-count": [
    "data-viz"
@@ -1695,6 +1708,15 @@
   ],
   "radial-ripple-phone-chips": [
    "spotlight"
+  ],
+  "rapier-domino-chain": [
+   "physics"
+  ],
+  "rapier-double-pendulum": [
+   "physics"
+  ],
+  "rapier-stack-collapse": [
+   "physics"
   ],
   "rc-crt-wordmark": [
    "glitch"
