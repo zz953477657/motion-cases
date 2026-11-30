@@ -485,7 +485,7 @@ function renderChips() {
 }
 
 // ── 动态预览调度：只有可见的才播，最多同时 8 条；关掉开关就全停 ──
-const PV_MAX = 8;
+const PV_MAX = window.matchMedia('(max-width: 720px)').matches ? 6 : 12;
 const PV_VISIBLE = new Set();
 let PV_ON = localStorage.getItem('mcAnim') !== '0';
 const PV = new IntersectionObserver(ents => {
