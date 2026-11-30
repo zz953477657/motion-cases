@@ -651,5 +651,8 @@
  "three-supershape": 2.7,
  "three-csg-carve": 1.9,
  "three-voronoi-fracture": 2.9,
- "three-terrain-erosion": 2.4
+ "three-terrain-erosion": 2.4,
+ "three-lsystem-grow": 4.2,
+ "three-sweep-ribbon": 3.4,
+ "three-pointcloud-morph": 2.4
 }

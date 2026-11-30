@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 55
+   "count": 58
   },
   {
    "key": "shader",
@@ -1187,6 +1187,9 @@
   "three-lattice-tower": [
    "3d-render"
   ],
+  "three-lsystem-grow": [
+   "3d-render"
+  ],
   "three-marching-blob": [
    "shader",
    "3d-render"
@@ -1202,6 +1205,9 @@
    "shader",
    "3d-render"
   ],
+  "three-pointcloud-morph": [
+   "3d-render"
+  ],
   "three-sky-dusk": [
    "physics",
    "3d-render"
@@ -1210,6 +1216,9 @@
    "3d-render"
   ],
   "three-supershape": [
+   "3d-render"
+  ],
+  "three-sweep-ribbon": [
    "3d-render"
   ],
   "three-terrain-erosion": [
