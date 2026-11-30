@@ -4,7 +4,7 @@
   {
    "key": "three",
    "zh": "Three.js",
-   "count": 44,
+   "count": 47,
    "good": [
     "真三维空间、相机与透视",
     "金属 / 玻璃 / 透射这类材质",
@@ -19,44 +19,45 @@
    "code": "// Remotion 里跑 three.js：每帧按下标显式渲染，不用 rAF\nconst ref = useRef<HTMLCanvasElement>(null);\nuseLayoutEffect(() => {\n  const renderer = new THREE.WebGLRenderer({ canvas: ref.current!, antialias: true });\n  renderer.setPixelRatio(1);\n  renderer.setSize(width, height, false);\n  const scene = new THREE.Scene();\n  const camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);\n  camera.position.set(0, 0.6, 5);\n  scene.add(new THREE.Mesh(new THREE.TorusKnotGeometry(1, 0.32, 200, 24),\n    new THREE.MeshStandardMaterial({ metalness: 1, roughness: 0.12 })));\n  scene.add(new THREE.HemisphereLight(0xbcd4f2, 0x2a2a30, 1.6));\n  return () => renderer.dispose();\n}, []);\nuseLayoutEffect(() => {\n  const t = frame / Math.max(1, durationInFrames - 1);\n  mesh.rotation.y = t * Math.PI * 2;\n  renderer.render(scene, camera);   // ← 关键：显式渲染\n}, [frame]);",
    "reps": [
     {
-     "id": "three-pointcloud-morph",
-     "name": "点云变形 · 球到环面",
+     "id": "three-volumetric-rays",
+     "name": "体积光 · 百叶天窗",
      "secs": 5.0,
      "stack": "Three.js",
      "facts": [
-      "6000 个点/粒子"
+      "900 粒粒子",
+      "程序化贴图 32×256（不加载图片）",
+      "金属度 0.25"
      ],
      "methods": [
       "points",
-      "flare",
-      "stagger"
+      "flare"
      ]
     },
     {
-     "id": "three-dof-bokeh",
-     "name": "景深推焦 · 前景实背景虚",
+     "id": "three-curve-network",
+     "name": "曲线网络 · 细丝束",
      "secs": 5.0,
      "stack": "Three.js",
      "facts": [
-      "后处理链 RenderPass + BokehPass + OutputPass",
-      "金属度 0.9"
+      "46 节",
+      "2 盏光源",
+      "18 条曲线",
+      "金属度 0.55"
      ],
-     "methods": [
-      "dof"
-     ]
+     "methods": []
     },
     {
-     "id": "three-film-grain",
-     "name": "胶片颗粒 · 吊灯夜谈",
+     "id": "three-liquid-surface",
+     "name": "顶点液体 · 镜面波纹",
      "secs": 5.0,
      "stack": "Three.js",
      "facts": [
-      "后处理链 RenderPass + FilmPass + OutputPass",
-      "金属度 0.1"
+      "190 节",
+      "3 盏光源",
+      "网格分段 190×190",
+      "金属度 0.96"
      ],
-     "methods": [
-      "film"
-     ]
+     "methods": []
     }
    ]
   },
@@ -134,6 +135,16 @@
      "methods": []
     },
     {
+     "id": "p5-kaleidoscope",
+     "name": "万花筒 · 十二面镜",
+     "secs": 5.0,
+     "stack": "p5.js 草图",
+     "facts": [
+      "12 节"
+     ],
+     "methods": []
+    },
+    {
      "id": "p5-contour-lines",
      "name": "等值线 · 地形扫描",
      "secs": 5.0,
@@ -141,14 +152,6 @@
      "facts": [
       "顶点网格 62×34 = 2108 个顶点"
      ],
-     "methods": []
-    },
-    {
-     "id": "p5-word-cloud",
-     "name": "文字云 · 字号即权重",
-     "secs": 5.0,
-     "stack": "p5.js 草图",
-     "facts": [],
      "methods": []
     }
    ]
@@ -468,14 +471,14 @@
      ]
     },
     {
-     "id": "vb-kanban",
-     "name": "复古看板 · 卡片挪列",
-     "secs": 4.4,
+     "id": "rm-confetti",
+     "name": "彩纸炸开 · 落定",
+     "secs": 3.0,
      "stack": "React 排版",
-     "facts": [],
-     "methods": [
-      "spring"
-     ]
+     "facts": [
+      "140 粒粒子"
+     ],
+     "methods": []
     }
    ]
   }

@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 67
+   "count": 70
   },
   {
    "key": "shader",
@@ -1234,7 +1234,13 @@
   "three-procedural-city": [
    "3d-render"
   ],
+  "three-procedural-texture": [
+   "3d-render"
+  ],
   "three-sdf-sculpture": [
+   "3d-render"
+  ],
+  "three-skin-bend": [
    "3d-render"
   ],
   "three-sky-dusk": [
@@ -1254,6 +1260,9 @@
    "3d-render"
   ],
   "three-vertex-morph": [
+   "3d-render"
+  ],
+  "three-volumetric-rays": [
    "3d-render"
   ],
   "three-voronoi-fracture": [
