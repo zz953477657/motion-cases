@@ -14,7 +14,7 @@
   {
    "key": "physics",
    "zh": "物理仿真",
-   "count": 15
+   "count": 22
   },
   {
    "key": "neon-cyber",
@@ -119,7 +119,7 @@
   {
    "key": "procedural",
    "zh": "程序化背景",
-   "count": 10
+   "count": 16
   }
  ],
  "order": [
@@ -297,6 +297,9 @@
   ],
   "outline-word-fill": [
    "kinetic-type"
+  ],
+  "p5-word-cloud": [
+   "procedural"
   ],
   "paper-title-card": [
    "kinetic-type"
@@ -1110,10 +1113,22 @@
   "p5-flow-particles": [
    "procedural"
   ],
+  "p5-growing-tree": [
+   "procedural"
+  ],
   "p5-recursive-squares": [
    "procedural"
   ],
   "physics-sand-drop": [
+   "physics"
+  ],
+  "rapier-chain": [
+   "physics"
+  ],
+  "rapier-pendulum-array": [
+   "physics"
+  ],
+  "rapier-seesaw": [
    "physics"
   ],
   "rm2-backdrop": [
@@ -1236,6 +1251,9 @@
   ],
   "oscilloscope-stream": [
    "data-viz"
+  ],
+  "p5-contour-lines": [
+   "procedural"
   ],
   "p5-pixel-mosaic": [
    "paper",
@@ -1700,6 +1718,15 @@
   "orb-flyline-relay": [
    "spotlight"
   ],
+  "p5-kaleidoscope": [
+   "procedural"
+  ],
+  "p5-rain-ripples": [
+   "procedural"
+  ],
+  "p5-spirograph": [
+   "procedural"
+  ],
   "physics-block-collapse": [
    "physics"
   ],
@@ -1709,10 +1736,22 @@
   "radial-ripple-phone-chips": [
    "spotlight"
   ],
+  "rapier-ball-ramp": [
+   "physics"
+  ],
+  "rapier-crowd-hit": [
+   "physics"
+  ],
   "rapier-domino-chain": [
    "physics"
   ],
+  "rapier-domino-ramp": [
+   "physics"
+  ],
   "rapier-double-pendulum": [
+   "physics"
+  ],
+  "rapier-plinko": [
    "physics"
   ],
   "rapier-stack-collapse": [

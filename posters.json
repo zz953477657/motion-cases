@@ -627,5 +627,18 @@
  "p5-pixel-mosaic": 3.6,
  "rapier-domino-chain": 1.7,
  "rapier-double-pendulum": 2.4,
- "rapier-stack-collapse": 1.6
+ "rapier-stack-collapse": 1.6,
+ "p5-rain-ripples": 3.2,
+ "p5-spirograph": 3.4,
+ "p5-contour-lines": 2.8,
+ "p5-word-cloud": 3.6,
+ "p5-growing-tree": 3.2,
+ "p5-kaleidoscope": 3.0,
+ "rapier-ball-ramp": 1.4,
+ "rapier-plinko": 1.9,
+ "rapier-pendulum-array": 1.9,
+ "rapier-chain": 1.6,
+ "rapier-seesaw": 1.9,
+ "rapier-domino-ramp": 1.9,
+ "rapier-crowd-hit": 1.7
 }

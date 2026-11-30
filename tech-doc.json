@@ -109,7 +109,7 @@
   {
    "key": "p5",
    "zh": "p5.js 草图",
-   "count": 4,
+   "count": 10,
    "good": [
     "噪声流场、粒子群、递归几何这类\"每帧现算\"的画面",
     "快速试错：改一行参数立刻看到画面",
@@ -133,16 +133,16 @@
      "methods": []
     },
     {
-     "id": "p5-pixel-mosaic",
-     "name": "像素拼贴 · 2304 块",
+     "id": "p5-word-cloud",
+     "name": "文字云 · 字号即权重",
      "secs": 5.0,
      "stack": "p5.js 草图",
      "facts": [],
      "methods": []
     },
     {
-     "id": "p5-flow-particles",
-     "name": "流场粒子 · 两千条轨迹",
+     "id": "p5-spirograph",
+     "name": "万花尺 · 三组内摆线",
      "secs": 5.0,
      "stack": "p5.js 草图",
      "facts": [],
@@ -153,7 +153,7 @@
   {
    "key": "rapier",
    "zh": "Rapier 刚体",
-   "count": 3,
+   "count": 10,
    "good": [
     "连锁倒塌、堆叠、碰撞这类\"解出来\"的运动",
     "连续碰撞检测（CCD）：球穿高速也不穿模",
@@ -167,24 +167,24 @@
    "code": "// Rapier：一次把 150 帧全解算完，渲染时按帧回放，逐帧可复现\nconst R = await getRapier();\nconst world = new R.World({ x: 0, y: -9.81, z: 0 });\nworld.timestep = 1 / 30;\nfor (let i = 0; i < 26; i += 1) {        // 骨牌\n  const body = world.createRigidBody(\n    R.RigidBodyDesc.dynamic().setTranslation(-3 + i * 0.235, 0.3, 0)\n      .setRotation({ x: 0, y: 0, z: Math.sin((i === 0 ? -0.3 : 0) / 2), w: Math.cos((i === 0 ? -0.3 : 0) / 2) }),\n  );\n  world.createCollider(R.ColliderDesc.cuboid(0.075, 0.3, 0.075), body);\n}\nconst track = [];\nfor (let f = 0; f < frames; f += 1) { world.step(); track.push(snapshot(bodies)); }\n// 渲染：直接读 track[frame]，不做实时模拟",
    "reps": [
     {
-     "id": "rapier-domino-chain",
-     "name": "骨牌连锁 · 26 块",
+     "id": "rapier-chain",
+     "name": "链 · 一节拉着一节",
      "secs": 5.0,
      "stack": "Rapier 刚体",
      "facts": [],
      "methods": []
     },
     {
-     "id": "rapier-stack-collapse",
-     "name": "塔塌 · CCD 撞穿",
+     "id": "rapier-seesaw",
+     "name": "跷跷板 · 一边放下",
      "secs": 5.0,
      "stack": "Rapier 刚体",
      "facts": [],
      "methods": []
     },
     {
-     "id": "rapier-double-pendulum",
-     "name": "双摆 · 两根杆的混沌",
+     "id": "rapier-plinko",
+     "name": "钉板 · 弹珠分流",
      "secs": 5.0,
      "stack": "Rapier 刚体",
      "facts": [],
