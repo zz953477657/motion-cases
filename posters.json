@@ -693,5 +693,8 @@
  "three-composite-scene": 3.0,
  "three-cloth-sim": 2.8,
  "three-rope-swing": 2.4,
- "three-chain-wave": 1.6
+ "three-chain-wave": 1.6,
+ "three-city-cutaway": 2.6,
+ "three-building-section": 2.6,
+ "three-site-plan": 2.6
 }

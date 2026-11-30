@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 96
+   "count": 99
   },
   {
    "key": "shader",
@@ -1158,7 +1158,13 @@
   "three-assembly-snap": [
    "3d-render"
   ],
+  "three-building-section": [
+   "3d-render"
+  ],
   "three-chain-wave": [
+   "3d-render"
+  ],
+  "three-city-cutaway": [
    "3d-render"
   ],
   "three-clip-section": [
@@ -1301,6 +1307,9 @@
    "3d-render"
   ],
   "three-shadow-cast": [
+   "3d-render"
+  ],
+  "three-site-plan": [
    "3d-render"
   ],
   "three-skin-bend": [
