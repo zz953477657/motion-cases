@@ -124,16 +124,6 @@
    "code": "// p5 实例模式：noLoop + Remotion 帧号驱动，不用 rAF\nconst ref = useRef<HTMLDivElement>(null);\nconst sketch = useRef<any>(null);\nuseLayoutEffect(() => {\n  const p5 = new P5((p: any) => {\n    p.setup = () => { p.createCanvas(width, height); p.noLoop(); p.frameRate(30); };\n    p.draw = () => { p.background(10, 12, 18); p.circle(960, 540, 400); };\n  }, ref.current!);\n  return () => p5.remove();\n}, []);\nuseLayoutEffect(() => {\n  const p = sketch.current;\n  if (!p) return;\n  p.randomSeed(seed + frame * 13);  // 固定种子 → 逐帧可复现\n  p.redraw();                       // ← 关键：由帧号触发重画\n}, [frame]);",
    "reps": [
     {
-     "id": "p5-recursive-squares",
-     "name": "递归方块 · 26 层螺旋",
-     "secs": 5.0,
-     "stack": "p5.js 草图",
-     "facts": [
-      "1080 个点/粒子"
-     ],
-     "methods": []
-    },
-    {
      "id": "p5-word-cloud",
      "name": "文字云 · 字号即权重",
      "secs": 5.0,
@@ -144,6 +134,14 @@
     {
      "id": "p5-spirograph",
      "name": "万花尺 · 三组内摆线",
+     "secs": 5.0,
+     "stack": "p5.js 草图",
+     "facts": [],
+     "methods": []
+    },
+    {
+     "id": "p5-growing-tree",
+     "name": "递归树 · 七层分枝",
      "secs": 5.0,
      "stack": "p5.js 草图",
      "facts": [],
@@ -341,19 +339,6 @@
      ]
     },
     {
-     "id": "neon-triple-marquee",
-     "name": "三行对向霓虹跑马灯回顾",
-     "secs": 5.0,
-     "stack": "Canvas 2D",
-     "facts": [
-      "286 个点/粒子"
-     ],
-     "methods": [
-      "spring",
-      "stagger"
-     ]
-    },
-    {
      "id": "rm2-phrase-list-bridge",
      "name": "短语让位 · 面板架桥",
      "secs": 5.0,
@@ -363,6 +348,17 @@
       "trim",
       "spring",
       "stagger"
+     ]
+    },
+    {
+     "id": "rm2-letter-gate",
+     "name": "字门开启",
+     "secs": 5.0,
+     "stack": "Canvas 2D",
+     "facts": [],
+     "methods": [
+      "trim",
+      "spring"
      ]
     }
    ]
@@ -412,15 +408,15 @@
      ]
     },
     {
-     "id": "rm-trim-burst",
-     "name": "细芒迸出 · 短促",
-     "secs": 1.4,
+     "id": "rm2-sankey-flow",
+     "name": "桑基汇流 · 总量落定",
+     "secs": 5.0,
      "stack": "SVG + CSS 排版",
      "facts": [
-      "光线步进 45 步",
-      "2000 个点/粒子"
+      "136 个点/粒子"
      ],
      "methods": [
+      "spring",
       "stagger"
      ]
     }
