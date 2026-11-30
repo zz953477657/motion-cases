@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 99
+   "count": 102
   },
   {
    "key": "shader",
@@ -1215,6 +1215,9 @@
   "three-gear-train": [
    "3d-render"
   ],
+  "three-god-rays": [
+   "3d-render"
+  ],
   "three-grass-field": [
    "3d-render"
   ],
@@ -1322,6 +1325,9 @@
   "three-soft-shadow": [
    "3d-render"
   ],
+  "three-sun-burst": [
+   "3d-render"
+  ],
   "three-supershape": [
    "3d-render"
   ],
@@ -1353,6 +1359,9 @@
    "3d-render"
   ],
   "three-vertex-morph": [
+   "3d-render"
+  ],
+  "three-volumetric-cone": [
    "3d-render"
   ],
   "three-volumetric-rays": [
