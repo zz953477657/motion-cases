@@ -605,6 +605,7 @@ function setPreviewOn(on) {
 }
 
 function render() {
+  if (MODE !== 'cases') return;
   let list = ALL.filter(c => (CAT === 'all' || c.category === CAT) &&
     (SRC === 'all' || (c.source || 'shotcraft') === SRC) &&
     (!LINK || LINK.includes(c.id)) && (TSTK === 'all' || (TECH[c.id] && TECH[c.id].stack === TSTK)) &&
@@ -1273,6 +1274,7 @@ function renderInspChips() {
 }
 
 function renderInsp() {
+  if (MODE !== 'insp') return;
   const list = INSP.filter(x => (ITAG === 'all' || (x.tags || []).includes(ITAG)) &&
     (!Q || (x.title + x.alt + x.model + x.prompt + (x.tags || []).join(' ')).toLowerCase().includes(Q.toLowerCase())));
   grid.classList.remove('docmode');
@@ -1412,6 +1414,7 @@ function renderTechDoc() {
 }
 
 function renderThemes() {
+  if (MODE !== 'themes') return;
   const kw = Q.toLowerCase();
   const list = TH.filter(t => (TMODE === 'all' || t.mode === TMODE) &&
     (!kw || (t.name + ' ' + (t.desc || '') + ' ' + (t.tags || []).join(' ') + ' ' + (t.variants || []).map(v => v.name).join(' ') + ' ' + t.id).toLowerCase().includes(kw)));
