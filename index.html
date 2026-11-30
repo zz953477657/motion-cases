@@ -517,7 +517,22 @@ function startPreview(el) {
     st.thumbEl.appendChild(v);
     st.video = v;
   }
-  st.video.play().catch(() => {});
+  st.video.play().catch(() => { unlockOnGesture(); });
+}
+
+// 某些内置浏览器（微信 / 部分安卓 WebView）要求首次点击才允许静音自动播放：
+// 一旦 play() 被拒，就等用户第一次点屏幕再统一开播。
+let UNLOCK_BOUND = false;
+function unlockOnGesture() {
+  if (UNLOCK_BOUND) return;
+  UNLOCK_BOUND = true;
+  const go = () => {
+    document.removeEventListener('pointerdown', go, true);
+    document.removeEventListener('touchstart', go, true);
+    PV_VISIBLE.forEach(el => startPreview(el));
+  };
+  document.addEventListener('pointerdown', go, true);
+  document.addEventListener('touchstart', go, true);
 }
 
 // 同时播放的不超过 PV_MAX 条：超出就把最早那条暂停（只暂停，不销毁，滚回来能立刻续上）
