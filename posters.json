@@ -675,5 +675,8 @@
  "three-texture-scroll": 2.4,
  "three-voxel-stack": 3.4,
  "three-track-chain": 2.6,
- "three-terrain-forest": 3.0
+ "three-terrain-forest": 3.0,
+ "mat-lava-flow": 3.0,
+ "three-wave-surface": 2.6,
+ "three-curtain-wall": 3.2
 }

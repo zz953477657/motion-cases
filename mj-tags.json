@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 79
+   "count": 81
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 35
+   "count": 37
   },
   {
    "key": "physics",
@@ -1104,6 +1104,9 @@
   "mat-glass-dispersion": [
    "shader"
   ],
+  "mat-lava-flow": [
+   "shader"
+  ],
   "math-construction": [
    "cinematic"
   ],
@@ -1159,6 +1162,10 @@
    "3d-render"
   ],
   "three-csg-carve": [
+   "3d-render"
+  ],
+  "three-curtain-wall": [
+   "shader",
    "3d-render"
   ],
   "three-curve-network": [
@@ -1302,6 +1309,9 @@
    "3d-render"
   ],
   "three-water-ripple": [
+   "3d-render"
+  ],
+  "three-wave-surface": [
    "3d-render"
   ],
   "vb2-govservice": [
