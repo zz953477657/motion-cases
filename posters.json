@@ -704,5 +704,8 @@
  "three-rope-pillar": 2.0,
  "three-chain-break": 3.0,
  "three-tread-belt": 2.2,
- "three-linkage": 2.2
+ "three-linkage": 2.2,
+ "three-crack-field": 3.2,
+ "three-normal-detail": 3.0,
+ "three-displace-variants": 2.6
 }

@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 107
+   "count": 110
   },
   {
    "key": "shader",
@@ -1187,6 +1187,9 @@
    "shader",
    "3d-render"
   ],
+  "three-crack-field": [
+   "3d-render"
+  ],
   "three-csg-carve": [
    "3d-render"
   ],
@@ -1201,6 +1204,9 @@
    "3d-render"
   ],
   "three-displace-relief": [
+   "3d-render"
+  ],
+  "three-displace-variants": [
    "3d-render"
   ],
   "three-explode-view": [
@@ -1282,6 +1288,9 @@
   ],
   "three-morph-blob": [
    "shader",
+   "3d-render"
+  ],
+  "three-normal-detail": [
    "3d-render"
   ],
   "three-origami-fold": [
