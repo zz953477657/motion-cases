@@ -9459,6 +9459,54 @@
    }
   ]
  },
+ "print-emboss": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "print-foil": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "print-overprint": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "radial-ripple-phone-chips": {
   "themes": [
    {

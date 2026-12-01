@@ -734,5 +734,8 @@
  "three-chromatic-aberration": 3.2,
  "mat-weathering": 3.4,
  "mat-growth": 3.4,
- "mat-fade": 3.4
+ "mat-fade": 3.4,
+ "print-emboss": 2.6,
+ "print-foil": 3.0,
+ "print-overprint": 3.4
 }

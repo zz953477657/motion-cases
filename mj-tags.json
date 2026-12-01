@@ -49,7 +49,7 @@
   {
    "key": "halftone",
    "zh": "网点丝印",
-   "count": 15
+   "count": 16
   },
   {
    "key": "pixel",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 56
+   "count": 58
   },
   {
    "key": "procedural",
@@ -2036,6 +2036,15 @@
   ],
   "physics-newton-cradle": [
    "physics"
+  ],
+  "print-emboss": [
+   "spotlight"
+  ],
+  "print-foil": [
+   "spotlight"
+  ],
+  "print-overprint": [
+   "halftone"
   ],
   "radial-ripple-phone-chips": [
    "spotlight"
