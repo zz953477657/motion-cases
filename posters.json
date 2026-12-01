@@ -809,5 +809,8 @@
   "story-huffman-coding": 12.5,
   "story-astar-vs-bfs": 12.5,
   "story-bloom-filter": 12.5,
-  "story-median-vs-mean": 12.5
+  "story-median-vs-mean": 12.5,
+  "story-token-bucket": 12.5,
+  "story-merkle-proof": 12.5,
+  "story-convex-hull": 12.5
 }

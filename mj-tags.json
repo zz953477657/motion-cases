@@ -39,7 +39,7 @@
   {
    "key": "hand-drawn",
    "zh": "手绘涂写",
-   "count": 33
+   "count": 32
   },
   {
    "key": "paper",
@@ -89,12 +89,12 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 147
+   "count": 145
   },
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 122
+   "count": 125
   },
   {
    "key": "ui-mockup",
@@ -316,9 +316,6 @@
   "rc-period-drop": [
    "impact"
   ],
-  "rm-blur-out-up": [
-   "kinetic-type"
-  ],
   "rm-centered-word-build": [
    "kinetic-type"
   ],
@@ -354,9 +351,6 @@
   ],
   "rm-line-by-line-slide": [
    "kinetic-type"
-  ],
-  "rm-marker-highlight": [
-   "hand-drawn"
   ],
   "rm-mask-reveal-up": [
    "kinetic-type"
@@ -407,9 +401,6 @@
    "kinetic-type"
   ],
   "rm-squeeze-in": [
-   "kinetic-type"
-  ],
-  "rm-staggered-fade-up": [
    "kinetic-type"
   ],
   "rm-strikethrough-replace": [
@@ -1879,6 +1870,9 @@
   "story-consistent-hash": [
    "data-viz"
   ],
+  "story-convex-hull": [
+   "data-viz"
+  ],
   "story-euler-vs-rk4": [
    "physics"
   ],
@@ -1886,6 +1880,12 @@
    "data-viz"
   ],
   "story-median-vs-mean": [
+   "data-viz"
+  ],
+  "story-merkle-proof": [
+   "data-viz"
+  ],
+  "story-token-bucket": [
    "data-viz"
   ],
   "tape-scroll-fixed-pointer": [
