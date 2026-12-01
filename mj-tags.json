@@ -14,7 +14,7 @@
   {
    "key": "physics",
    "zh": "物理仿真",
-   "count": 23
+   "count": 24
   },
   {
    "key": "neon-cyber",
@@ -89,12 +89,12 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 157
+   "count": 151
   },
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 117
+   "count": 119
   },
   {
    "key": "ui-mockup",
@@ -104,7 +104,7 @@
   {
    "key": "glitch",
    "zh": "故障显像",
-   "count": 17
+   "count": 15
   },
   {
    "key": "grain",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 58
+   "count": 56
   },
   {
    "key": "procedural",
@@ -313,16 +313,10 @@
   "pill-slot-cycle": [
    "kinetic-type"
   ],
-  "rc-kerning-snap": [
-   "kinetic-type"
-  ],
   "rc-period-drop": [
    "impact"
   ],
   "rm-blur-out-up": [
-   "kinetic-type"
-  ],
-  "rm-caret-swap": [
    "kinetic-type"
   ],
   "rm-centered-word-build": [
@@ -609,9 +603,6 @@
    "kinetic-type"
   ],
   "type-caption-rounded-box": [
-   "kinetic-type"
-  ],
-  "type-karaoke-highlight": [
    "kinetic-type"
   ],
   "type-kerning-sweep": [
@@ -1894,6 +1885,15 @@
   "signal-moving-avg": [
    "data-viz"
   ],
+  "story-consistent-hash": [
+   "data-viz"
+  ],
+  "story-euler-vs-rk4": [
+   "physics"
+  ],
+  "story-huffman-coding": [
+   "data-viz"
+  ],
   "tape-scroll-fixed-pointer": [
    "data-viz"
   ],
@@ -2034,9 +2034,6 @@
   "rc-icon-scatter": [
    "kinetic-type"
   ],
-  "rc-iris-wipe": [
-   "kinetic-type"
-  ],
   "rc-whip-pan": [
    "kinetic-type"
   ],
@@ -2078,12 +2075,6 @@
    "shader"
   ],
   "rm2-hyperspace": [
-   "kinetic-type"
-  ],
-  "rm2-iris-wipe": [
-   "kinetic-type"
-  ],
-  "rm2-light-leak": [
    "kinetic-type"
   ],
   "rm2-paper-tear": [
@@ -2159,9 +2150,6 @@
    "spotlight"
   ],
   "fx-camera-motion-blur": [
-   "spotlight"
-  ],
-  "fx-light-leak": [
    "spotlight"
   ],
   "fx-motion-blur-trail": [
@@ -2329,9 +2317,6 @@
   "rm-radial-burst": [
    "spotlight"
   ],
-  "rm-rgb-glitch-text": [
-   "glitch"
-  ],
   "rm-riso-print": [
    "halftone",
    "grain"
@@ -2406,9 +2391,6 @@
   "rm2-hologram": [
    "shader"
   ],
-  "rm2-ink-bloom": [
-   "spotlight"
-  ],
   "rm2-intelligence-glow": [
    "spotlight"
   ],
@@ -2440,9 +2422,6 @@
   ],
   "rm2-speed-lines": [
    "spotlight"
-  ],
-  "rm2-sustained-glitch": [
-   "glitch"
   ],
   "rm2-underwater-ripple": [
    "spotlight"

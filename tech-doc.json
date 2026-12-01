@@ -324,7 +324,7 @@
   {
    "key": "canvas2d",
    "zh": "Canvas 2D",
-   "count": 130,
+   "count": 133,
    "good": [
     "逐帧绘制：点阵、地图、曲线、粒子",
     "像素化 / 抖色 / 网点这类需要操控单个像素的效果",
@@ -379,7 +379,7 @@
   {
    "key": "svg",
    "zh": "SVG + CSS 排版",
-   "count": 363,
+   "count": 362,
    "good": [
     "大段中文排版与字卡（换行、字距、描边都可控）",
     "图标、矢量图形、界面模拟",
@@ -438,7 +438,7 @@
   {
    "key": "dom",
    "zh": "React 排版",
-   "count": 119,
+   "count": 110,
    "good": [
     "组件化排版与微交互（按钮、卡片、列表）",
     "需要按数据变化的文案与结构",
@@ -451,18 +451,6 @@
    ],
    "code": "const p = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });\n<div style={{ display: 'grid', gap: 12,\n             transform: `translateY(${(1 - p) * 32}px)`, opacity: p }}>\n  {items.map((it, i) => <Row key={i} item={it}\n    style={{ transition: 'none', opacity: clamp01(p - i * 0.12) }} />)}\n</div>",
    "reps": [
-    {
-     "id": "type-karaoke-highlight",
-     "name": "逐词跟唱 · 跟着念",
-     "secs": 3.7,
-     "stack": "React 排版",
-     "facts": [
-      "光线步进 11 步"
-     ],
-     "methods": [
-      "spring"
-     ]
-    },
     {
      "id": "rm-fog-rise",
      "name": "雾中升起 · 巨字浮现",
@@ -483,6 +471,16 @@
       "140 粒粒子"
      ],
      "methods": []
+    },
+    {
+     "id": "vb-kanban",
+     "name": "复古看板 · 卡片挪列",
+     "secs": 4.4,
+     "stack": "React 排版",
+     "facts": [],
+     "methods": [
+      "spring"
+     ]
     }
    ]
   }

@@ -803,5 +803,8 @@
   "geom-de-casteljau": 3.2,
   "ode-euler-rk4": 4.9,
   "ode-verlet-orbit": 4.9,
-  "ode-sir-epidemic": 4.9
+  "ode-sir-epidemic": 4.9,
+  "story-euler-vs-rk4": 12.5,
+  "story-consistent-hash": 12.5,
+  "story-huffman-coding": 12.5
 }
