@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 92
+   "count": 95
   },
   {
    "key": "ui-mockup",
@@ -1601,6 +1601,12 @@
   "data-bullet-target": [
    "data-viz"
   ],
+  "data-calendar-heat": [
+   "data-viz"
+  ],
+  "data-chord-flow": [
+   "data-viz"
+  ],
   "data-circle-pack": [
    "data-viz"
   ],
@@ -1611,6 +1617,9 @@
    "data-viz"
   ],
   "data-funnel-drop": [
+   "data-viz"
+  ],
+  "data-gantt-lanes": [
    "data-viz"
   ],
   "data-gauge-readout": [

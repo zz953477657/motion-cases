@@ -770,5 +770,8 @@
  "data-bubble-scale": 4.9,
  "data-gauge-readout": 4.9,
  "data-bullet-target": 4.9,
- "data-pictogram-grid": 4.9
+ "data-pictogram-grid": 4.9,
+ "data-gantt-lanes": 4.92,
+ "data-chord-flow": 4.95,
+ "data-calendar-heat": 4.95
 }
