@@ -89,7 +89,7 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 156
+   "count": 157
   },
   {
    "key": "data-viz",
@@ -99,7 +99,7 @@
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 76
+   "count": 78
   },
   {
    "key": "glitch",
@@ -286,6 +286,9 @@
    "kinetic-type"
   ],
   "karaoke-fill-sync": [
+   "kinetic-type"
+  ],
+  "layout-text-justify": [
    "kinetic-type"
   ],
   "lead-word-zoom-assemble": [
@@ -830,6 +833,12 @@
    "ui-mockup"
   ],
   "integration-hub-map": [
+   "ui-mockup"
+  ],
+  "layout-flip-reflow": [
+   "ui-mockup"
+  ],
+  "layout-masonry-pack": [
    "ui-mockup"
   ],
   "list-reveal": [

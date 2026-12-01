@@ -755,5 +755,8 @@
  "flow-queue-buffer": 1.6,
  "algo-insertion-sort": 3.2,
  "algo-recursion-tree": 2.9,
- "flow-cache-hit-path": 4.35
+ "flow-cache-hit-path": 4.35,
+ "layout-flip-reflow": 4.2,
+ "layout-masonry-pack": 4.6,
+ "layout-text-justify": 4.7
 }
