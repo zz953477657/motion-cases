@@ -5771,6 +5771,54 @@
    }
   ]
  },
+ "three-proc-marble": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-proc-rust": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-proc-wood": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "three-procedural-city": {
   "themes": [
    {

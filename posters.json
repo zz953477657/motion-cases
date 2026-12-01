@@ -716,5 +716,8 @@
  "anim-time-remap": 2.6,
  "three-shadow-softness": 2.5,
  "three-cube-probe": 2.5,
- "three-three-point-light": 4.3
+ "three-three-point-light": 4.3,
+ "three-proc-wood": 2.4,
+ "three-proc-marble": 2.4,
+ "three-proc-rust": 2.4
 }
