@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 128
+   "count": 129
   },
   {
    "key": "ui-mockup",
@@ -1878,6 +1878,9 @@
    "data-viz"
   ],
   "story-token-bucket": [
+   "data-viz"
+  ],
+  "story-undersea-packet": [
    "data-viz"
   ],
   "tape-scroll-fixed-pointer": [
