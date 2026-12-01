@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 124
+   "count": 127
   },
   {
    "key": "shader",
@@ -1053,8 +1053,17 @@
   "terminal-3d": [
    "3d-render"
   ],
+  "three-chromatic-aberration": [
+   "3d-render"
+  ],
   "three-dof-bokeh": [
    "shader",
+   "3d-render"
+  ],
+  "three-dof-layers": [
+   "3d-render"
+  ],
+  "three-lens-distortion": [
    "3d-render"
   ],
   "three-wire-terrain": [

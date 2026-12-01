@@ -4427,7 +4427,55 @@
    }
   ]
  },
+ "three-chromatic-aberration": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "three-dof-bokeh": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-dof-layers": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-lens-distortion": {
   "themes": [
    {
     "mode": "freeform",

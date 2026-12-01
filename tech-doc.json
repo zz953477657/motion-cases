@@ -4,7 +4,7 @@
   {
    "key": "three",
    "zh": "Three.js",
-   "count": 101,
+   "count": 104,
    "good": [
     "真三维空间、相机与透视",
     "金属 / 玻璃 / 透射这类材质",
@@ -50,18 +50,18 @@
      ]
     },
     {
-     "id": "three-particle-fountain",
-     "name": "粒子喷泉 · 解析弹道",
+     "id": "three-lens-distortion",
+     "name": "镜头畸变 · 枕形与桶形",
      "secs": 5.0,
      "stack": "Three.js",
      "facts": [
-      "150 粒粒子",
+      "后处理链 RenderPass + ShaderPass",
+      "程序化贴图 运行时（不加载图片）",
       "2 盏光源",
-      "2400 个实例",
-      "金属度 0.35"
+      "金属度 0.2"
      ],
      "methods": [
-      "instance"
+      "pmrem"
      ]
     }
    ]

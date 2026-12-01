@@ -728,5 +728,8 @@
  "three-sheen-gel": 2.6,
  "three-smoke-plume": 2.6,
  "three-fluid-surface": 3.0,
- "ink-vortex": 3.0
+ "ink-vortex": 3.0,
+ "three-dof-layers": 2.4,
+ "three-lens-distortion": 2.6,
+ "three-chromatic-aberration": 3.2
 }
