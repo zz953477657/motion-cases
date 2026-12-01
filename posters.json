@@ -737,5 +737,8 @@
  "mat-fade": 3.4,
  "print-emboss": 2.6,
  "print-foil": 3.0,
- "print-overprint": 3.4
+ "print-overprint": 3.4,
+ "weather-rain": 2.2,
+ "weather-snow": 2.8,
+ "weather-fog": 2.6
 }
