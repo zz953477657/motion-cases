@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 22
+   "count": 25
   },
   {
    "key": "impact",
@@ -1154,6 +1154,15 @@
   ],
   "rough-pencil-sketch": [
    "hand-drawn"
+  ],
+  "swarm-boids": [
+   "cinematic"
+  ],
+  "swarm-crowd": [
+   "cinematic"
+  ],
+  "swarm-pollen": [
+   "cinematic"
   ],
   "three-assembly-snap": [
    "3d-render"

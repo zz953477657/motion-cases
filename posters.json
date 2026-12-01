@@ -719,5 +719,8 @@
  "three-three-point-light": 4.3,
  "three-proc-wood": 2.4,
  "three-proc-marble": 2.4,
- "three-proc-rust": 2.4
+ "three-proc-rust": 2.4,
+ "swarm-boids": 2.8,
+ "swarm-pollen": 2.8,
+ "swarm-crowd": 3.4
 }
