@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 108
+   "count": 111
   },
   {
    "key": "ui-mockup",
@@ -1706,6 +1706,15 @@
   "p5-pixel-mosaic": [
    "paper",
    "procedural"
+  ],
+  "pathfind-astar-grid": [
+   "data-viz"
+  ],
+  "pathfind-dijkstra-cost": [
+   "data-viz"
+  ],
+  "pathfind-quadtree-split": [
+   "data-viz"
   ],
   "rc-abacus-count": [
    "data-viz"

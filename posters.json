@@ -794,5 +794,8 @@
   "signal-median-spike": 4.9,
   "hash-consistent-ring": 4.9,
   "hash-bloom-filter": 4.9,
-  "hash-merkle-proof": 4.9
+  "hash-merkle-proof": 4.9,
+  "pathfind-astar-grid": 4.9,
+  "pathfind-dijkstra-cost": 4.9,
+  "pathfind-quadtree-split": 4.9
 }
