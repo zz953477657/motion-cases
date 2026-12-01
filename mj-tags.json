@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 113
+   "count": 116
   },
   {
    "key": "shader",
@@ -114,7 +114,7 @@
   {
    "key": "spotlight",
    "zh": "暗场聚光",
-   "count": 55
+   "count": 56
   },
   {
    "key": "procedural",
@@ -1193,6 +1193,9 @@
   "three-csg-carve": [
    "3d-render"
   ],
+  "three-cube-probe": [
+   "3d-render"
+  ],
   "three-curtain-wall": [
    "shader",
    "3d-render"
@@ -1344,6 +1347,10 @@
   "three-shadow-cast": [
    "3d-render"
   ],
+  "three-shadow-softness": [
+   "3d-render",
+   "spotlight"
+  ],
   "three-site-plan": [
    "3d-render"
   ],
@@ -1374,6 +1381,9 @@
    "low-poly"
   ],
   "three-texture-scroll": [
+   "3d-render"
+  ],
+  "three-three-point-light": [
    "3d-render"
   ],
   "three-track-chain": [

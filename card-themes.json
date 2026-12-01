@@ -5147,6 +5147,22 @@
    }
   ]
  },
+ "three-cube-probe": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "three-curtain-wall": {
   "themes": [
    {
@@ -5851,6 +5867,22 @@
    }
   ]
  },
+ "three-shadow-softness": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "three-site-plan": {
   "themes": [
    {
@@ -5996,6 +6028,22 @@
   ]
  },
  "three-texture-scroll": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "three-three-point-light": {
   "themes": [
    {
     "mode": "freeform",

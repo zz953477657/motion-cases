@@ -713,5 +713,8 @@
  "three-generative-sculpture": 2.8,
  "anim-easing-compare": 2.4,
  "anim-interp-curves": 2.4,
- "anim-time-remap": 2.6
+ "anim-time-remap": 2.6,
+ "three-shadow-softness": 2.5,
+ "three-cube-probe": 2.5,
+ "three-three-point-light": 4.3
 }
