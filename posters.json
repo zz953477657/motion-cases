@@ -731,5 +731,8 @@
  "ink-vortex": 3.0,
  "three-dof-layers": 2.4,
  "three-lens-distortion": 2.6,
- "three-chromatic-aberration": 3.2
+ "three-chromatic-aberration": 3.2,
+ "mat-weathering": 3.4,
+ "mat-growth": 3.4,
+ "mat-fade": 3.4
 }

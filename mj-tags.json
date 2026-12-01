@@ -9,7 +9,7 @@
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 43
+   "count": 46
   },
   {
    "key": "physics",
@@ -1113,10 +1113,19 @@
   "mat-chrome-orb": [
    "shader"
   ],
+  "mat-fade": [
+   "shader"
+  ],
   "mat-glass-dispersion": [
    "shader"
   ],
+  "mat-growth": [
+   "shader"
+  ],
   "mat-lava-flow": [
+   "shader"
+  ],
+  "mat-weathering": [
    "shader"
   ],
   "math-construction": [
