@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 32
+   "count": 31
   },
   {
    "key": "impact",
@@ -89,17 +89,17 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 151
+   "count": 147
   },
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 119
+   "count": 122
   },
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 84
+   "count": 83
   },
   {
    "key": "glitch",
@@ -337,9 +337,6 @@
   "rm-gradient-scale-cut-text": [
    "kinetic-type"
   ],
-  "rm-infinite-marquee": [
-   "kinetic-type"
-  ],
   "rm-inline-highlight": [
    "kinetic-type"
   ],
@@ -419,9 +416,6 @@
    "kinetic-type"
   ],
   "rm-type-fossil": [
-   "kinetic-type"
-  ],
-  "rm-typed-split-wipe": [
    "kinetic-type"
   ],
   "rm-value-swap": [
@@ -525,9 +519,6 @@
    "glitch"
   ],
   "rm2-not-yet": [
-   "kinetic-type"
-  ],
-  "rm2-number-mosaic": [
    "kinetic-type"
   ],
   "rm2-period-drop": [
@@ -1057,9 +1048,6 @@
    "cinematic"
   ],
   "rm2-block-city": [
-   "cinematic"
-  ],
-  "rm2-caret-dolly": [
    "cinematic"
   ],
   "rm2-focus-pan-text": [
@@ -1873,9 +1861,6 @@
   "rm2-waterfall-chart": [
    "data-viz"
   ],
-  "rm2-x-followers-overview": [
-   "ui-mockup"
-  ],
   "signal-ema-lag": [
    "data-viz"
   ],
@@ -1885,6 +1870,12 @@
   "signal-moving-avg": [
    "data-viz"
   ],
+  "story-astar-vs-bfs": [
+   "data-viz"
+  ],
+  "story-bloom-filter": [
+   "data-viz"
+  ],
   "story-consistent-hash": [
    "data-viz"
   ],
@@ -1892,6 +1883,9 @@
    "physics"
   ],
   "story-huffman-coding": [
+   "data-viz"
+  ],
+  "story-median-vs-mean": [
    "data-viz"
   ],
   "tape-scroll-fixed-pointer": [
@@ -2075,9 +2069,6 @@
    "shader"
   ],
   "rm2-hyperspace": [
-   "kinetic-type"
-  ],
-  "rm2-paper-tear": [
    "kinetic-type"
   ],
   "rm2-path-ride": [

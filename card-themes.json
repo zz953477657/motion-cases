@@ -759,16 +759,6 @@
    }
   ]
  },
- "rm-infinite-marquee": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "scifi",
-    "name": "科幻概念",
-    "why": "同调：游戏·科技"
-   }
-  ]
- },
  "rm-inline-highlight": {
   "themes": [
    {
@@ -1054,22 +1044,6 @@
   ]
  },
  "rm-type-fossil": {
-  "themes": [
-   {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
-   }
-  ]
- },
- "rm-typed-split-wipe": {
   "themes": [
    {
     "mode": "freeform",
@@ -1602,22 +1576,6 @@
   ]
  },
  "rm2-not-yet": {
-  "themes": [
-   {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
-   }
-  ]
- },
- "rm2-number-mosaic": {
   "themes": [
    {
     "mode": "freeform",
@@ -4444,22 +4402,6 @@
     "theme": "scene",
     "name": "纪实图鉴",
     "why": "同调：知识科普"
-   }
-  ]
- },
- "rm2-caret-dolly": {
-  "themes": [
-   {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8549,22 +8491,6 @@
    }
   ]
  },
- "rm2-x-followers-overview": {
-  "themes": [
-   {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
-   }
-  ]
- },
  "signal-ema-lag": {
   "themes": [
    {
@@ -8613,6 +8539,38 @@
    }
   ]
  },
+ "story-astar-vs-bfs": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "story-bloom-filter": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "story-consistent-hash": {
   "themes": [
    {
@@ -8646,6 +8604,22 @@
   ]
  },
  "story-huffman-coding": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "story-median-vs-mean": {
   "themes": [
    {
     "mode": "freeform",
@@ -9686,22 +9660,6 @@
   ]
  },
  "rm2-hyperspace": {
-  "themes": [
-   {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "freeform",
-    "theme": "bold",
-    "name": "大胆鲜明",
-    "why": "按这一类的内容气质挑的调子"
-   }
-  ]
- },
- "rm2-paper-tear": {
   "themes": [
    {
     "mode": "freeform",

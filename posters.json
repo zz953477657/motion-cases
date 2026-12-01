@@ -806,5 +806,8 @@
   "ode-sir-epidemic": 4.9,
   "story-euler-vs-rk4": 12.5,
   "story-consistent-hash": 12.5,
-  "story-huffman-coding": 12.5
+  "story-huffman-coding": 12.5,
+  "story-astar-vs-bfs": 12.5,
+  "story-bloom-filter": 12.5,
+  "story-median-vs-mean": 12.5
 }
