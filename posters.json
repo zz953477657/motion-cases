@@ -816,5 +816,6 @@
   "story-mercator-distortion": 12.5,
   "story-rle-compression": 12.5,
   "story-dijkstra-detour": 12.5,
-  "story-undersea-packet": 18.5
+  "story-undersea-packet": 18.5,
+  "story-reversible-time": 18.5
 }
