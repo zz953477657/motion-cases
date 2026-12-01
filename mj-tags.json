@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 127
+   "count": 129
   },
   {
    "key": "shader",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 95
+   "count": 96
   },
   {
    "key": "ui-mockup",
@@ -1657,6 +1657,15 @@
   ],
   "flow-topology-heal": [
    "data-viz"
+  ],
+  "map-dot-cluster": [
+   "data-viz"
+  ],
+  "map-projection-morph": [
+   "3d-render"
+  ],
+  "map-route-arcs": [
+   "3d-render"
   ],
   "needle-sweep-selftest": [
    "data-viz"

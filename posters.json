@@ -776,5 +776,8 @@
  "data-calendar-heat": 4.95,
  "interaction-state-machine": 4.9,
  "interaction-drag-snap": 4.9,
- "interaction-stepper-flow": 4.9
+ "interaction-stepper-flow": 4.9,
+ "map-projection-morph": 4.9,
+ "map-route-arcs": 4.9,
+ "map-dot-cluster": 4.9
 }
