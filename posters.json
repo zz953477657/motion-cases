@@ -764,5 +764,8 @@
  "data-sunburst-share": 4.9,
  "data-force-graph": 4.92,
  "data-parallel-coords": 4.9,
- "data-dist-drift": 4.95
+ "data-dist-drift": 4.95,
+ "data-funnel-drop": 4.9,
+ "data-circle-pack": 4.9,
+ "data-bubble-scale": 4.9
 }
