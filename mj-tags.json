@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 110
+   "count": 113
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 41
+   "count": 42
   },
   {
    "key": "physics",
@@ -1228,7 +1228,14 @@
   "three-gear-train": [
    "3d-render"
   ],
+  "three-generative-sculpture": [
+   "shader",
+   "3d-render"
+  ],
   "three-god-rays": [
+   "3d-render"
+  ],
+  "three-graph-network": [
    "3d-render"
   ],
   "three-grass-field": [
@@ -1238,6 +1245,9 @@
    "3d-render"
   ],
   "three-helix-scaffold": [
+   "3d-render"
+  ],
+  "three-ifs-fern": [
    "3d-render"
   ],
   "three-interior-light": [

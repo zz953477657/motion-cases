@@ -707,5 +707,8 @@
  "three-linkage": 2.2,
  "three-crack-field": 3.2,
  "three-normal-detail": 3.0,
- "three-displace-variants": 2.6
+ "three-displace-variants": 2.6,
+ "three-ifs-fern": 3.4,
+ "three-graph-network": 3.0,
+ "three-generative-sculpture": 2.8
 }
