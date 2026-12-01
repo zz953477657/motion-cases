@@ -747,7 +747,10 @@
  "type-kerning-sweep": 2.8,
  "type-weight-steps": 2.6,
  "type-optical-size": 3.4,
- "audio-waveform": 3.0,
- "audio-spectrum": 3.0,
- "audio-beat-grid": 2.48
+ "audio-waveform": 2.53,
+ "audio-spectrum": 2.07,
+ "audio-beat-grid": 2.5,
+ "flow-packet-travel": 2.4,
+ "flow-topology-heal": 2.02,
+ "flow-queue-buffer": 1.6
 }

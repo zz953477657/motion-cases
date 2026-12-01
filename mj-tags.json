@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 74
+   "count": 77
   },
   {
    "key": "ui-mockup",
@@ -1575,6 +1575,15 @@
    "data-viz"
   ],
   "changelog-scroll-brake": [
+   "data-viz"
+  ],
+  "flow-packet-travel": [
+   "data-viz"
+  ],
+  "flow-queue-buffer": [
+   "data-viz"
+  ],
+  "flow-topology-heal": [
    "data-viz"
   ],
   "needle-sweep-selftest": [
