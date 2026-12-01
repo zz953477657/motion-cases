@@ -797,5 +797,8 @@
   "hash-merkle-proof": 4.9,
   "pathfind-astar-grid": 4.9,
   "pathfind-dijkstra-cost": 4.9,
-  "pathfind-quadtree-split": 4.9
+  "pathfind-quadtree-split": 4.9,
+  "geom-convex-hull": 4.9,
+  "geom-line-clip": 4.9,
+  "geom-de-casteljau": 3.2
 }

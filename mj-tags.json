@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 111
+   "count": 114
   },
   {
    "key": "ui-mockup",
@@ -1674,6 +1674,15 @@
    "data-viz"
   ],
   "flow-topology-heal": [
+   "data-viz"
+  ],
+  "geom-convex-hull": [
+   "data-viz"
+  ],
+  "geom-de-casteljau": [
+   "data-viz"
+  ],
+  "geom-line-clip": [
    "data-viz"
   ],
   "hash-bloom-filter": [
