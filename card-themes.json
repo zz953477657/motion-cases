@@ -7685,6 +7685,54 @@
    }
   ]
  },
+ "anim-easing-compare": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "anim-interp-curves": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "anim-time-remap": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "barn-door-split": {
   "themes": [
    {

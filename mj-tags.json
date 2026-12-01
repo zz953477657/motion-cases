@@ -89,12 +89,12 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 151
+   "count": 153
   },
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 71
+   "count": 72
   },
   {
    "key": "ui-mockup",
@@ -1691,6 +1691,15 @@
   "vk-iso": [
    "3d-render",
    "minimal-vector"
+  ],
+  "anim-easing-compare": [
+   "kinetic-type"
+  ],
+  "anim-interp-curves": [
+   "data-viz"
+  ],
+  "anim-time-remap": [
+   "kinetic-type"
   ],
   "barn-door-split": [
    "kinetic-type"

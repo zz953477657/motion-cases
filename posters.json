@@ -710,5 +710,8 @@
  "three-displace-variants": 2.6,
  "three-ifs-fern": 3.4,
  "three-graph-network": 3.0,
- "three-generative-sculpture": 2.8
+ "three-generative-sculpture": 2.8,
+ "anim-easing-compare": 2.4,
+ "anim-interp-curves": 2.4,
+ "anim-time-remap": 2.6
 }
