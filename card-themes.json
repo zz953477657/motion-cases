@@ -2,12 +2,6 @@
  "brand-ink-open": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "gov_service",
-    "name": "政企服务",
-    "why": "同调：政务商务"
-   },
-   {
     "mode": "handdraw",
     "theme": "flatvector",
     "name": "扁平矢量",
@@ -502,37 +496,11 @@
  "canvas-chalk-smear": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "health_watercolor",
+    "name": "健康水彩",
+    "why": "同调：健康医疗·知识科普"
    },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
-   }
-  ]
- },
- "canvas-riso-overprint": {
-  "themes": [
-   {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
-   }
-  ]
- },
- "countdown-arc-scatter": {
-  "themes": [
    {
     "mode": "handdraw",
     "theme": "gradient",
@@ -541,27 +509,27 @@
    }
   ]
  },
+ "canvas-riso-overprint": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "neon",
+    "name": "霓虹赛博",
+    "why": "同调：夜店·游戏"
+   }
+  ]
+ },
+ "countdown-arc-scatter": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "neon",
+    "name": "霓虹赛博",
+    "why": "同调：夜店·游戏"
+   }
+  ]
+ },
  "error-retype": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "neon",
-    "name": "霓虹赛博",
-    "why": "同调：夜店·游戏"
-   }
-  ]
- },
- "flying-words": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "neon",
-    "name": "霓虹赛博",
-    "why": "同调：夜店·游戏"
-   }
-  ]
- },
- "font-weight-pump": {
   "themes": [
    {
     "mode": "handdraw",
@@ -571,13 +539,33 @@
    }
   ]
  },
- "glitch-cycle": {
+ "flying-words": {
   "themes": [
    {
     "mode": "handdraw",
     "theme": "anime",
     "name": "日系动漫",
     "why": "同调：二次元·同人"
+   }
+  ]
+ },
+ "font-weight-pump": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "anime",
+    "name": "日系动漫",
+    "why": "同调：二次元·同人"
+   }
+  ]
+ },
+ "glitch-cycle": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "uscartoon",
+    "name": "美式卡通",
+    "why": "同调：IP·广告"
    }
   ]
  },
@@ -585,33 +573,13 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "anime",
-    "name": "日系动漫",
-    "why": "同调：二次元·同人"
+    "theme": "uscartoon",
+    "name": "美式卡通",
+    "why": "同调：IP·广告"
    }
   ]
  },
  "insp-type-marquee-emotion": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "uscartoon",
-    "name": "美式卡通",
-    "why": "同调：IP·广告"
-   }
-  ]
- },
- "karaoke-fill-sync": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "uscartoon",
-    "name": "美式卡通",
-    "why": "同调：IP·广告"
-   }
-  ]
- },
- "lead-word-zoom-assemble": {
   "themes": [
    {
     "mode": "handdraw",
@@ -621,13 +589,43 @@
    }
   ]
  },
- "letter-drop-physics": {
+ "karaoke-fill-sync": {
   "themes": [
    {
     "mode": "handdraw",
     "theme": "pixel",
     "name": "像素艺术",
     "why": "同调：NFT·怀旧"
+   }
+  ]
+ },
+ "layout-text-justify": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "同调：NFT·怀旧"
+   }
+  ]
+ },
+ "lead-word-zoom-assemble": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "lowpoly",
+    "name": "低多边形",
+    "why": "同调：壁纸·游戏"
+   }
+  ]
+ },
+ "letter-drop-physics": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "lowpoly",
+    "name": "低多边形",
+    "why": "同调：壁纸·游戏"
    }
   ]
  },
@@ -635,25 +633,19 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "pixel",
-    "name": "像素艺术",
-    "why": "同调：NFT·怀旧"
+    "theme": "monet",
+    "name": "印象派",
+    "why": "同调：展览·文艺"
    }
   ]
  },
  "p5-word-cloud": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "monet",
+    "name": "印象派",
+    "why": "同调：展览·文艺"
    }
   ]
  },
@@ -661,9 +653,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "lowpoly",
-    "name": "低多边形",
-    "why": "同调：壁纸·游戏"
+    "theme": "cubism",
+    "name": "立体主义",
+    "why": "同调：创意·封面"
    }
   ]
  },
@@ -671,53 +663,13 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "lowpoly",
-    "name": "低多边形",
-    "why": "同调：壁纸·游戏"
+    "theme": "cubism",
+    "name": "立体主义",
+    "why": "同调：创意·封面"
    }
   ]
  },
  "pill-slot-cycle": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "monet",
-    "name": "印象派",
-    "why": "同调：展览·文艺"
-   }
-  ]
- },
- "rc-kerning-snap": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "monet",
-    "name": "印象派",
-    "why": "同调：展览·文艺"
-   }
-  ]
- },
- "rc-period-drop": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "cubism",
-    "name": "立体主义",
-    "why": "同调：创意·封面"
-   }
-  ]
- },
- "rm-blur-out-up": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "cubism",
-    "name": "立体主义",
-    "why": "同调：创意·封面"
-   }
-  ]
- },
- "rm-caret-swap": {
   "themes": [
    {
     "mode": "handdraw",
@@ -727,7 +679,7 @@
    }
   ]
  },
- "rm-centered-word-build": {
+ "rc-kerning-snap": {
   "themes": [
    {
     "mode": "handdraw",
@@ -737,7 +689,7 @@
    }
   ]
  },
- "rm-extrude-pop": {
+ "rc-period-drop": {
   "themes": [
    {
     "mode": "handdraw",
@@ -747,7 +699,7 @@
    }
   ]
  },
- "rm-fade-through": {
+ "rm-blur-out-up": {
   "themes": [
    {
     "mode": "handdraw",
@@ -757,7 +709,7 @@
    }
   ]
  },
- "rm-fog-rise": {
+ "rm-caret-swap": {
   "themes": [
    {
     "mode": "handdraw",
@@ -767,7 +719,7 @@
    }
   ]
  },
- "rm-gooey-morph": {
+ "rm-centered-word-build": {
   "themes": [
    {
     "mode": "handdraw",
@@ -777,13 +729,53 @@
    }
   ]
  },
- "rm-gradient-scale-cut-text": {
+ "rm-extrude-pop": {
   "themes": [
    {
     "mode": "handdraw",
     "theme": "fairytale",
     "name": "童话梦幻",
     "why": "同调：儿童·游戏"
+   }
+  ]
+ },
+ "rm-fade-through": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "fairytale",
+    "name": "童话梦幻",
+    "why": "同调：儿童·游戏"
+   }
+  ]
+ },
+ "rm-fog-rise": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "scifi",
+    "name": "科幻概念",
+    "why": "同调：游戏·科技"
+   }
+  ]
+ },
+ "rm-gooey-morph": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "scifi",
+    "name": "科幻概念",
+    "why": "同调：游戏·科技"
+   }
+  ]
+ },
+ "rm-gradient-scale-cut-text": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "lianhuanhua",
+    "name": "连环画",
+    "why": "同调：封面·怀旧"
    }
   ]
  },
@@ -791,53 +783,13 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "fairytale",
-    "name": "童话梦幻",
-    "why": "同调：儿童·游戏"
+    "theme": "lianhuanhua",
+    "name": "连环画",
+    "why": "同调：封面·怀旧"
    }
   ]
  },
  "rm-inline-highlight": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "scifi",
-    "name": "科幻概念",
-    "why": "同调：游戏·科技"
-   }
-  ]
- },
- "rm-inline-pill-takeover": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "scifi",
-    "name": "科幻概念",
-    "why": "同调：游戏·科技"
-   }
-  ]
- },
- "rm-inline-word-roll": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "lianhuanhua",
-    "name": "连环画",
-    "why": "同调：封面·怀旧"
-   }
-  ]
- },
- "rm-kinetic-center-build": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "lianhuanhua",
-    "name": "连环画",
-    "why": "同调：封面·怀旧"
-   }
-  ]
- },
- "rm-kinetic-morph-text": {
   "themes": [
    {
     "mode": "handdraw",
@@ -847,13 +799,53 @@
    }
   ]
  },
- "rm-line-by-line-slide": {
+ "rm-inline-pill-takeover": {
   "themes": [
    {
     "mode": "handdraw",
     "theme": "munch",
     "name": "表现主义",
     "why": "同调：情绪·海报"
+   }
+  ]
+ },
+ "rm-inline-word-roll": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "munch",
+    "name": "表现主义",
+    "why": "同调：情绪·海报"
+   }
+  ]
+ },
+ "rm-kinetic-center-build": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "matisse",
+    "name": "野兽派剪纸",
+    "why": "同调：品牌·封面"
+   }
+  ]
+ },
+ "rm-kinetic-morph-text": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "matisse",
+    "name": "野兽派剪纸",
+    "why": "同调：品牌·封面"
+   }
+  ]
+ },
+ "rm-line-by-line-slide": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "haring",
+    "name": "线条涂鸦",
+    "why": "同调：公益·活力"
    }
   ]
  },
@@ -861,9 +853,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "munch",
-    "name": "表现主义",
-    "why": "同调：情绪·海报"
+    "theme": "haring",
+    "name": "线条涂鸦",
+    "why": "同调：公益·活力"
    }
   ]
  },
@@ -871,15 +863,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "energy",
-    "name": "高能醒目",
-    "why": "同调：健康医疗·金句观点"
+    "theme": "minimal",
+    "name": "极简哲学",
+    "why": "同调：金句观点"
    },
    {
     "mode": "handdraw",
-    "theme": "matisse",
-    "name": "野兽派剪纸",
-    "why": "同调：品牌·封面"
+    "theme": "ghibli",
+    "name": "治愈动画",
+    "why": "同调：故事·旅行"
    }
   ]
  },
@@ -887,9 +879,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "matisse",
-    "name": "野兽派剪纸",
-    "why": "同调：品牌·封面"
+    "theme": "silhouette",
+    "name": "剪影童书",
+    "why": "同调：封面·睡前"
    }
   ]
  },
@@ -897,9 +889,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "haring",
-    "name": "线条涂鸦",
-    "why": "同调：公益·活力"
+    "theme": "botanical",
+    "name": "植物科学绘",
+    "why": "同调：家居·文艺"
    }
   ]
  },
@@ -907,9 +899,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "haring",
-    "name": "线条涂鸦",
-    "why": "同调：公益·活力"
+    "theme": "foodillu",
+    "name": "美食手绘",
+    "why": "同调：生活·菜谱"
    }
   ]
  },
@@ -917,9 +909,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "ghibli",
-    "name": "治愈动画",
-    "why": "同调：故事·旅行"
+    "theme": "doodle",
+    "name": "涂鸦手账",
+    "why": "同调：可爱·手账"
    }
   ]
  },
@@ -933,9 +925,9 @@
    },
    {
     "mode": "handdraw",
-    "theme": "silhouette",
-    "name": "剪影童书",
-    "why": "同调：封面·睡前"
+    "theme": "vintageposter",
+    "name": "复古宣传画",
+    "why": "同调：品牌·复古"
    }
   ]
  },
@@ -943,9 +935,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "botanical",
-    "name": "植物科学绘",
-    "why": "同调：家居·文艺"
+    "theme": "infographic",
+    "name": "信息图扁平",
+    "why": "同调：商务·报告"
    }
   ]
  },
@@ -953,9 +945,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "foodillu",
-    "name": "美食手绘",
-    "why": "同调：生活·菜谱"
+    "theme": "infographic",
+    "name": "信息图扁平",
+    "why": "同调：商务·报告"
    }
   ]
  },
@@ -963,9 +955,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "doodle",
-    "name": "涂鸦手账",
-    "why": "同调：可爱·手账"
+    "theme": "mapillu",
+    "name": "手绘地图",
+    "why": "同调：城市·导览"
    }
   ]
  },
@@ -973,9 +965,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "vintageposter",
-    "name": "复古宣传画",
-    "why": "同调：品牌·复古"
+    "theme": "mapillu",
+    "name": "手绘地图",
+    "why": "同调：城市·导览"
    }
   ]
  },
@@ -983,9 +975,9 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "infographic",
-    "name": "信息图扁平",
-    "why": "同调：商务·报告"
+    "theme": "emblem",
+    "name": "矢量徽章",
+    "why": "同调：logo·品牌"
    }
   ]
  },
@@ -993,53 +985,13 @@
   "themes": [
    {
     "mode": "handdraw",
-    "theme": "infographic",
-    "name": "信息图扁平",
-    "why": "同调：商务·报告"
+    "theme": "emblem",
+    "name": "矢量徽章",
+    "why": "同调：logo·品牌"
    }
   ]
  },
  "rm-shimmer-sweep": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "mapillu",
-    "name": "手绘地图",
-    "why": "同调：城市·导览"
-   }
-  ]
- },
- "rm-short-slide-down": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "mapillu",
-    "name": "手绘地图",
-    "why": "同调：城市·导览"
-   }
-  ]
- },
- "rm-short-slide-right": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "emblem",
-    "name": "矢量徽章",
-    "why": "同调：logo·品牌"
-   }
-  ]
- },
- "rm-spring-scale-in": {
-  "themes": [
-   {
-    "mode": "handdraw",
-    "theme": "emblem",
-    "name": "矢量徽章",
-    "why": "同调：logo·品牌"
-   }
-  ]
- },
- "rm-squeeze-in": {
   "themes": [
    {
     "mode": "handdraw",
@@ -1049,7 +1001,7 @@
    }
   ]
  },
- "rm-staggered-fade-up": {
+ "rm-short-slide-down": {
   "themes": [
    {
     "mode": "handdraw",
@@ -1059,13 +1011,77 @@
    }
   ]
  },
- "rm-strikethrough-replace": {
+ "rm-short-slide-right": {
   "themes": [
    {
     "mode": "handdraw",
     "theme": "seurat",
     "name": "点彩派",
     "why": "同调：文创·艺术"
+   }
+  ]
+ },
+ "rm-spring-scale-in": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "rm-squeeze-in": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "rm-staggered-fade-up": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "rm-strikethrough-replace": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -1169,15 +1185,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "pencil_note",
-    "name": "铅笔笔记",
-    "why": "同调：知识科普"
-   },
-   {
-    "mode": "image",
-    "theme": "outdoor",
-    "name": "户外清单",
-    "why": "同调：知识科普"
+    "theme": "brain_break",
+    "name": "轻松有趣",
+    "why": "同调：知识科普·金句观点"
    }
   ]
  },
@@ -1335,8 +1345,8 @@
    },
    {
     "mode": "image",
-    "theme": "minimal",
-    "name": "极简哲学",
+    "theme": "cinematic",
+    "name": "诗意电影",
     "why": "同调：金句观点"
    }
   ]
@@ -1360,10 +1370,16 @@
  "rm2-flow-arrow": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "zhuzhuang",
-    "name": "成长柱图",
-    "why": "同调：数据盘点"
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -1669,9 +1685,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "sleep_memory",
-    "name": "理性严谨",
-    "why": "同调：健康医疗·知识科普"
+    "theme": "energy",
+    "name": "高能醒目",
+    "why": "同调：健康医疗·金句观点"
    }
   ]
  },
@@ -1727,21 +1743,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "letters3d",
-    "name": "立体大字",
-    "why": "同调：工业科技·知识科普"
-   },
-   {
-    "mode": "image",
-    "theme": "chalkboard",
-    "name": "粉笔黑板",
+    "theme": "botanical",
+    "name": "博物手绘",
     "why": "同调：知识科普"
    },
    {
     "mode": "image",
-    "theme": "ai_skill",
-    "name": "潮流拼贴",
-    "why": "同调：工业科技·知识科普"
+    "theme": "health_watercolor",
+    "name": "健康水彩",
+    "why": "同调：健康医疗·知识科普"
    }
   ]
  },
@@ -1749,8 +1759,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "flattravel",
-    "name": "扁平海报",
+    "theme": "hongqian",
+    "name": "红便签",
     "why": "同调：产品图书"
    }
   ]
@@ -1759,9 +1769,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "sleep_memory",
-    "name": "理性严谨",
-    "why": "同调：健康医疗·知识科普"
+    "theme": "med_flat",
+    "name": "医学图解",
+    "why": "同调：健康医疗"
    }
   ]
  },
@@ -1811,8 +1821,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "quanjing",
-    "name": "写实工厂",
+    "theme": "jinshu",
+    "name": "金属工业",
     "why": "同调：工业科技"
    }
   ]
@@ -1917,15 +1927,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "blueprint",
-    "name": "线描图鉴",
+    "theme": "learning",
+    "name": "清爽科普",
     "why": "同调：工业科技·知识科普"
-   },
-   {
-    "mode": "image",
-    "theme": "life_entry",
-    "name": "童趣极简",
-    "why": "同调：知识科普"
    }
   ]
  },
@@ -2076,16 +2080,6 @@
  "type-shimmer-sweep": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "jinshu",
-    "name": "金属工业",
-    "why": "同调：工业科技"
-   }
-  ]
- },
- "type-weight-steps": {
-  "themes": [
-   {
     "mode": "freeform",
     "theme": "serious-dark",
     "name": "严肃深色",
@@ -2096,6 +2090,16 @@
     "theme": "swiss",
     "name": "瑞士网格",
     "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "type-weight-steps": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "brain_break",
+    "name": "轻松有趣",
+    "why": "同调：知识科普·金句观点"
    }
   ]
  },
@@ -2143,8 +2147,8 @@
    },
    {
     "mode": "image",
-    "theme": "botanical",
-    "name": "博物手绘",
+    "theme": "doodle",
+    "name": "随手涂鸦",
     "why": "同调：知识科普"
    },
    {
@@ -2303,8 +2307,8 @@
    },
    {
     "mode": "image",
-    "theme": "health_watercolor",
-    "name": "健康水彩",
+    "theme": "sleep_memory",
+    "name": "理性严谨",
     "why": "同调：健康医疗·知识科普"
    },
    {
@@ -2325,15 +2329,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "howto_retro",
-    "name": "复古教程",
-    "why": "同调：流程步骤·知识科普"
-   },
-   {
-    "mode": "image",
-    "theme": "life_entry",
-    "name": "童趣极简",
-    "why": "同调：知识科普"
+    "theme": "focus",
+    "name": "冷峻反思",
+    "why": "同调：知识科普·金句观点"
    }
   ]
  },
@@ -2343,12 +2341,6 @@
     "mode": "image",
     "theme": "cascade",
     "name": "裂变星图",
-    "why": "同调：流程步骤"
-   },
-   {
-    "mode": "image",
-    "theme": "serif_timeline",
-    "name": "时间轴",
     "why": "同调：流程步骤"
    }
   ]
@@ -2383,9 +2375,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "howto_retro",
-    "name": "复古教程",
-    "why": "同调：流程步骤·知识科普"
+    "theme": "focus",
+    "name": "冷峻反思",
+    "why": "同调：知识科普·金句观点"
    }
   ]
  },
@@ -2403,9 +2395,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "jinshu",
-    "name": "金属工业",
-    "why": "同调：工业科技"
+    "theme": "med_flat",
+    "name": "医学图解",
+    "why": "同调：健康医疗"
    }
   ]
  },
@@ -2964,12 +2956,6 @@
  "vk-silhouette": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "cinematic",
-    "name": "诗意电影",
-    "why": "同调：金句观点"
-   },
-   {
     "mode": "handdraw",
     "theme": "silhouette",
     "name": "剪影童书",
@@ -3190,12 +3176,6 @@
  "bezier-source-converge-merge": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "life_entry",
-    "name": "童趣极简",
-    "why": "同调：知识科普"
-   },
-   {
     "mode": "handdraw",
     "theme": "artdeco",
     "name": "装饰艺术",
@@ -3329,6 +3309,32 @@
    }
   ]
  },
+ "layout-flip-reflow": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "hongqian",
+    "name": "红便签",
+    "why": "同调：产品图书"
+   }
+  ]
+ },
+ "layout-masonry-pack": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "us_editorial",
+    "name": "美式复古",
+    "why": "同调：文化历史·金句观点"
+   },
+   {
+    "mode": "image",
+    "theme": "urban_sport",
+    "name": "街头潮酷",
+    "why": "同调：健康医疗·金句观点"
+   }
+  ]
+ },
  "list-reveal": {
   "themes": [
    {
@@ -3381,8 +3387,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "blueprint",
-    "name": "线描图鉴",
+    "theme": "ai_skill",
+    "name": "潮流拼贴",
     "why": "同调：工业科技·知识科普"
    }
   ]
@@ -3417,9 +3423,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "data_illus",
-    "name": "数据插画",
-    "why": "同调：数据盘点"
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -3455,15 +3467,15 @@
    },
    {
     "mode": "image",
-    "theme": "risk_alert",
-    "name": "暗黑警示",
-    "why": "同调：工业科技·知识科普"
+    "theme": "botanical",
+    "name": "博物手绘",
+    "why": "同调：知识科普"
    },
    {
     "mode": "image",
-    "theme": "chalkboard",
-    "name": "粉笔黑板",
-    "why": "同调：知识科普"
+    "theme": "blueprint",
+    "name": "线描图鉴",
+    "why": "同调：工业科技·知识科普"
    }
   ]
  },
@@ -3471,8 +3483,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "hongqian",
-    "name": "红便签",
+    "theme": "chenxianping",
+    "name": "衬线书评",
     "why": "同调：产品图书"
    }
   ]
@@ -3513,8 +3525,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "hongqian",
-    "name": "红便签",
+    "theme": "chenxianping",
+    "name": "衬线书评",
     "why": "同调：产品图书"
    }
   ]
@@ -3523,8 +3535,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "chenxianping",
-    "name": "衬线书评",
+    "theme": "jinjuping",
+    "name": "金句书评",
     "why": "同调：产品图书"
    }
   ]
@@ -3533,9 +3545,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "blueprint",
-    "name": "线描图鉴",
-    "why": "同调：工业科技·知识科普"
+    "theme": "focus",
+    "name": "冷峻反思",
+    "why": "同调：知识科普·金句观点"
    }
   ]
  },
@@ -3543,14 +3555,14 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "us_editorial",
-    "name": "美式复古",
-    "why": "同调：文化历史·金句观点"
+    "theme": "bold_type",
+    "name": "粗体大字",
+    "why": "同调：金句观点"
    },
    {
     "mode": "image",
-    "theme": "minimal",
-    "name": "极简哲学",
+    "theme": "cinematic",
+    "name": "诗意电影",
     "why": "同调：金句观点"
    }
   ]
@@ -3559,8 +3571,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "chenxianping",
-    "name": "衬线书评",
+    "theme": "jinjuping",
+    "name": "金句书评",
     "why": "同调：产品图书"
    }
   ]
@@ -3617,9 +3629,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "cartoon",
-    "name": "缤纷讲解",
-    "why": "同调：信息图表·流程步骤"
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -3659,8 +3677,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "jinjuping",
-    "name": "金句书评",
+    "theme": "shenchai",
+    "name": "单书深拆",
     "why": "同调：产品图书"
    }
   ]
@@ -3685,9 +3703,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "data_flat",
-    "name": "数据磁贴",
-    "why": "同调：数据盘点"
+    "theme": "shenchai",
+    "name": "单书深拆",
+    "why": "同调：产品图书"
    }
   ]
  },
@@ -3839,9 +3857,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "jinjuping",
-    "name": "金句书评",
-    "why": "同调：产品图书"
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -3881,9 +3905,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "shenchai",
-    "name": "单书深拆",
-    "why": "同调：产品图书"
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -3955,8 +3985,8 @@
    },
    {
     "mode": "image",
-    "theme": "linear_flow",
-    "name": "线性流程",
+    "theme": "serif_timeline",
+    "name": "时间轴",
     "why": "同调：流程步骤"
    }
   ]
@@ -4009,14 +4039,14 @@
    },
    {
     "mode": "image",
-    "theme": "linear_flow",
-    "name": "线性流程",
+    "theme": "serif_timeline",
+    "name": "时间轴",
     "why": "同调：流程步骤"
    },
    {
     "mode": "image",
-    "theme": "doodle_map",
-    "name": "涂鸦地图",
+    "theme": "nature_plan",
+    "name": "自然拼贴",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -4037,8 +4067,8 @@
    },
    {
     "mode": "image",
-    "theme": "botanical",
-    "name": "博物手绘",
+    "theme": "doodle",
+    "name": "随手涂鸦",
     "why": "同调：知识科普"
    },
    {
@@ -4062,12 +4092,6 @@
     "theme": "pin_cards",
     "name": "图钉卡片",
     "why": "就是这个画风的落地卡"
-   },
-   {
-    "mode": "image",
-    "theme": "nature_plan",
-    "name": "自然拼贴",
-    "why": "同调：流程步骤·知识科普"
    }
   ]
  },
@@ -4087,14 +4111,14 @@
    },
    {
     "mode": "image",
-    "theme": "serif_timeline",
-    "name": "时间轴",
-    "why": "同调：流程步骤"
+    "theme": "doodle_map",
+    "name": "涂鸦地图",
+    "why": "同调：流程步骤·知识科普"
    },
    {
     "mode": "image",
-    "theme": "howto_retro",
-    "name": "复古教程",
+    "theme": "nature_plan",
+    "name": "自然拼贴",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -4103,9 +4127,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "nature_plan",
-    "name": "自然拼贴",
-    "why": "同调：流程步骤·知识科普"
+    "theme": "outdoor_active",
+    "name": "户外活力",
+    "why": "同调：产品图书·知识科普"
    }
   ]
  },
@@ -4173,9 +4197,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "quanjing",
-    "name": "写实工厂",
-    "why": "同调：工业科技"
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -4288,10 +4318,16 @@
  "insp-porthole-cosmos": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "jinshu",
-    "name": "金属工业",
-    "why": "同调：工业科技"
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -4405,9 +4441,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "interview",
-    "name": "访谈对话",
-    "why": "同调：政务商务·知识科普"
+    "theme": "scene",
+    "name": "纪实图鉴",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -4478,16 +4514,10 @@
  "three-chromatic-aberration": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "news_clip",
+    "name": "剪报拼贴",
+    "why": "同调：文化历史"
    }
   ]
  },
@@ -4613,8 +4643,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "news_clip",
-    "name": "剪报拼贴",
+    "theme": "ink_poem",
+    "name": "水墨诗词",
     "why": "同调：文化历史"
    }
   ]
@@ -4666,16 +4696,16 @@
  "iso-parts-assemble": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "xunhuan",
+    "name": "卡通循环",
+    "why": "同调：流程步骤"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "doodle_map",
+    "name": "涂鸦地图",
+    "why": "同调：流程步骤·知识科普"
    }
   ]
  },
@@ -4794,16 +4824,10 @@
  "mat-fade": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "jinjuping",
+    "name": "金句书评",
+    "why": "同调：产品图书"
    }
   ]
  },
@@ -4858,16 +4882,10 @@
  "mat-weathering": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "ink_poem",
+    "name": "水墨诗词",
+    "why": "同调：文化历史"
    }
   ]
  },
@@ -4890,16 +4908,16 @@
  "mech-cam": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "blueprint",
+    "name": "线描图鉴",
+    "why": "同调：工业科技·知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "ai_skill",
+    "name": "潮流拼贴",
+    "why": "同调：工业科技·知识科普"
    }
   ]
  },
@@ -4938,16 +4956,10 @@
  "p5-drawing-machine": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "med_flat",
+    "name": "医学图解",
+    "why": "同调：健康医疗"
    }
   ]
  },
@@ -5131,9 +5143,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "cartoon",
-    "name": "缤纷讲解",
-    "why": "同调：信息图表·流程步骤"
+    "theme": "zhuomian",
+    "name": "商务桌面",
+    "why": "同调：信息图表·政务商务"
    }
   ]
  },
@@ -5141,8 +5153,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "jinjuping",
-    "name": "金句书评",
+    "theme": "shenchai",
+    "name": "单书深拆",
     "why": "同调：产品图书"
    }
   ]
@@ -5230,16 +5242,16 @@
  "three-building-section": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "chalkboard",
+    "name": "粉笔黑板",
+    "why": "同调：知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "interview",
+    "name": "访谈对话",
+    "why": "同调：政务商务·知识科普"
    }
   ]
  },
@@ -5278,32 +5290,26 @@
  "three-city-cutaway": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "doodleh",
+    "name": "豆豆讲堂",
+    "why": "同调：知识科普"
    }
   ]
  },
  "three-clip-section": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "isometric",
+    "name": "等距3D",
+    "why": "同调：信息图表·工业科技"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "ai_skill",
+    "name": "潮流拼贴",
+    "why": "同调：工业科技·知识科普"
    }
   ]
  },
@@ -5326,32 +5332,26 @@
  "three-cloth-selfcollide": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "doodleh",
+    "name": "豆豆讲堂",
+    "why": "同调：知识科普"
    }
   ]
  },
  "three-cloth-sim": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "chalkboard",
+    "name": "粉笔黑板",
+    "why": "同调：知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "interview",
+    "name": "访谈对话",
+    "why": "同调：政务商务·知识科普"
    }
   ]
  },
@@ -5422,16 +5422,16 @@
  "three-curtain-wall": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "zhuzhuang",
+    "name": "成长柱图",
+    "why": "同调：数据盘点"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "data_illus",
+    "name": "数据插画",
+    "why": "同调：数据盘点"
    }
   ]
  },
@@ -5502,16 +5502,16 @@
  "three-explode-view": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "pencil_note",
+    "name": "铅笔笔记",
+    "why": "同调：知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "doodle_map",
+    "name": "涂鸦地图",
+    "why": "同调：流程步骤·知识科普"
    }
   ]
  },
@@ -5582,16 +5582,28 @@
  "three-gear-train": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "letters3d",
+    "name": "立体大字",
+    "why": "同调：工业科技·知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "risk_alert",
+    "name": "暗黑警示",
+    "why": "同调：工业科技·知识科普"
+   },
+   {
+    "mode": "image",
+    "theme": "learning",
+    "name": "清爽科普",
+    "why": "同调：工业科技·知识科普"
+   },
+   {
+    "mode": "image",
+    "theme": "jinshu",
+    "name": "金属工业",
+    "why": "同调：工业科技"
    }
   ]
  },
@@ -5678,16 +5690,16 @@
  "three-helix-scaffold": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "isometric",
+    "name": "等距3D",
+    "why": "同调：信息图表·工业科技"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "quanjing",
+    "name": "写实工厂",
+    "why": "同调：工业科技"
    }
   ]
  },
@@ -5710,16 +5722,10 @@
  "three-interior-light": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "weisuo-general",
+    "name": "微缩世界",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -5790,32 +5796,32 @@
  "three-lattice-dome": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "weisuo-general",
+    "name": "微缩世界",
+    "why": "同调：知识科普"
    }
   ]
  },
  "three-lattice-tower": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "zhuzhuang",
+    "name": "成长柱图",
+    "why": "同调：数据盘点"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "data_flat",
+    "name": "数据磁贴",
+    "why": "同调：数据盘点"
+   },
+   {
+    "mode": "image",
+    "theme": "gov_report",
+    "name": "党政汇报",
+    "why": "同调：政务商务·数据盘点"
    }
   ]
  },
@@ -5886,16 +5892,10 @@
  "three-material-set": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "outdoor",
+    "name": "户外清单",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -5966,32 +5966,20 @@
  "three-origami-fold": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "gov_service",
+    "name": "政企服务",
+    "why": "同调：政务商务"
    }
   ]
  },
  "three-param-structure": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "gov_service",
+    "name": "政企服务",
+    "why": "同调：政务商务"
    }
   ]
  },
@@ -6158,16 +6146,10 @@
  "three-rope-swing": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "outdoor",
+    "name": "户外清单",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -6254,16 +6236,16 @@
  "three-skin-bend": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "blueprint",
+    "name": "线描图鉴",
+    "why": "同调：工业科技·知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "quanjing",
+    "name": "写实工厂",
+    "why": "同调：工业科技"
    }
   ]
  },
@@ -6430,64 +6412,58 @@
  "three-track-chain": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "step_list",
+    "name": "清单步骤",
+    "why": "同调：信息图表·流程步骤"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "cartoon",
+    "name": "缤纷讲解",
+    "why": "同调：信息图表·流程步骤"
    }
   ]
  },
  "three-tread-belt": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "learning",
+    "name": "清爽科普",
+    "why": "同调：工业科技·知识科普"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "jinshu",
+    "name": "金属工业",
+    "why": "同调：工业科技"
    }
   ]
  },
  "three-truss-bridge": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "life_entry",
+    "name": "童趣极简",
+    "why": "同调：知识科普"
    }
   ]
  },
  "three-twist-tower": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "gov_report",
+    "name": "党政汇报",
+    "why": "同调：政务商务·数据盘点"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "wealth",
+    "name": "清新商务",
+    "why": "同调：政务商务·数据盘点"
    }
   ]
  },
@@ -6510,16 +6486,10 @@
  "three-vertex-morph": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "life_entry",
+    "name": "童趣极简",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -6661,8 +6631,8 @@
    },
    {
     "mode": "image",
-    "theme": "doodle_map",
-    "name": "涂鸦地图",
+    "theme": "howto_retro",
+    "name": "复古教程",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -6670,20 +6640,32 @@
  "vb2-quanjing": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "gov_report",
-    "name": "党政汇报",
-    "why": "同调：政务商务·数据盘点"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
  "vb2-scene": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "brain_break",
-    "name": "轻松有趣",
-    "why": "同调：知识科普·金句观点"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -6965,6 +6947,38 @@
    }
   ]
  },
+ "algo-insertion-sort": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "algo-recursion-tree": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "audio-beat-grid": {
   "themes": [
    {
@@ -7017,9 +7031,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "zhuomian",
-    "name": "商务桌面",
-    "why": "同调：信息图表·政务商务"
+    "theme": "nutrition",
+    "name": "营养图鉴",
+    "why": "同调：信息图表·健康医疗"
    }
   ]
  },
@@ -7071,27 +7085,17 @@
    }
   ]
  },
- "needle-sweep-selftest": {
+ "data-boxplot-iqr": {
   "themes": [
    {
     "mode": "image",
-    "theme": "shenchai",
-    "name": "单书深拆",
-    "why": "同调：产品图书"
+    "theme": "doodleh",
+    "name": "豆豆讲堂",
+    "why": "同调：知识科普"
    }
   ]
  },
- "oscilloscope-stream": {
-  "themes": [
-   {
-    "mode": "image",
-    "theme": "zhuomian",
-    "name": "商务桌面",
-    "why": "同调：信息图表·政务商务"
-   }
-  ]
- },
- "p5-contour-lines": {
+ "data-dist-drift": {
   "themes": [
    {
     "mode": "freeform",
@@ -7104,6 +7108,176 @@
     "theme": "swiss",
     "name": "瑞士网格",
     "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "data-force-graph": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "data-parallel-coords": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "data-regression-fit": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "data-sunburst-share": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "weisuo-general",
+    "name": "微缩世界",
+    "why": "同调：知识科普"
+   }
+  ]
+ },
+ "flow-cache-hit-path": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "flow-packet-travel": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "flow-queue-buffer": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "flow-topology-heal": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "needle-sweep-selftest": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "oscilloscope-stream": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "p5-contour-lines": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "pencil_note",
+    "name": "铅笔笔记",
+    "why": "同调：知识科普"
+   },
+   {
+    "mode": "image",
+    "theme": "interview",
+    "name": "访谈对话",
+    "why": "同调：政务商务·知识科普"
    }
   ]
  },
@@ -7142,21 +7316,21 @@
  "rc-galton-stack": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "isometric",
-    "name": "等距3D",
-    "why": "同调：信息图表·工业科技"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
  "rm-animated-bar-chart": {
   "themes": [
-   {
-    "mode": "image",
-    "theme": "zhuzhuang",
-    "name": "成长柱图",
-    "why": "同调：数据盘点"
-   },
    {
     "mode": "image",
     "theme": "data_illus",
@@ -7165,9 +7339,9 @@
    },
    {
     "mode": "image",
-    "theme": "gov_report",
-    "name": "党政汇报",
-    "why": "同调：政务商务·数据盘点"
+    "theme": "data_flat",
+    "name": "数据磁贴",
+    "why": "同调：数据盘点"
    },
    {
     "mode": "image",
@@ -7255,20 +7429,20 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "xunhuan",
-    "name": "卡通循环",
+    "theme": "flow_purple",
+    "name": "发散卡片",
     "why": "同调：流程步骤"
-   },
-   {
-    "mode": "image",
-    "theme": "interview",
-    "name": "访谈对话",
-    "why": "同调：政务商务·知识科普"
    },
    {
     "mode": "image",
     "theme": "gov_report",
     "name": "党政汇报",
+    "why": "同调：政务商务·数据盘点"
+   },
+   {
+    "mode": "image",
+    "theme": "wealth",
+    "name": "清新商务",
     "why": "同调：政务商务·数据盘点"
    }
   ]
@@ -7341,9 +7515,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "brain_break",
-    "name": "轻松有趣",
-    "why": "同调：知识科普·金句观点"
+    "theme": "outdoor",
+    "name": "户外清单",
+    "why": "同调：知识科普"
    }
   ]
  },
@@ -7351,8 +7525,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "scene",
-    "name": "纪实图鉴",
+    "theme": "life_entry",
+    "name": "童趣极简",
     "why": "同调：知识科普"
    }
   ]
@@ -7376,10 +7550,16 @@
  "rm2-domino-run": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "focus",
-    "name": "冷峻反思",
-    "why": "同调：知识科普·金句观点"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7387,9 +7567,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "interview",
-    "name": "访谈对话",
-    "why": "同调：政务商务·知识科普"
+    "theme": "gov_service",
+    "name": "政企服务",
+    "why": "同调：政务商务"
    }
   ]
  },
@@ -7428,10 +7608,16 @@
  "rm2-figure-to-label": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "shenchai",
-    "name": "单书深拆",
-    "why": "同调：产品图书"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7439,8 +7625,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "flow_purple",
-    "name": "发散卡片",
+    "theme": "linear_flow",
+    "name": "线性流程",
     "why": "同调：流程步骤"
    }
   ]
@@ -7448,10 +7634,16 @@
  "rm2-galton-stack": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "doodleh",
-    "name": "豆豆讲堂",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7523,14 +7715,14 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "step_list",
-    "name": "清单步骤",
+    "theme": "felt_notes",
+    "name": "毡板便签",
     "why": "同调：信息图表·流程步骤"
    },
    {
     "mode": "image",
-    "theme": "sanlan",
-    "name": "三栏图表",
+    "theme": "kapian",
+    "name": "卡片网格",
     "why": "同调：信息图表"
    },
    {
@@ -7560,10 +7752,16 @@
  "rm2-pixel-bars": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "ink_poem",
-    "name": "水墨诗词",
-    "why": "同调：文化历史"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7593,8 +7791,8 @@
    },
    {
     "mode": "image",
-    "theme": "health_watercolor",
-    "name": "健康水彩",
+    "theme": "sleep_memory",
+    "name": "理性严谨",
     "why": "同调：健康医疗·知识科普"
    }
   ]
@@ -7602,30 +7800,48 @@
  "rm2-radial-bars": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "doodleh",
-    "name": "豆豆讲堂",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
  "rm2-rank-climb": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "weisuo-general",
-    "name": "微缩世界",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
  "rm2-ridgeline": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "weisuo-general",
-    "name": "微缩世界",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7712,10 +7928,16 @@
  "rm2-streamgraph": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "focus",
-    "name": "冷峻反思",
-    "why": "同调：知识科普·金句观点"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7738,10 +7960,16 @@
  "rm2-treemap-split": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "outdoor",
-    "name": "户外清单",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7758,10 +7986,16 @@
  "rm2-venn-merge": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "outdoor",
-    "name": "户外清单",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7769,9 +8003,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "nutrition",
-    "name": "营养图鉴",
-    "why": "同调：信息图表·健康医疗"
+    "theme": "energy",
+    "name": "高能醒目",
+    "why": "同调：健康医疗·金句观点"
    }
   ]
  },
@@ -7826,10 +8060,16 @@
  "unit-dot-swarm-regroup": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "med_flat",
-    "name": "医学图解",
-    "why": "同调：健康医疗"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -7846,12 +8086,6 @@
     "theme": "altitude-blue",
     "name": "高空云霄",
     "why": "配色/情绪同调：高空云霄"
-   },
-   {
-    "mode": "image",
-    "theme": "doodle",
-    "name": "随手涂鸦",
-    "why": "同调：知识科普"
    },
    {
     "mode": "image",
@@ -7877,8 +8111,8 @@
    },
    {
     "mode": "image",
-    "theme": "felt_notes",
-    "name": "毡板便签",
+    "theme": "pin_cards",
+    "name": "图钉卡片",
     "why": "同调：信息图表·流程步骤"
    },
    {
@@ -7997,21 +8231,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "doodle",
-    "name": "随手涂鸦",
-    "why": "同调：知识科普"
-   },
-   {
-    "mode": "image",
     "theme": "mindmap",
     "name": "思维导图",
     "why": "就是这个画风的落地卡"
    },
    {
     "mode": "image",
-    "theme": "ai_skill",
-    "name": "潮流拼贴",
-    "why": "同调：工业科技·知识科普"
+    "theme": "howto_retro",
+    "name": "复古教程",
+    "why": "同调：流程步骤·知识科普"
    }
   ]
  },
@@ -8081,8 +8309,8 @@
    },
    {
     "mode": "image",
-    "theme": "doodle_map",
-    "name": "涂鸦地图",
+    "theme": "howto_retro",
+    "name": "复古教程",
     "why": "同调：流程步骤·知识科普"
    }
   ]
@@ -8097,15 +8325,9 @@
    },
    {
     "mode": "image",
-    "theme": "data_flat",
-    "name": "数据磁贴",
-    "why": "同调：数据盘点"
-   },
-   {
-    "mode": "image",
-    "theme": "wealth",
-    "name": "清新商务",
-    "why": "同调：政务商务·数据盘点"
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "同调：信息图表·政务商务"
    }
   ]
  },
@@ -8119,8 +8341,8 @@
    },
    {
     "mode": "image",
-    "theme": "shangwu",
-    "name": "蓝白商务",
+    "theme": "zhuomian",
+    "name": "商务桌面",
     "why": "同调：信息图表·政务商务"
    },
    {
@@ -8150,10 +8372,16 @@
  "vb2-shangwu": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "gov_service",
-    "name": "政企服务",
-    "why": "同调：政务商务"
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8178,10 +8406,10 @@
     "why": "同调：健康医疗·金句观点"
    },
    {
-    "mode": "image",
-    "theme": "energy",
-    "name": "高能醒目",
-    "why": "同调：健康医疗·金句观点"
+    "mode": "handdraw",
+    "theme": "infographic",
+    "name": "信息图扁平",
+    "why": "就是这个画风的落地卡"
    }
   ]
  },
@@ -8248,16 +8476,10 @@
  "anim-time-remap": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "freeform",
-    "theme": "bold",
-    "name": "大胆鲜明",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "flow_purple",
+    "name": "发散卡片",
+    "why": "同调：流程步骤"
    }
   ]
  },
@@ -8360,10 +8582,16 @@
  "circle-match-iris": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "med_flat",
-    "name": "医学图解",
-    "why": "同调：健康医疗"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8514,10 +8742,16 @@
  "line-carry-transition": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "med_flat",
-    "name": "医学图解",
-    "why": "同调：健康医疗"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8588,10 +8822,16 @@
  "rc-icon-scatter": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "ink_poem",
-    "name": "水墨诗词",
-    "why": "同调：文化历史"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8695,15 +8935,15 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "pin_cards",
-    "name": "图钉卡片",
-    "why": "同调：信息图表·流程步骤"
+    "theme": "sanlan",
+    "name": "三栏图表",
+    "why": "同调：信息图表"
    },
    {
     "mode": "image",
-    "theme": "kapian",
-    "name": "卡片网格",
-    "why": "同调：信息图表"
+    "theme": "cartoon",
+    "name": "缤纷讲解",
+    "why": "同调：信息图表·流程步骤"
    },
    {
     "mode": "image",
@@ -8738,20 +8978,32 @@
  "rm2-chore-fold": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "learning",
-    "name": "清爽科普",
-    "why": "同调：工业科技·知识科普"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
  "rm2-crash-zoom": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "focus",
-    "name": "冷峻反思",
-    "why": "同调：知识科普·金句观点"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8791,8 +9043,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "flow_purple",
-    "name": "发散卡片",
+    "theme": "linear_flow",
+    "name": "线性流程",
     "why": "同调：流程步骤"
    }
   ]
@@ -9072,10 +9324,16 @@
  "trailer-bumper": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "learning",
-    "name": "清爽科普",
-    "why": "同调：工业科技·知识科普"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -9121,8 +9379,8 @@
    },
    {
     "mode": "image",
-    "theme": "miniature",
-    "name": "微缩世界",
+    "theme": "flattravel",
+    "name": "扁平海报",
     "why": "同调：产品图书"
    }
   ]
@@ -9543,9 +9801,9 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "outdoor_active",
-    "name": "户外活力",
-    "why": "同调：产品图书·知识科普"
+    "theme": "miniature",
+    "name": "微缩世界",
+    "why": "同调：产品图书"
    },
    {
     "mode": "image",
@@ -9970,10 +10228,16 @@
  "rm-ecosystem-constellation": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "doodleh",
-    "name": "豆豆讲堂",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -10013,14 +10277,8 @@
   "themes": [
    {
     "mode": "image",
-    "theme": "bold_type",
-    "name": "粗体大字",
-    "why": "同调：金句观点"
-   },
-   {
-    "mode": "image",
-    "theme": "cinematic",
-    "name": "诗意电影",
+    "theme": "minimal",
+    "name": "极简哲学",
     "why": "同调：金句观点"
    }
   ]
@@ -10332,10 +10590,16 @@
  "rm-topo-lines": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "wealth",
-    "name": "清新商务",
-    "why": "同调：政务商务·数据盘点"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -10454,10 +10718,16 @@
  "rm2-boss-bar": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "gov_service",
-    "name": "政企服务",
-    "why": "同调：政务商务"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -10768,10 +11038,16 @@
  "rm2-x-ray-scan": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "learning",
-    "name": "清爽科普",
-    "why": "同调：工业科技·知识科普"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -10794,10 +11070,16 @@
  "scanline-annotate-focus": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "weisuo-general",
-    "name": "微缩世界",
-    "why": "同调：知识科普"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -10884,10 +11166,16 @@
  "three-glitch-digital": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "isometric",
-    "name": "等距3D",
-    "why": "同调：信息图表·工业科技"
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "starry-violet",
+    "name": "星辰深紫",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },

@@ -761,5 +761,8 @@
  "layout-text-justify": 4.7,
  "data-boxplot-iqr": 4.9,
  "data-regression-fit": 4.95,
- "data-sunburst-share": 4.9
+ "data-sunburst-share": 4.9,
+ "data-force-graph": 4.92,
+ "data-parallel-coords": 4.9,
+ "data-dist-drift": 4.95
 }
