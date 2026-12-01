@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 96
+   "count": 99
   },
   {
    "key": "ui-mockup",
@@ -1599,6 +1599,15 @@
    "data-viz"
   ],
   "changelog-scroll-brake": [
+   "data-viz"
+  ],
+  "codec-delta-quant": [
+   "data-viz"
+  ],
+  "codec-huffman-tree": [
+   "data-viz"
+  ],
+  "codec-rle-strip": [
    "data-viz"
   ],
   "data-boxplot-iqr": [
