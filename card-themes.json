@@ -2041,6 +2041,38 @@
    }
   ]
  },
+ "type-kerning-sweep": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "type-optical-size": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "type-shimmer-sweep": {
   "themes": [
    {
@@ -2048,6 +2080,22 @@
     "theme": "jinshu",
     "name": "金属工业",
     "why": "同调：工业科技"
+   }
+  ]
+ },
+ "type-weight-steps": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },

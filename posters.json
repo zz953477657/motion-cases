@@ -743,5 +743,8 @@
  "weather-fog": 2.6,
  "mech-cam": 2.6,
  "mech-ratchet": 2.2,
- "mech-planetary": 2.6
+ "mech-planetary": 2.6,
+ "type-kerning-sweep": 2.8,
+ "type-weight-steps": 2.6,
+ "type-optical-size": 3.4
 }

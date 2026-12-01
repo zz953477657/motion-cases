@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 29
+   "count": 32
   },
   {
    "key": "impact",
@@ -89,7 +89,7 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 153
+   "count": 156
   },
   {
    "key": "data-viz",
@@ -611,8 +611,17 @@
   "type-karaoke-highlight": [
    "kinetic-type"
   ],
+  "type-kerning-sweep": [
+   "kinetic-type"
+  ],
+  "type-optical-size": [
+   "kinetic-type"
+  ],
   "type-shimmer-sweep": [
    "shader"
+  ],
+  "type-weight-steps": [
+   "kinetic-type"
   ],
   "vb-bold-type": [
    "kinetic-type"
@@ -1129,6 +1138,15 @@
    "shader"
   ],
   "math-construction": [
+   "cinematic"
+  ],
+  "mech-cam": [
+   "cinematic"
+  ],
+  "mech-planetary": [
+   "cinematic"
+  ],
+  "mech-ratchet": [
    "cinematic"
   ],
   "p5-drawing-machine": [
