@@ -782,5 +782,8 @@
   "map-dot-cluster": 4.9,
   "codec-rle-strip": 4.9,
   "codec-huffman-tree": 4.9,
-  "codec-delta-quant": 4.9
+  "codec-delta-quant": 4.9,
+  "timeline-zoom-lod": 4.9,
+  "timeline-anchor-zoom": 4.9,
+  "timeline-minimap-brush": 4.9
 }

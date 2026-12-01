@@ -99,7 +99,7 @@
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 81
+   "count": 84
   },
   {
    "key": "glitch",
@@ -981,6 +981,15 @@
   ],
   "three-outline-select": [
    "3d-render"
+  ],
+  "timeline-anchor-zoom": [
+   "ui-mockup"
+  ],
+  "timeline-minimap-brush": [
+   "ui-mockup"
+  ],
+  "timeline-zoom-lod": [
+   "ui-mockup"
   ],
   "value-stagger-gradient": [
    "ui-mockup"
