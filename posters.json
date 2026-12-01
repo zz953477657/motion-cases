@@ -791,5 +791,8 @@
   "rhythm-poly-lcm": 4.9,
   "signal-moving-avg": 4.9,
   "signal-ema-lag": 4.9,
-  "signal-median-spike": 4.9
+  "signal-median-spike": 4.9,
+  "hash-consistent-ring": 4.9,
+  "hash-bloom-filter": 4.9,
+  "hash-merkle-proof": 4.9
 }

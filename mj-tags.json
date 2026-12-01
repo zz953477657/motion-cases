@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 105
+   "count": 108
   },
   {
    "key": "ui-mockup",
@@ -1674,6 +1674,15 @@
    "data-viz"
   ],
   "flow-topology-heal": [
+   "data-viz"
+  ],
+  "hash-bloom-filter": [
+   "data-viz"
+  ],
+  "hash-consistent-ring": [
+   "data-viz"
+  ],
+  "hash-merkle-proof": [
    "data-viz"
   ],
   "map-dot-cluster": [
