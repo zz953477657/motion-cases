@@ -746,5 +746,8 @@
  "mech-planetary": 2.6,
  "type-kerning-sweep": 2.8,
  "type-weight-steps": 2.6,
- "type-optical-size": 3.4
+ "type-optical-size": 3.4,
+ "audio-waveform": 3.0,
+ "audio-spectrum": 3.0,
+ "audio-beat-grid": 2.48
 }

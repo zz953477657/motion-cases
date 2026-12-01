@@ -29,7 +29,7 @@
   {
    "key": "impact",
    "zh": "冲击动效",
-   "count": 18
+   "count": 19
   },
   {
    "key": "ink",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 72
+   "count": 74
   },
   {
    "key": "ui-mockup",
@@ -1555,6 +1555,15 @@
   ],
   "weather-snow": [
    "cinematic"
+  ],
+  "audio-beat-grid": [
+   "data-viz"
+  ],
+  "audio-spectrum": [
+   "impact"
+  ],
+  "audio-waveform": [
+   "data-viz"
   ],
   "axis-rescale-shock": [
    "data-viz"
