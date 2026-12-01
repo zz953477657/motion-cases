@@ -788,5 +788,8 @@
   "timeline-minimap-brush": 4.9,
   "rhythm-beat-quantize": 4.9,
   "rhythm-swing-groove": 4.9,
-  "rhythm-poly-lcm": 4.9
+  "rhythm-poly-lcm": 4.9,
+  "signal-moving-avg": 4.9,
+  "signal-ema-lag": 4.9,
+  "signal-median-spike": 4.9
 }

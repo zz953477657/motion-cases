@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 102
+   "count": 105
   },
   {
    "key": "ui-mockup",
@@ -1848,6 +1848,15 @@
   ],
   "rm2-x-followers-overview": [
    "ui-mockup"
+  ],
+  "signal-ema-lag": [
+   "data-viz"
+  ],
+  "signal-median-spike": [
+   "data-viz"
+  ],
+  "signal-moving-avg": [
+   "data-viz"
   ],
   "tape-scroll-fixed-pointer": [
    "data-viz"
