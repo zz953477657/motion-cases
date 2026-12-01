@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 99
+   "count": 102
   },
   {
    "key": "ui-mockup",
@@ -1702,6 +1702,15 @@
    "data-viz"
   ],
   "rc-galton-stack": [
+   "data-viz"
+  ],
+  "rhythm-beat-quantize": [
+   "data-viz"
+  ],
+  "rhythm-poly-lcm": [
+   "data-viz"
+  ],
+  "rhythm-swing-groove": [
    "data-viz"
   ],
   "rm-animated-bar-chart": [

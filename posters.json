@@ -785,5 +785,8 @@
   "codec-delta-quant": 4.9,
   "timeline-zoom-lod": 4.9,
   "timeline-anchor-zoom": 4.9,
-  "timeline-minimap-brush": 4.9
+  "timeline-minimap-brush": 4.9,
+  "rhythm-beat-quantize": 4.9,
+  "rhythm-swing-groove": 4.9,
+  "rhythm-poly-lcm": 4.9
 }
