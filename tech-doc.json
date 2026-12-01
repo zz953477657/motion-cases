@@ -324,7 +324,7 @@
   {
    "key": "canvas2d",
    "zh": "Canvas 2D",
-   "count": 127,
+   "count": 130,
    "good": [
     "逐帧绘制：点阵、地图、曲线、粒子",
     "像素化 / 抖色 / 网点这类需要操控单个像素的效果",
@@ -364,16 +364,15 @@
      ]
     },
     {
-     "id": "rm2-phrase-list-bridge",
-     "name": "短语让位 · 面板架桥",
+     "id": "ode-sir-epidemic",
+     "name": "SIR 仓室模型 · 三条线守恒演进",
      "secs": 5.0,
      "stack": "Canvas 2D",
-     "facts": [],
-     "methods": [
-      "trim",
-      "spring",
-      "stagger"
-     ]
+     "facts": [
+      "光线步进 80 步",
+      "1000 个点/粒子"
+     ],
+     "methods": []
     }
    ]
   },

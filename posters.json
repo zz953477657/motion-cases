@@ -800,5 +800,8 @@
   "pathfind-quadtree-split": 4.9,
   "geom-convex-hull": 4.9,
   "geom-line-clip": 4.9,
-  "geom-de-casteljau": 3.2
+  "geom-de-casteljau": 3.2,
+  "ode-euler-rk4": 4.9,
+  "ode-verlet-orbit": 4.9,
+  "ode-sir-epidemic": 4.9
 }

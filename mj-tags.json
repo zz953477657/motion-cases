@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 114
+   "count": 117
   },
   {
    "key": "ui-mockup",
@@ -1704,6 +1704,15 @@
    "3d-render"
   ],
   "needle-sweep-selftest": [
+   "data-viz"
+  ],
+  "ode-euler-rk4": [
+   "data-viz"
+  ],
+  "ode-sir-epidemic": [
+   "data-viz"
+  ],
+  "ode-verlet-orbit": [
    "data-viz"
   ],
   "oscilloscope-stream": [
