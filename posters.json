@@ -758,5 +758,8 @@
  "flow-cache-hit-path": 4.35,
  "layout-flip-reflow": 4.2,
  "layout-masonry-pack": 4.6,
- "layout-text-justify": 4.7
+ "layout-text-justify": 4.7,
+ "data-boxplot-iqr": 4.9,
+ "data-regression-fit": 4.95,
+ "data-sunburst-share": 4.9
 }

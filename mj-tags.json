@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 80
+   "count": 83
   },
   {
    "key": "ui-mockup",
@@ -1590,6 +1590,15 @@
    "data-viz"
   ],
   "changelog-scroll-brake": [
+   "data-viz"
+  ],
+  "data-boxplot-iqr": [
+   "data-viz"
+  ],
+  "data-regression-fit": [
+   "data-viz"
+  ],
+  "data-sunburst-share": [
    "data-viz"
   ],
   "flow-cache-hit-path": [
