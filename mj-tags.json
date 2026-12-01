@@ -4,12 +4,12 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 119
+   "count": 122
   },
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 42
+   "count": 43
   },
   {
    "key": "physics",
@@ -1268,6 +1268,9 @@
   "three-iso-contour": [
    "3d-render"
   ],
+  "three-jade-pendant": [
+   "3d-render"
+  ],
   "three-klein-bottle": [
    "shader",
    "3d-render",
@@ -1370,6 +1373,10 @@
    "3d-render",
    "spotlight"
   ],
+  "three-sheen-gel": [
+   "shader",
+   "3d-render"
+  ],
   "three-site-plan": [
    "3d-render"
   ],
@@ -1441,6 +1448,9 @@
    "3d-render"
   ],
   "three-wave-surface": [
+   "3d-render"
+  ],
+  "three-wax-candle": [
    "3d-render"
   ],
   "three-wire-to-solid": [
