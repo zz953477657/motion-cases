@@ -812,5 +812,8 @@
   "story-median-vs-mean": 12.5,
   "story-token-bucket": 12.5,
   "story-merkle-proof": 12.5,
-  "story-convex-hull": 12.5
+  "story-convex-hull": 12.5,
+  "story-mercator-distortion": 12.5,
+  "story-rle-compression": 12.5,
+  "story-dijkstra-detour": 12.5
 }

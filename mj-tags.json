@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 129
+   "count": 130
   },
   {
    "key": "shader",
@@ -89,17 +89,17 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 145
+   "count": 140
   },
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 125
+   "count": 128
   },
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 83
+   "count": 82
   },
   {
    "key": "glitch",
@@ -334,13 +334,7 @@
   "rm-gradient-scale-cut-text": [
    "kinetic-type"
   ],
-  "rm-inline-highlight": [
-   "kinetic-type"
-  ],
   "rm-inline-pill-takeover": [
-   "kinetic-type"
-  ],
-  "rm-inline-word-roll": [
    "kinetic-type"
   ],
   "rm-kinetic-center-build": [
@@ -349,19 +343,10 @@
   "rm-kinetic-morph-text": [
    "kinetic-type"
   ],
-  "rm-line-by-line-slide": [
-   "kinetic-type"
-  ],
   "rm-mask-reveal-up": [
    "kinetic-type"
   ],
   "rm-matrix-decode": [
-   "kinetic-type"
-  ],
-  "rm-micro-scale-fade": [
-   "kinetic-type"
-  ],
-  "rm-per-word-crossfade": [
    "kinetic-type"
   ],
   "rm-perspective-marquee": [
@@ -851,9 +836,6 @@
    "impact"
   ],
   "rm-rolodex-flip": [
-   "ui-mockup"
-  ],
-  "rm-search-reveal": [
    "ui-mockup"
   ],
   "rm2-agent-run": [
@@ -1873,6 +1855,9 @@
   "story-convex-hull": [
    "data-viz"
   ],
+  "story-dijkstra-detour": [
+   "data-viz"
+  ],
   "story-euler-vs-rk4": [
    "physics"
   ],
@@ -1882,7 +1867,14 @@
   "story-median-vs-mean": [
    "data-viz"
   ],
+  "story-mercator-distortion": [
+   "3d-render",
+   "data-viz"
+  ],
   "story-merkle-proof": [
+   "data-viz"
+  ],
+  "story-rle-compression": [
    "data-viz"
   ],
   "story-token-bucket": [
