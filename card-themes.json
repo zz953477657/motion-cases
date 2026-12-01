@@ -3309,6 +3309,54 @@
    }
   ]
  },
+ "interaction-drag-snap": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "interaction-state-machine": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "interaction-stepper-flow": {
+  "themes": [
+   {
+    "mode": "image",
+    "theme": "shangwu",
+    "name": "蓝白商务",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "layout-flip-reflow": {
   "themes": [
    {

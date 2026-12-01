@@ -99,7 +99,7 @@
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 78
+   "count": 81
   },
   {
    "key": "glitch",
@@ -833,6 +833,15 @@
    "ui-mockup"
   ],
   "integration-hub-map": [
+   "ui-mockup"
+  ],
+  "interaction-drag-snap": [
+   "ui-mockup"
+  ],
+  "interaction-state-machine": [
+   "ui-mockup"
+  ],
+  "interaction-stepper-flow": [
    "ui-mockup"
   ],
   "layout-flip-reflow": [
