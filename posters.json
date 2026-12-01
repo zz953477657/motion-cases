@@ -740,5 +740,8 @@
  "print-overprint": 3.4,
  "weather-rain": 2.2,
  "weather-snow": 2.8,
- "weather-fog": 2.6
+ "weather-fog": 2.6,
+ "mech-cam": 2.6,
+ "mech-ratchet": 2.2,
+ "mech-planetary": 2.6
 }
