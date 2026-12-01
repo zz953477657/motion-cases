@@ -662,7 +662,7 @@
  "three-procedural-city": 4.2,
  "three-metal-splash": 2.2,
  "three-curve-network": 2.6,
- "three-gear-train": 2.8,
+ "three-gear-train": 2.2,
  "three-liquid-surface": 2.8,
  "three-volumetric-rays": 2.6,
  "three-procedural-texture": 2.6,
@@ -702,5 +702,7 @@
  "three-sun-burst": 2.8,
  "three-cloth-selfcollide": 2.6,
  "three-rope-pillar": 2.0,
- "three-chain-break": 3.0
+ "three-chain-break": 3.0,
+ "three-tread-belt": 2.2,
+ "three-linkage": 2.2
 }
