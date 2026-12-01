@@ -752,5 +752,8 @@
  "audio-beat-grid": 2.5,
  "flow-packet-travel": 2.4,
  "flow-topology-heal": 2.02,
- "flow-queue-buffer": 1.6
+ "flow-queue-buffer": 1.6,
+ "algo-insertion-sort": 3.2,
+ "algo-recursion-tree": 2.9,
+ "flow-cache-hit-path": 4.35
 }

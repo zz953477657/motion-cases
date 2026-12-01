@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 77
+   "count": 80
   },
   {
    "key": "ui-mockup",
@@ -1556,6 +1556,12 @@
   "weather-snow": [
    "cinematic"
   ],
+  "algo-insertion-sort": [
+   "data-viz"
+  ],
+  "algo-recursion-tree": [
+   "data-viz"
+  ],
   "audio-beat-grid": [
    "data-viz"
   ],
@@ -1575,6 +1581,9 @@
    "data-viz"
   ],
   "changelog-scroll-brake": [
+   "data-viz"
+  ],
+  "flow-cache-hit-path": [
    "data-viz"
   ],
   "flow-packet-travel": [
