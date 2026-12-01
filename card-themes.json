@@ -7111,6 +7111,22 @@
    }
   ]
  },
+ "data-bullet-target": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "data-circle-pack": {
   "themes": [
    {
@@ -7175,7 +7191,39 @@
    }
   ]
  },
+ "data-gauge-readout": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "data-parallel-coords": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "data-pictogram-grid": {
   "themes": [
    {
     "mode": "freeform",

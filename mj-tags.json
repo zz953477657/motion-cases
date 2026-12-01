@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 89
+   "count": 92
   },
   {
    "key": "ui-mockup",
@@ -1598,6 +1598,9 @@
   "data-bubble-scale": [
    "data-viz"
   ],
+  "data-bullet-target": [
+   "data-viz"
+  ],
   "data-circle-pack": [
    "data-viz"
   ],
@@ -1610,7 +1613,13 @@
   "data-funnel-drop": [
    "data-viz"
   ],
+  "data-gauge-readout": [
+   "data-viz"
+  ],
   "data-parallel-coords": [
+   "data-viz"
+  ],
+  "data-pictogram-grid": [
    "data-viz"
   ],
   "data-regression-fit": [

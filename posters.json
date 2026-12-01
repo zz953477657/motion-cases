@@ -767,5 +767,8 @@
  "data-dist-drift": 4.95,
  "data-funnel-drop": 4.9,
  "data-circle-pack": 4.9,
- "data-bubble-scale": 4.9
+ "data-bubble-scale": 4.9,
+ "data-gauge-readout": 4.9,
+ "data-bullet-target": 4.9,
+ "data-pictogram-grid": 4.9
 }
