@@ -725,5 +725,8 @@
  "swarm-crowd": 3.4,
  "three-jade-pendant": 2.4,
  "three-wax-candle": 2.6,
- "three-sheen-gel": 2.6
+ "three-sheen-gel": 2.6,
+ "three-smoke-plume": 2.6,
+ "three-fluid-surface": 3.0,
+ "ink-vortex": 3.0
 }
