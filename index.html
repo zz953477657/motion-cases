@@ -266,7 +266,7 @@
 <meta name="twitter:title" content="形式案例库 · 692 张代码动画形式卡">
 <meta name="twitter:description" content="692 张 3–5 秒的代码动画形式卡：按分类/画风找形式，点开看它怎么动，复制提示词就能用。另有 230 条整片画风与 253 条灵感参考。">
 <meta name="twitter:image" content="https://zz953477657.github.io/motion-cases/og.png">
-
+<meta name="robots" content="noindex,nofollow">
 <style id="staticCss">
 /* 纯静态站：本地服务才有的入口全部隐藏 */
 #tl, #dGo, #dAddTl, #dExport, #dNoteSec { display: none !important; }
@@ -274,8 +274,104 @@
 .drawer { height: 100% !important; }
 .grid { padding-bottom: 32px !important; }
 </style>
+
+<style id="mcGateCss">
+#mcGate{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(120% 120% at 18% 0%,#161d27 0%,#07090d 62%);
+  font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#e6ecf4}
+#mcGate .gcard{width:min(430px,86vw);padding:34px 32px 24px;border:1px solid rgba(120,150,180,.18);
+  border-radius:18px;background:rgba(18,23,31,.96);box-shadow:0 26px 64px rgba(0,0,0,.5)}
+#mcGate .geyebrow{font-size:12px;letter-spacing:.32em;color:#d8a860;margin-bottom:14px}
+#mcGate h1{font-size:23px;font-weight:600;margin:0 0 12px}
+#mcGate .ghint{font-size:14px;line-height:1.75;color:#93a3b4;margin:0 0 20px}
+#mcGate .ghint b{color:#d8dde6;font-weight:600}
+#mcGate .grow{display:flex;gap:10px}
+#mcGate input{flex:1;min-width:0;padding:12px 14px;border-radius:11px;border:1px solid rgba(120,150,180,.26);
+  background:rgba(8,11,16,.9);color:#e6ecf4;font-size:15px;outline:none}
+#mcGate input:focus{border-color:rgba(216,168,96,.6)}
+#mcGate button{padding:12px 20px;border-radius:11px;border:1px solid rgba(216,168,96,.5);
+  background:rgba(216,168,96,.16);color:#f0d7a4;font-size:15px;cursor:pointer}
+#mcGate button:disabled{opacity:.55;cursor:default}
+#mcGate .gerr{margin:14px 0 0;font-size:13px;color:#e8787e;min-height:18px}
+#mcGate .gfoot{margin:18px 0 0;font-size:12px;line-height:1.7;color:#5f6b7a}
+</style>
 </head>
 <body>
+<script id="mcGateJs">(function () {
+  var KEY = 'mcGateV1', HASH = 'dd816ff611086005d7529633fccbb9ab8de9d1aad923524b674b49d96cc746bc', UNTIL = 1796833260000, DAYS = 7;
+  var now = Date.now(), token = null;
+  try { token = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (_) { token = null; }
+  if (token && token.h === HASH && typeof token.exp === 'number' && token.exp > now && now < UNTIL) return;
+  // 未解锁：拦住页面自己的数据请求，别在门后面先把 cases.json 拉下来
+  window.fetch = function () { return new Promise(function () {}); };
+  window.__mcGateLocked = true;
+  var overlay = null, input = null, err = null, btn = null;
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+  function build() {
+    if (overlay && overlay.parentNode) return;
+    overlay = el('div'); overlay.id = 'mcGate';
+    var card = el('div', 'gcard');
+    card.appendChild(el('div', 'geyebrow', '形 式 案 例 库'));
+    card.appendChild(el('h1', '', '这个链接需要密码'));
+    var hint = el('p', 'ghint', '解锁后 ' + DAYS + ' 天内不用再输。');
+    hint.appendChild(document.createElement('br'));
+    var untilText = el('span');
+    untilText.textContent = '链接有效期至 ' + '2026-12-10 00:21' + '。';
+    hint.appendChild(untilText);
+    card.appendChild(hint);
+    var row = el('div', 'grow');
+    input = el('input'); input.id = 'gPass'; input.type = 'password';
+    input.autocomplete = 'off'; input.placeholder = '输入密码'; input.maxLength = 32;
+    btn = el('button', '', '进入'); btn.type = 'button'; btn.id = 'gGo';
+    row.appendChild(input); row.appendChild(btn);
+    card.appendChild(row);
+    err = el('p', 'gerr'); err.id = 'gErr';
+    card.appendChild(err);
+    card.appendChild(el('p', 'gfoot', '内容为演示素材。纯静态托管下的门禁只是入口限制，不是真正的权限控制。'));
+    overlay.appendChild(card);
+    document.documentElement.appendChild(overlay);
+    if (Date.now() >= UNTIL) {
+      err.textContent = '这个链接已过期（有效期 ' + DAYS + ' 天），请让分享者重新生成。';
+      input.disabled = true; btn.disabled = true; btn.textContent = '已过期';
+    } else {
+      input.focus();
+    }
+  }
+  function toHex(buf) {
+    return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+      return ('0' + b.toString(16)).slice(-2);
+    }).join('');
+  }
+  function fail(msg) { if (err) err.textContent = msg; if (input) input.focus(); }
+  function submit() {
+    var value = (input.value || '').trim();
+    if (!value) { fail('请输入密码'); return; }
+    if (!(window.crypto && crypto.subtle && crypto.subtle.digest)) { fail('请通过 https 打开本页再输入密码'); return; }
+    btn.disabled = true;
+    crypto.subtle.digest('SHA-256', new TextEncoder().encode('mc:' + value)).then(function (h) {
+      if (toHex(h) !== HASH) { btn.disabled = false; fail('密码不对，再试一次'); return; }
+      try { localStorage.setItem(KEY, JSON.stringify({ h: HASH, exp: Date.now() + DAYS * 86400000, at: Date.now() })); } catch (_) {}
+      location.reload();
+    }).catch(function () { btn.disabled = false; fail('校验失败，请重试'); });
+  }
+  build();
+  if (btn && !btn.disabled) {
+    btn.addEventListener('click', submit);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') submit(); });
+  }
+  // body 被页面脚本重建时把浮层补回来；前 8 秒每 120ms 检查一次就够了
+  var guard = setInterval(function () {
+    if (!overlay || !overlay.parentNode) build();
+    if (Date.now() > now + 8000) clearInterval(guard);
+  }, 120);
+})();
+</script>
+
 <header id="topbar">
   <div class="toprow">
     <h1>形式案例库</h1>
