@@ -135,6 +135,30 @@
 .icard .iname{padding:11px 12px 3px;font-size:13.5px;font-weight:600;line-height:1.35;color:#e9e8e3}
 .icard .icreat{padding:0 12px 12px;font-size:12px;color:var(--muted)}
 .icard .imodel{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.62);color:#cbd5e1;border-radius:6px;padding:3px 7px;font-size:10.5px;letter-spacing:.04em}
+/* ---- 风格库：导入的整片风格目录（lemomo-ai/lemo-opuscar） ---- */
+.ocard{cursor:pointer;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#131318;display:flex;flex-direction:column;transition:border-color .16s,transform .16s}
+.ocard:hover{border-color:var(--accent);transform:translateY(-2px)}
+.ocard .otop{position:relative;aspect-ratio:16/9;background:#0b0b10;overflow:hidden}
+.ocard .otop img{width:100%;height:100%;object-fit:cover;display:block}
+.ocard .onum{position:absolute;left:9px;top:9px;background:rgba(0,0,0,.62);color:#e6e3d9;border-radius:6px;padding:2px 7px;font-size:10.5px;letter-spacing:.06em}
+.ocard .ocat{position:absolute;right:9px;top:9px;background:rgba(0,0,0,.62);color:#cbd5e1;border-radius:6px;padding:2px 7px;font-size:10.5px}
+.ocard .obody{padding:11px 12px 13px;display:flex;flex-direction:column;gap:6px}
+.ocard .oname{font-size:13.5px;font-weight:600;color:#e9e8e3;display:flex;gap:7px;align-items:baseline;flex-wrap:wrap}
+.ocard .oname span{font-size:11px;color:#8b8798;font-weight:400;letter-spacing:.04em}
+.ocard .oline{font-size:12px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ocard .ofilm{font-size:11px;color:#7f7a8a}
+#oModal{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(4,4,6,.82);backdrop-filter:blur(6px)}
+#oModal.on{display:flex}
+.ombox{width:min(880px,100%);max-height:88vh;overflow:auto;background:#121216;border:1px solid #2a2a33;border-radius:16px}
+.ombox img{width:100%;display:block;border-radius:16px 16px 0 0;background:#0b0b10}
+.ombody{padding:18px 22px 22px}
+.ombody h3{margin:0 0 6px;font-size:19px;color:#f0efe9;font-weight:650}
+.ombody .oen{font-size:12.5px;color:#8b8798;letter-spacing:.04em;margin-bottom:12px}
+.ombody p{margin:0 0 10px;font-size:13.5px;line-height:1.75;color:#c9c9d6}
+.ombody .orow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.ombody a.obtn{color:#f0efe9;background:#1d1d24;border:1px solid #2c2c36;border-radius:9px;padding:8px 13px;font-size:12.5px;text-decoration:none}
+.ombody a.obtn:hover{border-color:var(--accent)}
+.ombody .ofoot{margin-top:14px;font-size:11.5px;line-height:1.7;color:#6f6b7c;border-top:1px solid #22222a;padding-top:12px}
 .tg{display:inline-block;background:#1c1c22;border:1px solid var(--line);color:#a9a5b4;border-radius:5px;padding:1px 6px;font-size:10.5px;margin-right:5px}
 .prompt{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.7;background:#0c0c10;border:1px solid var(--line);border-radius:10px;padding:14px;color:#cfcbd8;max-height:46vh;overflow:auto}
 .ibig{width:100%;border-radius:10px;display:block;background:#000;margin-bottom:14px}
@@ -380,6 +404,7 @@
       <button class="tab" data-mode="insp">灵感参考 <b id="nInsp">0</b></button>
       <button class="tab" data-mode="themes">整片画风 <b id="nThemes">0</b></button>
       <button class="tab" data-mode="tech">技术栈 <b id="nStacks">0</b></button>
+      <button class="tab" data-mode="style">风格库 <b id="nStyle">0</b></button>
     </div>
     <input class="search" id="q" placeholder="搜索：形式名 / 一句话 / 用途…" />
     <button class="filterToggle" id="pvToggle" title="列表里的卡片是否自动播放小预览">动效 开</button>
@@ -1568,6 +1593,59 @@ function clearLink() {
   render(); renderChips();
 }
 
+// ============ 风格库（导入 lemomo-ai/lemo-opuscar 的 99 条整片风格） ============
+// 只导目录与海报：元数据走 MIT、海报走 CC BY 4.0，说明书是 CC BY-NC 4.0 所以只留链接。
+let OS = [], OS_CAT = 'all', OSCUR = null;
+function osCats() { const c = {}; OS.forEach(s => (c[s.cat] = (c[s.cat] || 0) + 1)); return c; }
+function renderStyleChips() {
+  const box = $('#chips'); box.innerHTML = '';
+  const mk = (label, k) => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (OS_CAT === k ? ' on' : '');
+    b.textContent = label;
+    b.onclick = () => { OS_CAT = k; renderStyleChips(); renderStyles(); };
+    return b;
+  };
+  box.appendChild(mk(`全部 ${OS.length}`, 'all'));
+  const cc = osCats();
+  Object.keys(cc).forEach(k => box.appendChild(mk(`${k} ${cc[k]}`, k)));
+}
+function renderStyles() {
+  if (MODE !== 'style') return;
+  const kw = Q.toLowerCase();
+  const list = OS.filter(s => (OS_CAT === 'all' || s.cat === OS_CAT) &&
+    (!kw || [s.cn, s.en, s.cat, s.film_cn, s.line_cn, (s.uses || []).join(' '), s.slug].join(' ').toLowerCase().includes(kw)));
+  grid.classList.remove('docmode');
+  grid.innerHTML = '';
+  $('#empty').style.display = list.length ? 'none' : 'block';
+  list.forEach(s => {
+    const el = document.createElement('div');
+    el.className = 'ocard';
+    el.innerHTML = `<div class="otop"><img loading="lazy" src="${s.poster}" alt="${s.cn}"><span class="onum">${s.num}</span><span class="ocat">${s.cat}</span></div>
+      <div class="obody">
+        <div class="oname">${s.cn}<span>${s.en}</span></div>
+        <div class="oline">${s.line_cn || s.line}</div>
+        <div class="ofilm">演示片：《${s.film_cn || s.film}》${s.dur ? ' · ' + Number(s.dur).toFixed(1) + ' 秒' : ''}</div>
+      </div>`;
+    el.onclick = () => openStyle(s);
+    grid.appendChild(el);
+  });
+}
+function openStyle(s) {
+  OSCUR = s;
+  $('#oPoster').src = s.poster; $('#oPoster').alt = s.cn;
+  $('#oTitle').textContent = `${s.num} ${s.cn}`;
+  $('#oEn').textContent = s.en;
+  $('#oLine').textContent = s.line_cn || s.line;
+  $('#oMeta').innerHTML = `<span class="tg">${s.cat}</span>` + (s.uses || []).map(u => `<span class="tg">${u}</span>`).join('') + `<span class="tg">${s.dur ? Number(s.dur).toFixed(1) + ' 秒' : '时长未标'}</span>`;
+  $('#oFilm').textContent = `演示片：《${s.film_cn || s.film}》（${s.film}）`;
+  $('#oRepo').href = s.src;
+  $('#oDoc').href = s.src + '/STYLE.md';
+  $('#oFoot').textContent = '元数据与海报来自 lemomo-ai/lemo-opuscar：分类 / 片名 / 一句话是仓库数据（MIT），海报 CC BY 4.0（署名 SecondFirst Pty Ltd，trading as LemoLab），风格说明书是 CC BY-NC 4.0 —— 本站不引用原文，只给链接。它的片是「用代码做的片」，不是用视频模型生成的。';
+  $('#oModal').classList.add('on');
+}
+function closeStyle() { $('#oModal').classList.remove('on'); OSCUR = null; }
+
 function openTheme(mode, tid, name) {
   close();
   setMode('themes');
@@ -1635,6 +1713,10 @@ function setMode(m) {
     $('#sub').textContent = `整片画风：从 VibeKnow 官方目录拉到的 ${TH.length} 条整片视觉基调。它不是内容，是筛选器 —— 点「看同调的形式卡」就能拿到这个调子下的具体做法；canvas 那几条是逐条写死的美术指导，最适合照着重写。`;
     renderThemeChips(); renderThemes();
   }
+  else if (m === 'style') {
+    $('#sub').textContent = `风格库：从 lemomo-ai/lemo-opuscar 导入的 ${OS.length} 条整片风格（15 个类别，每类 8 条上下）。每条都有一部纯代码演示片、一张海报、一段风格说明书。这里放目录与一句话，用来给「形式卡」定调子；点开可去仓库看原文与代码（MIT）。`;
+    renderStyleChips(); renderStyles();
+  }
   else {
     $('#sub').textContent = `灵感参考：${INSP.length} 件别人的整片成品（来自 PennyMuse / Claude Opus 5.5），站内只有封面与创作者的原始提示词，没有样片。用来找方向，不能直接照抄；看中哪种观感，回形式卡里找相近的动作。`;
     renderInspChips(); renderInsp();
@@ -1657,7 +1739,7 @@ $('#iCopy').onclick = async () => {
   ALL = await r.json();
   try { POSTERS = await (await fetch('posters.json')).json(); } catch {}
   $('#nCases').textContent = ALL.length;
-  $('#q').oninput = e => { Q = e.target.value.trim(); if (MODE === 'tech') return; MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : renderInsp()); };
+  $('#q').oninput = e => { Q = e.target.value.trim(); if (MODE === 'tech') return; MODE === 'cases' ? render() : (MODE === 'themes' ? renderThemes() : (MODE === 'style' ? renderStyles() : renderInsp())); };
   renderChips(); render();
   setMode('cases');
   // 风格标签与下面的串行请求并行加载；一拿到就重画筛选行，不等其它请求
@@ -1725,6 +1807,12 @@ $('#iCopy').onclick = async () => {
     Object.entries(rt.modes || {}).forEach(([m, v]) => (v.themes || []).forEach(t => TH.push(Object.assign({ mode: m }, t))));
     $('#nThemes').textContent = TH.length;
   } catch (e) { $('#nThemes').textContent = '0'; }
+  // 风格库：99 条导入的整片风格（目录与海报，见 tools/import_opuscar.py）
+  try {
+    const os = await (await fetch('opuscar-styles.json')).json();
+    OS = os.styles || [];
+    $('#nStyle').textContent = OS.length;
+  } catch (e) { $('#nStyle').textContent = '0'; OS = []; }
   applyHash();
   // 地址栏里粘新 hash / 前进后退时也能开卡（replaceState 不触发 hashchange，所以不会回环）
   window.addEventListener('hashchange', () => {
@@ -1738,7 +1826,29 @@ $('#iCopy').onclick = async () => {
   setPreviewOn(PV_ON);
   const pvBtn = $('#pvToggle');
   if (pvBtn) pvBtn.onclick = () => setPreviewOn(!PV_ON);
+  // 风格库弹层：点背景或按 Esc 关闭
+  const om = $('#oModal');
+  if (om) om.onclick = (e) => { if (e.target === om) closeStyle(); };
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && om && om.classList.contains('on')) closeStyle(); });
 })();
 </script>
+<div id="oModal">
+  <div class="ombox">
+    <img id="oPoster" alt="">
+    <div class="ombody">
+      <h3 id="oTitle"></h3>
+      <div class="oen" id="oEn"></div>
+      <div id="oMeta" class="orow"></div>
+      <p id="oLine"></p>
+      <div class="ofilm" id="oFilm" style="font-size:12px;color:#8b8798"></div>
+      <div class="orow">
+        <a class="obtn" id="oRepo" href="#" target="_blank" rel="noopener">在 GitHub 看这个风格 →</a>
+        <a class="obtn" id="oDoc" href="#" target="_blank" rel="noopener">风格说明书（STYLE.md）</a>
+        <a class="obtn" href="#" onclick="closeStyle();return false">关闭</a>
+      </div>
+      <div class="ofoot" id="oFoot"></div>
+    </div>
+  </div>
+</div>
 </body>
 </html>
