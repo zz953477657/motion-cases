@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 136
+   "count": 139
   },
   {
    "key": "ui-mockup",
@@ -1555,7 +1555,16 @@
   "pathfind-quadtree-split": [
    "data-viz"
   ],
+  "plotter-contour-scan": [
+   "data-viz"
+  ],
   "plotter-curve-trace": [
+   "data-viz"
+  ],
+  "plotter-scatter-errors": [
+   "data-viz"
+  ],
+  "plotter-section-profile": [
    "data-viz"
   ],
   "rc-abacus-count": [

@@ -841,5 +841,8 @@
  "dataart-flow-ribbon": 3.7,
  "riso-ramp-poster": 3.9,
  "riso-halftone-figure": 3.6,
- "riso-misreg-type": 3.3
+ "riso-misreg-type": 3.3,
+ "plotter-section-profile": 4.9,
+ "plotter-contour-scan": 5.4,
+ "plotter-scatter-errors": 5.3
 }
