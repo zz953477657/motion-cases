@@ -838,5 +838,8 @@
  "plotter-title-block": 3.7,
  "dataart-chord-expand": 3.7,
  "dataart-sunburst-drift": 3.7,
- "dataart-flow-ribbon": 3.7
+ "dataart-flow-ribbon": 3.7,
+ "riso-ramp-poster": 3.9,
+ "riso-halftone-figure": 3.6,
+ "riso-misreg-type": 3.3
 }

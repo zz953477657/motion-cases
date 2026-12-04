@@ -49,7 +49,7 @@
   {
    "key": "halftone",
    "zh": "网点丝印",
-   "count": 17
+   "count": 19
   },
   {
    "key": "pixel",
@@ -89,7 +89,7 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 107
+   "count": 108
   },
   {
    "key": "data-viz",
@@ -109,7 +109,7 @@
   {
    "key": "grain",
    "zh": "胶片颗粒",
-   "count": 12
+   "count": 13
   },
   {
    "key": "spotlight",
@@ -318,6 +318,9 @@
   ],
   "riso-duotone-title": [
    "halftone"
+  ],
+  "riso-misreg-type": [
+   "kinetic-type"
   ],
   "rm-fog-rise": [
    "kinetic-type"
@@ -2129,6 +2132,13 @@
   ],
   "reticle-lock-on": [
    "ui-mockup"
+  ],
+  "riso-halftone-figure": [
+   "halftone"
+  ],
+  "riso-ramp-poster": [
+   "halftone",
+   "grain"
   ],
   "riso-stamp-grid": [
    "impact"
