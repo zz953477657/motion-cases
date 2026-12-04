@@ -104,7 +104,7 @@
   {
    "key": "glitch",
    "zh": "故障显像",
-   "count": 14
+   "count": 15
   },
   {
    "key": "grain",
@@ -576,6 +576,7 @@
    "hand-drawn"
   ],
   "vk-minline": [
+   "glitch",
    "minimal-vector"
   ],
   "vk-nordic": [
