@@ -1508,7 +1508,7 @@ python3 tools/retire.py --restore 2026-11-29T2037 # 一键恢复（场景+条目
 - `out/ref-lineart-walker.mp4` / `out/ref-lineart-village.mp4`：原仓库本地跑起来后逐帧抓的参考片（`scripts/capture.ts`，30fps）。
 - `out/rm40.jpg`：前 40 张 Remocn 移植卡联系表；`out/rm57c.jpg`：第三批 57 张（放大 + 渐变背景修完之后）。
 - `posters.json`：给缩略图单独指定海报帧（`{id: 秒}`），默认是 `时长 × 0.75`；动画中途才有内容的卡在这里改到最佳帧。
-- `out/skin-probe-before.png` / `out/skin-probe.png`：皮肤对照页 token 化前/后逐像素比对（差 1 像素，抗锯齿噪声）——证明"重构没改观感"。`out/reskin-sheet.png`：两张老卡重皮前后的 2×2 对照（`rc-period-drop` 深底霓虹→瑞士纸面、`type-caption-rounded-box` 深紫玻璃→图纸蓝图）。
+- `out/skin-probe-before.png` / `out/skin-probe.png`：皮肤对照页 token 化前/后逐像素比对（差 1 像素，抗锯齿噪声）——证明"重构没改观感"。`out/reskin-sheet.png`：五张老卡重皮前后的 5×2 = 10 格对照（`rc-period-drop` 深底霓虹→瑞士纸面、`type-caption-rounded-box` 深紫玻璃→图纸蓝图、`vk-minline` 白底极简→终端示波器、`vk-artdeco` 黑金装饰→构成纸面、`vb-letters3d` 暗场 3D→和纸活字），由 `tools/reskin_sheet.py` 生成（`--manifest` 可换成任意成对静帧）；几何与帧序不动、只改色/字族/纹理，为字族让位的字号与位置微调都写在卡内注释里。
 - 线上验收：`node tools/verify_live.mjs`（过门禁 → 数卡 → 抽 id 核文案与媒体 → 数风格库 → 慢网竞态回归 → console/网络失败；退出码非 0 即失败）。这是发布后唯一该信的"上线了"证据——本地构建成功不等于线上正确。
 - 美术 token：新卡不要再写裸色值/字族，用 `fixtures/art/tokens.ts` 的 `skin('swiss')` 等八套皮肤；`tools/prompts.py` 会解析场景里的 `skin('key')` 并从 token 表取配色写进提示词。
 - 自动排查近黑/纯色帧：只有 `flash-cut`（本身就是闪黑切，海报帧已改到最亮帧 0.13s）与几张暗调设计。
