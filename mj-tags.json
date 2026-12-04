@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 139
+   "count": 142
   },
   {
    "key": "ui-mockup",
@@ -1482,7 +1482,16 @@
   "dataart-chord-expand": [
    "data-viz"
   ],
+  "dataart-community-split": [
+   "data-viz"
+  ],
   "dataart-flow-ribbon": [
+   "data-viz"
+  ],
+  "dataart-radial-tree": [
+   "data-viz"
+  ],
+  "dataart-treemap-reflow": [
    "data-viz"
   ],
   "flow-cache-hit-path": [
