@@ -1695,6 +1695,19 @@ function quest(kind) {
   CAT = kind; FAVONLY = false; SRC = 'all';
   renderChips(); render();
 }
+// 异步数据（灵感/画风/风格库）在 boot 里陆续到达：用户可能先点了页签，
+// 那时列表还是空的，数据回来后必须重绘当前页签，否则会停在「0 条」。
+// 用 setMode 重放是因为副标题里的计数也跟着变；搜索词在这里保住。
+function refreshAfterLoad() {
+  if (!['insp', 'themes', 'style'].includes(MODE)) return;
+  const q = Q, m = MODE;
+  setMode(m);
+  if (q) {
+    Q = q; $('#q').value = q;
+    if (m === 'themes') renderThemes(); else if (m === 'style') renderStyles(); else renderInsp();
+  }
+}
+
 function setMode(m) {
   MODE = m; Q = ''; $('#q').value = '';
   $('#quests').style.display = m === 'cases' ? '' : 'none';
@@ -1774,6 +1787,7 @@ $('#iCopy').onclick = async () => {
     const ri = await fetch('inspiration.json');
     INSP = await ri.json();
     $('#nInsp').textContent = INSP.length;
+    refreshAfterLoad();
   } catch (e) { $('#nInsp').textContent = '0'; }
   try { TC = await (await fetch('theme-cards.json')).json(); } catch { TC = {}; }
   try { DUPES = await (await fetch('dupes.json')).json(); } catch { DUPES = {}; }
@@ -1806,12 +1820,14 @@ $('#iCopy').onclick = async () => {
     TH = [];
     Object.entries(rt.modes || {}).forEach(([m, v]) => (v.themes || []).forEach(t => TH.push(Object.assign({ mode: m }, t))));
     $('#nThemes').textContent = TH.length;
+    refreshAfterLoad();
   } catch (e) { $('#nThemes').textContent = '0'; }
   // 风格库：99 条导入的整片风格（目录与海报，见 tools/import_opuscar.py）
   try {
     const os = await (await fetch('opuscar-styles.json')).json();
     OS = os.styles || [];
     $('#nStyle').textContent = OS.length;
+    refreshAfterLoad();
   } catch (e) { $('#nStyle').textContent = '0'; OS = []; }
   applyHash();
   // 地址栏里粘新 hash / 前进后退时也能开卡（replaceState 不触发 hashchange，所以不会回环）
