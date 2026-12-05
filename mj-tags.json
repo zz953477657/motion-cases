@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 147
+   "count": 150
   },
   {
    "key": "ui-mockup",
@@ -1561,7 +1561,16 @@
   "hash-merkle-proof": [
    "data-viz"
   ],
+  "map-choropleth-step": [
+   "data-viz"
+  ],
+  "map-contour-fill": [
+   "data-viz"
+  ],
   "map-dot-cluster": [
+   "data-viz"
+  ],
+  "map-label-fit": [
    "data-viz"
   ],
   "map-projection-morph": [
