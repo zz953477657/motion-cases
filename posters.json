@@ -913,5 +913,8 @@
  "rc-filter-bode": 4.8,
  "ecg-pqrst": 4.8,
  "drug-half-life": 4.8,
- "oxygen-dissociation": 4.8
+ "oxygen-dissociation": 4.8,
+ "phase-diagram": 4.8,
+ "fatigue-sn": 4.8,
+ "cct-curve": 4.8
 }

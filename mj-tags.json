@@ -9,7 +9,7 @@
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 46
+   "count": 47
   },
   {
    "key": "physics",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 196
+   "count": 198
   },
   {
    "key": "ui-mockup",
@@ -1483,6 +1483,9 @@
   "calendar-convert": [
    "data-viz"
   ],
+  "cct-curve": [
+   "data-viz"
+  ],
   "changelog-scroll-brake": [
    "data-viz"
   ],
@@ -1586,6 +1589,9 @@
    "data-viz"
   ],
   "ecg-pqrst": [
+   "data-viz"
+  ],
+  "fatigue-sn": [
    "data-viz"
   ],
   "fault-offset": [
@@ -1702,6 +1708,9 @@
   ],
   "pathfind-quadtree-split": [
    "data-viz"
+  ],
+  "phase-diagram": [
+   "shader"
   ],
   "phylogeny-tree": [
    "data-viz"
