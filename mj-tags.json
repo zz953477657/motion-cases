@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 193
+   "count": 196
   },
   {
    "key": "ui-mockup",
@@ -1582,6 +1582,12 @@
   "doppler-shift": [
    "data-viz"
   ],
+  "drug-half-life": [
+   "data-viz"
+  ],
+  "ecg-pqrst": [
+   "data-viz"
+  ],
   "fault-offset": [
    "ui-mockup"
   ],
@@ -1673,6 +1679,9 @@
    "data-viz"
   ],
   "oscilloscope-stream": [
+   "data-viz"
+  ],
+  "oxygen-dissociation": [
    "data-viz"
   ],
   "p5-contour-lines": [

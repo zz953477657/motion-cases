@@ -910,5 +910,8 @@
  "simpson-paradox": 4.6,
  "sampling-alias": 4.8,
  "am-sidebands": 4.8,
- "rc-filter-bode": 4.8
+ "rc-filter-bode": 4.8,
+ "ecg-pqrst": 4.8,
+ "drug-half-life": 4.8,
+ "oxygen-dissociation": 4.8
 }
