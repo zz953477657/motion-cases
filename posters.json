@@ -907,5 +907,8 @@
  "leap-year-rule": 4.8,
  "clt-means": 4.6,
  "bayes-base-rate": 4.6,
- "simpson-paradox": 4.6
+ "simpson-paradox": 4.6,
+ "sampling-alias": 4.8,
+ "am-sidebands": 4.8,
+ "rc-filter-bode": 4.8
 }

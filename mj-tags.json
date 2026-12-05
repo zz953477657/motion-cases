@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 190
+   "count": 193
   },
   {
    "key": "ui-mockup",
@@ -1441,6 +1441,9 @@
   "algo-recursion-tree": [
    "data-viz"
   ],
+  "am-sidebands": [
+   "data-viz"
+  ],
   "arch-thrust": [
    "data-viz"
   ],
@@ -1712,6 +1715,9 @@
   "rc-abacus-count": [
    "data-viz"
   ],
+  "rc-filter-bode": [
+   "data-viz"
+  ],
   "rc-galton-stack": [
    "data-viz"
   ],
@@ -1842,6 +1848,9 @@
    "data-viz"
   ],
   "route-convergence": [
+   "data-viz"
+  ],
+  "sampling-alias": [
    "data-viz"
   ],
   "scale-zoom": [
