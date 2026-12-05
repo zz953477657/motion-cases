@@ -874,5 +874,8 @@
  "orbit-precession": 4.95,
  "coriolis-deflect": 4.7,
  "dew-point-rh": 4.4,
- "geostrophic-balance": 4.2
+ "geostrophic-balance": 4.2,
+ "strata-section": 4.6,
+ "fault-offset": 4.7,
+ "river-terraces": 4.85
 }

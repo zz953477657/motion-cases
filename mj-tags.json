@@ -94,12 +94,12 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 158
+   "count": 160
   },
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 71
+   "count": 72
   },
   {
    "key": "glitch",
@@ -1543,6 +1543,9 @@
   "dew-point-rh": [
    "data-viz"
   ],
+  "fault-offset": [
+   "ui-mockup"
+  ],
   "flow-cache-hit-path": [
    "data-viz"
   ],
@@ -1659,6 +1662,9 @@
    "data-viz"
   ],
   "rhythm-swing-groove": [
+   "data-viz"
+  ],
+  "river-terraces": [
    "data-viz"
   ],
   "rm-animated-bar-chart": [
@@ -1860,6 +1866,9 @@
    "data-viz"
   ],
   "story-undersea-packet": [
+   "data-viz"
+  ],
+  "strata-section": [
    "data-viz"
   ],
   "tape-scroll-fixed-pointer": [
