@@ -697,9 +697,10 @@ node server.mjs
 
 实测（1440×900，本地 `python3 -m http.server --directory dist`）：首屏 **4.6MB → 1.56MB**、mp4 请求 **28 → 0**；滚两屏 **19.3MB → 1.82MB**。
 
-**2026-12-05 复测（722 张，`tools/check_first_screen.mjs`，CDP 量的是线上 gzip 后的 `transferSize`）：**
-- 桌面 1440×1000：首屏窗口内 **719KB**、滚两屏 **1496KB**；移动 390×844：**631KB / 685KB**，第一张卡出现约 **436ms**。
-- 这 719KB 里真正必需的是两样：`cases.json`（原始 789KB → **gzip 283KB**，网格靠它渲染）和首屏 65 张缩略图（**262KB**，平均 4KB）；其余是 `posters.json`、`mj-tags.json`、`tech-stack.json`、`inspiration.json` 等小 JSON 和 2 条预览。
+**2026-12-05 复测（`tools/check_first_screen.mjs`，CDP 量的是线上 gzip 后的 `transferSize`）：**
+- **722 张时**：桌面 1440×1000 首屏窗口内 **719KB**、滚两屏 **1496KB**；移动 390×844 **631KB / 685KB**，第一张卡出现约 **436ms**。
+- **725 张时（声与谱族上线后重测）**：桌面首屏 **879KB**、滚两屏 **1568KB**；移动 **650KB / 704KB**、首卡 **417ms**。比 722 张那次高，原因能指认：`json` 分片从 10 片变 12 片（416KB → 460KB），首屏可见卡的预览从 2 条变 4 条（多 144KB）——不是页面变重了，是首屏恰好排到了带预览的新卡。
+- 按键看，真正必需的是两样：`cases.json`（725 张时原始约 800KB → **gzip 约 288KB**，网格靠它渲染）和首屏缩略图（桌面 67 张 **274KB**，平均 4KB），其余是各类小 JSON 与预览片段。
 - 量法改了，所以别拿这一行和上面的 1.56MB 直接比：上面是本地 `http.server`（无 gzip）+ 1440×900 的口径，下面是线上 gzip 口径；两份都在，是因为它们量的不是同一件事。
 - 这一轮顺手做掉的两件事：① 引导链里 `inspiration.json` / `theme-cards.json` / `dupes.json` / `card-themes.json` 原来是四个串行 `await`（一次往返接一次），改成先并发发起再逐个 `await`——字节数不变，少几轮 RTT；② 390 宽下五个页签被 flex 压成**一字一行**（「形/式/卡」竖排）、第五个被切掉——`@media (max-width:720px)` 里改成单行横向滚动 + 右缘渐隐，`.tab{flex:0 0 auto;white-space:nowrap}`，实测页签条 `scrollWidth 581 / clientWidth 362`、五个页签都 39px 高。
 - 迁移到 GitHub Pages 后这一节的数字要重跑：`python3 tools/build_static.py && python3 -m http.server 5417 --directory dist`，再 `node tools/check_first_screen.mjs --url http://127.0.0.1:5417/`。
