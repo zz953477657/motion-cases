@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 160
+   "count": 163
   },
   {
    "key": "ui-mockup",
@@ -1462,6 +1462,9 @@
   "brake-reticle-lock": [
    "data-viz"
   ],
+  "calendar-convert": [
+   "data-viz"
+  ],
   "changelog-scroll-brake": [
    "data-viz"
   ],
@@ -1781,6 +1784,9 @@
   "rm2-waterfall-chart": [
    "data-viz"
   ],
+  "scale-zoom": [
+   "data-viz"
+  ],
   "signal-ema-lag": [
    "data-viz"
   ],
@@ -1878,6 +1884,9 @@
    "data-viz"
   ],
   "unit-dot-swarm-regroup": [
+   "data-viz"
+  ],
+  "unit-slide": [
    "data-viz"
   ],
   "vb-cascade": [
