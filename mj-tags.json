@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 33
+   "count": 32
   },
   {
    "key": "impact",
@@ -34,7 +34,7 @@
   {
    "key": "ink",
    "zh": "水墨笔意",
-   "count": 18
+   "count": 23
   },
   {
    "key": "hand-drawn",
@@ -84,7 +84,7 @@
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 112
+   "count": 111
   },
   {
    "key": "editorial",
@@ -287,6 +287,12 @@
   ],
   "gradient-word-sweep": [
    "kinetic-type"
+  ],
+  "ink-title-column": [
+   "ink"
+  ],
+  "ink-wash-title": [
+   "ink"
   ],
   "insp-type-marquee-emotion": [
    "kinetic-type"
@@ -959,7 +965,7 @@
    "procedural"
   ],
   "ink-vortex": [
-   "cinematic"
+   "ink"
   ],
   "iso-parts-assemble": [
    "cinematic"
@@ -1930,7 +1936,7 @@
    "kinetic-type"
   ],
   "ink-bleed-reveal": [
-   "kinetic-type"
+   "ink"
   ],
   "invisible-cut": [
    "kinetic-type"
@@ -2096,6 +2102,9 @@
   ],
   "impact-burst-kit": [
    "impact"
+  ],
+  "ink-seal-press": [
+   "ink"
   ],
   "insp-handdrawn-garden": [
    "hand-drawn"
