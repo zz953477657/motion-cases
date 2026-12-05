@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 181
+   "count": 184
   },
   {
    "key": "ui-mockup",
@@ -1495,6 +1495,9 @@
   "compound-growth": [
    "data-viz"
   ],
+  "consonant-shift": [
+   "data-viz"
+  ],
   "coriolis-deflect": [
    "data-viz"
   ],
@@ -1595,6 +1598,9 @@
    "data-viz"
   ],
   "geostrophic-balance": [
+   "data-viz"
+  ],
+  "glyph-evolution": [
    "data-viz"
   ],
   "harmonic-synthesis": [
@@ -1926,6 +1932,9 @@
    "data-viz"
   ],
   "strata-section": [
+   "data-viz"
+  ],
+  "syntax-tree": [
    "data-viz"
   ],
   "tape-scroll-fixed-pointer": [
