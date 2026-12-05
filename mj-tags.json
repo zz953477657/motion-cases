@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 30
+   "count": 33
   },
   {
    "key": "impact",
@@ -152,6 +152,9 @@
   "brand-ink-open": [
    "ink"
   ],
+  "cinema-title-dim": [
+   "cinematic"
+  ],
   "crane-rise-reveal": [
    "kinetic-type"
   ],
@@ -263,6 +266,9 @@
   ],
   "canvas-riso-overprint": [
    "halftone"
+  ],
+  "cinema-credits-roll": [
+   "cinematic"
   ],
   "countdown-arc-scatter": [
    "kinetic-type"
@@ -1901,6 +1907,9 @@
    "shader",
    "3d-render",
    "ui-mockup"
+  ],
+  "cinema-chapter-card": [
+   "cinematic"
   ],
   "circle-match-iris": [
    "data-viz"

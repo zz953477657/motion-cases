@@ -9,6 +9,22 @@
    }
   ]
  },
+ "cinema-title-dim": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "editorial",
+    "name": "杂志版式",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "crane-rise-reveal": {
   "themes": [
    {
@@ -522,6 +538,22 @@
     "theme": "neon",
     "name": "霓虹赛博",
     "why": "同调：夜店·游戏"
+   }
+  ]
+ },
+ "cinema-credits-roll": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8892,6 +8924,22 @@
   ]
  },
  "card-flock-tumble": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "freeform",
+    "theme": "bold",
+    "name": "大胆鲜明",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "cinema-chapter-card": {
   "themes": [
    {
     "mode": "freeform",
