@@ -6961,6 +6961,22 @@
    }
   ]
  },
+ "harmonic-synthesis": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "hash-bloom-filter": {
   "themes": [
    {
@@ -8017,6 +8033,22 @@
    }
   ]
  },
+ "spectrogram-print": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "story-astar-vs-bfs": {
   "themes": [
    {
@@ -8830,6 +8862,22 @@
     "theme": "risk_alert",
     "name": "暗黑警示",
     "why": "同调：工业科技·知识科普"
+   }
+  ]
+ },
+ "vu-needles": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },

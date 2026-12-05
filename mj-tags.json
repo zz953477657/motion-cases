@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 144
+   "count": 147
   },
   {
    "key": "ui-mockup",
@@ -1549,6 +1549,9 @@
   "geom-line-clip": [
    "data-viz"
   ],
+  "harmonic-synthesis": [
+   "data-viz"
+  ],
   "hash-bloom-filter": [
    "data-viz"
   ],
@@ -1748,6 +1751,9 @@
   "signal-moving-avg": [
    "data-viz"
   ],
+  "spectrogram-print": [
+   "data-viz"
+  ],
   "story-astar-vs-bfs": [
    "data-viz"
   ],
@@ -1883,6 +1889,9 @@
   ],
   "vk-iso": [
    "minimal-vector"
+  ],
+  "vu-needles": [
+   "data-viz"
   ],
   "anim-easing-compare": [
    "kinetic-type"
