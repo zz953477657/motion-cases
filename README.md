@@ -688,6 +688,13 @@ node server.mjs
 
 实测（1440×900，本地 `python3 -m http.server --directory dist`）：首屏 **4.6MB → 1.56MB**、mp4 请求 **28 → 0**；滚两屏 **19.3MB → 1.82MB**。
 
+**2026-12-05 复测（722 张，`tools/check_first_screen.mjs`，CDP 量的是线上 gzip 后的 `transferSize`）：**
+- 桌面 1440×1000：首屏窗口内 **719KB**、滚两屏 **1496KB**；移动 390×844：**631KB / 685KB**，第一张卡出现约 **436ms**。
+- 这 719KB 里真正必需的是两样：`cases.json`（原始 789KB → **gzip 283KB**，网格靠它渲染）和首屏 65 张缩略图（**262KB**，平均 4KB）；其余是 `posters.json`、`mj-tags.json`、`tech-stack.json`、`inspiration.json` 等小 JSON 和 2 条预览。
+- 量法改了，所以别拿这一行和上面的 1.56MB 直接比：上面是本地 `http.server`（无 gzip）+ 1440×900 的口径，下面是线上 gzip 口径；两份都在，是因为它们量的不是同一件事。
+- 这一轮顺手做掉的两件事：① 引导链里 `inspiration.json` / `theme-cards.json` / `dupes.json` / `card-themes.json` 原来是四个串行 `await`（一次往返接一次），改成先并发发起再逐个 `await`——字节数不变，少几轮 RTT；② 390 宽下五个页签被 flex 压成**一字一行**（「形/式/卡」竖排）、第五个被切掉——`@media (max-width:720px)` 里改成单行横向滚动 + 右缘渐隐，`.tab{flex:0 0 auto;white-space:nowrap}`，实测页签条 `scrollWidth 581 / clientWidth 362`、五个页签都 39px 高。
+- 迁移到 GitHub Pages 后这一节的数字要重跑：`python3 tools/build_static.py && python3 -m http.server 5417 --directory dist`，再 `node tools/check_first_screen.mjs --url http://127.0.0.1:5417/`。
+
 GitHub Pages 本身（Fastly CDN）在国内的 TTFB 是 1s 级，这部分没法靠改代码解决：要更快只能上自定义域名挂 Cloudflare 或换国内对象存储（需备案）。页面本身现在的瓶颈已经不是体积了。
 
 ## 提示词：每张卡两段（效果 / 模板）
