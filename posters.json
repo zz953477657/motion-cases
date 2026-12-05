@@ -886,5 +886,8 @@
  "arch-thrust": 4.85,
  "standing-wave": 4.2,
  "beat-frequency": 4.8,
- "doppler-shift": 4.3
+ "doppler-shift": 4.3,
+ "natural-selection-shift": 4.6,
+ "phylogeny-tree": 4.6,
+ "morphogen-bands": 4.6
 }

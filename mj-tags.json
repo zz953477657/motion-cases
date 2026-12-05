@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 169
+   "count": 172
   },
   {
    "key": "ui-mockup",
@@ -1618,6 +1618,12 @@
   "map-route-arcs": [
    "data-viz"
   ],
+  "morphogen-bands": [
+   "data-viz"
+  ],
+  "natural-selection-shift": [
+   "data-viz"
+  ],
   "needle-sweep-selftest": [
    "data-viz"
   ],
@@ -1650,6 +1656,9 @@
    "data-viz"
   ],
   "pathfind-quadtree-split": [
+   "data-viz"
+  ],
+  "phylogeny-tree": [
    "data-viz"
   ],
   "plotter-contour-scan": [
