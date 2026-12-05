@@ -826,16 +826,10 @@
  "riso-misreg-type": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "neon",
+    "name": "霓虹赛博",
+    "why": "与「双色叠印 · 网点与套准」同机制，整片调子可以通用"
    }
   ]
  },
@@ -1164,16 +1158,10 @@
  "rm2-ink-underline": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "monet",
+    "name": "印象派",
+    "why": "与「描边字 · 实心填入」同机制，整片调子可以通用"
    }
   ]
  },
@@ -1424,16 +1412,10 @@
  "rough-marker-doodle": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "monet",
+    "name": "印象派",
+    "why": "与「描边字 · 实心填入」同机制，整片调子可以通用"
    }
   ]
  },
@@ -1457,15 +1439,27 @@
   "themes": [
    {
     "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
+    "theme": "steel-amber",
+    "name": "钢灰警黄",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "freeform",
+    "theme": "solemn-cream",
+    "name": "端庄严谨",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "canvas",
+    "theme": "editorial",
+    "name": "杂志版式",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    },
    {
     "mode": "canvas",
     "theme": "swiss",
     "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    }
   ]
  },
@@ -1473,15 +1467,27 @@
   "themes": [
    {
     "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
+    "theme": "steel-amber",
+    "name": "钢灰警黄",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "freeform",
+    "theme": "solemn-cream",
+    "name": "端庄严谨",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "canvas",
+    "theme": "editorial",
+    "name": "杂志版式",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    },
    {
     "mode": "canvas",
     "theme": "swiss",
     "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    }
   ]
  },
@@ -1489,15 +1495,27 @@
   "themes": [
    {
     "mode": "freeform",
-    "theme": "serious-dark",
-    "name": "严肃深色",
-    "why": "按这一类的内容气质挑的调子"
+    "theme": "steel-amber",
+    "name": "钢灰警黄",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "freeform",
+    "theme": "solemn-cream",
+    "name": "端庄严谨",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "canvas",
+    "theme": "editorial",
+    "name": "杂志版式",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    },
    {
     "mode": "canvas",
     "theme": "swiss",
     "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    }
   ]
  },
@@ -3190,16 +3208,28 @@
  "rm2-layout-guides": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "shangwu",
-    "name": "蓝白商务",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "freeform",
+    "theme": "steel-amber",
+    "name": "钢灰警黄",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "freeform",
+    "theme": "solemn-cream",
+    "name": "端庄严谨",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "canvas",
+    "theme": "editorial",
+    "name": "杂志版式",
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    },
    {
     "mode": "canvas",
     "theme": "swiss",
     "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "why": "与「瑞士网格 · 齐左标题」同机制，整片调子可以通用"
    }
   ]
  },
@@ -3600,16 +3630,10 @@
  "voice-waveform-live": {
   "themes": [
    {
-    "mode": "image",
-    "theme": "shangwu",
-    "name": "蓝白商务",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
    }
   ]
  },
@@ -4752,16 +4776,22 @@
  "three-cloth-flag": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "chalkboard",
+    "name": "粉笔黑板",
+    "why": "与「布帘解算 · 风里垂落」同机制，整片调子可以通用"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "interview",
+    "name": "访谈对话",
+    "why": "与「布帘解算 · 风里垂落」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "image",
+    "theme": "weisuo-general",
+    "name": "微缩世界",
+    "why": "与「布料解算 · 裹住球面」同机制，整片调子可以通用"
    }
   ]
  },
@@ -4826,16 +4856,28 @@
  "three-csg-carve": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "pencil_note",
+    "name": "铅笔笔记",
+    "why": "与「爆炸视图 · 镜头模组」同机制，整片调子可以通用"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "howto_retro",
+    "name": "复古教程",
+    "why": "与「爆炸视图 · 镜头模组」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "image",
+    "theme": "isometric",
+    "name": "等距3D",
+    "why": "与「剖切 · 外壳与内芯」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "image",
+    "theme": "ai_skill",
+    "name": "潮流拼贴",
+    "why": "与「剖切 · 外壳与内芯」同机制，整片调子可以通用"
    }
   ]
  },
@@ -5168,16 +5210,16 @@
  "three-iso-contour": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "poster",
+    "name": "蓝笔板报",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    },
    {
-    "mode": "canvas",
-    "theme": "liquid-glass",
-    "name": "液态玻璃",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "flat_knowledge",
+    "name": "扁平图解",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    }
   ]
  },
@@ -6434,32 +6476,20 @@
  "audio-spectrum": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
    }
   ]
  },
  "audio-waveform": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
    }
   ]
  },
@@ -6522,6 +6552,22 @@
   ]
  },
  "changelog-scroll-brake": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "cloud-base": {
   "themes": [
    {
     "mode": "freeform",
@@ -7092,16 +7138,16 @@
  "map-contour-fill": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "poster",
+    "name": "蓝笔板报",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    },
    {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "flat_knowledge",
+    "name": "扁平图解",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    }
   ]
  },
@@ -7140,16 +7186,10 @@
  "map-projection-morph": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "isometric",
+    "name": "等距3D",
+    "why": "与「叙事长片 · 为什么格陵兰在世界地图上看起来和非洲一样大」同机制，整片调子可以通用"
    }
   ]
  },
@@ -7233,7 +7273,7 @@
    }
   ]
  },
- "oscilloscope-stream": {
+ "orbit-precession": {
   "themes": [
    {
     "mode": "freeform",
@@ -7246,6 +7286,16 @@
     "theme": "swiss",
     "name": "瑞士网格",
     "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "oscilloscope-stream": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
    }
   ]
  },
@@ -7332,16 +7382,16 @@
  "plotter-contour-scan": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "poster",
+    "name": "蓝笔板报",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    },
    {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "flat_knowledge",
+    "name": "扁平图解",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    }
   ]
  },
@@ -7962,16 +8012,28 @@
  "rm2-slope-chart": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "data_illus",
+    "name": "数据插画",
+    "why": "与「柱状图逐根长出来」同机制，整片调子可以通用"
    },
    {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "data_flat",
+    "name": "数据磁贴",
+    "why": "与「柱状图逐根长出来」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "image",
+    "theme": "wealth",
+    "name": "清新商务",
+    "why": "与「柱状图逐根长出来」同机制，整片调子可以通用"
+   },
+   {
+    "mode": "image",
+    "theme": "energy",
+    "name": "高能醒目",
+    "why": "与「瀑布累加 · 总计落位」同机制，整片调子可以通用"
    }
   ]
  },
@@ -8130,6 +8192,16 @@
   ]
  },
  "spectrogram-print": {
+  "themes": [
+   {
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
+   }
+  ]
+ },
+ "star-magnitude": {
   "themes": [
    {
     "mode": "freeform",
@@ -8292,16 +8364,10 @@
  "story-map-projection-lie": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "isometric",
+    "name": "等距3D",
+    "why": "与「叙事长片 · 为什么格陵兰在世界地图上看起来和非洲一样大」同机制，整片调子可以通用"
    }
   ]
  },
@@ -8964,16 +9030,10 @@
  "vu-needles": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "deep-serene",
-    "name": "沉静雅致",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "canvas",
-    "theme": "swiss",
-    "name": "瑞士网格",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "pixel",
+    "name": "像素艺术",
+    "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
    }
   ]
  },
@@ -10400,16 +10460,10 @@
  "print-overprint": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
-   },
-   {
-    "mode": "freeform",
-    "theme": "starry-violet",
-    "name": "星辰深紫",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "handdraw",
+    "theme": "neon",
+    "name": "霓虹赛博",
+    "why": "与「双色叠印 · 网点与套准」同机制，整片调子可以通用"
    }
   ]
  },
@@ -10588,16 +10642,16 @@
  "riso-halftone-figure": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "ukiyoe",
+    "name": "和风线描",
+    "why": "与「印刷网点套色」同机制，整片调子可以通用"
    },
    {
-    "mode": "freeform",
-    "theme": "starry-violet",
-    "name": "星辰深紫",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "news_clip",
+    "name": "剪报拼贴",
+    "why": "与「印刷网点套色」同机制，整片调子可以通用"
    }
   ]
  },
@@ -11068,16 +11122,16 @@
  "rm-topo-lines": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "poster",
+    "name": "蓝笔板报",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    },
    {
-    "mode": "freeform",
-    "theme": "starry-violet",
-    "name": "星辰深紫",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "flat_knowledge",
+    "name": "扁平图解",
+    "why": "与「等值线 · 地形扫描」同机制，整片调子可以通用"
    }
   ]
  },
@@ -11564,16 +11618,16 @@
  "three-halftone-solid": {
   "themes": [
    {
-    "mode": "freeform",
-    "theme": "cyber-neon",
-    "name": "算法朋克",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "ukiyoe",
+    "name": "和风线描",
+    "why": "与「印刷网点套色」同机制，整片调子可以通用"
    },
    {
-    "mode": "freeform",
-    "theme": "starry-violet",
-    "name": "星辰深紫",
-    "why": "按这一类的内容气质挑的调子"
+    "mode": "image",
+    "theme": "news_clip",
+    "name": "剪报拼贴",
+    "why": "与「印刷网点套色」同机制，整片调子可以通用"
    }
   ]
  },

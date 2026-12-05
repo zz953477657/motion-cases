@@ -868,5 +868,8 @@
  "map-label-fit": 4.9,
  "lattice-diffraction": 3.3,
  "mitosis-steps": 4.6,
- "birefringence-bands": 3.7
+ "birefringence-bands": 3.7,
+ "star-magnitude": 4.4,
+ "cloud-base": 4.6,
+ "orbit-precession": 4.95
 }

@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 152
+   "count": 155
   },
   {
    "key": "ui-mockup",
@@ -1465,6 +1465,9 @@
   "changelog-scroll-brake": [
    "data-viz"
   ],
+  "cloud-base": [
+   "data-viz"
+  ],
   "codec-delta-quant": [
    "data-viz"
   ],
@@ -1598,6 +1601,9 @@
    "data-viz"
   ],
   "ode-verlet-orbit": [
+   "data-viz"
+  ],
+  "orbit-precession": [
    "data-viz"
   ],
   "oscilloscope-stream": [
@@ -1770,6 +1776,9 @@
    "data-viz"
   ],
   "spectrogram-print": [
+   "data-viz"
+  ],
+  "star-magnitude": [
    "data-viz"
   ],
   "story-astar-vs-bfs": [
