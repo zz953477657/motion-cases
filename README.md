@@ -111,7 +111,7 @@ node server.mjs
 | 13 | 扫描线终端 | 3px 扫描线 + 荫罩栅格 + 磷光 text-shadow + 44 帧一趟的滚动亮带 | 曲面与余辉是 CSS 近似，卡上写明了边界 |
 | 14 | 剪纸分层 | 四层纸片（深→浅）+ 切口高光 + 固定方向投影，纸字两层错位 | 投影与层深是 shadow 与明度，不是光照 |
 
-**30 秒风格片**（`scenes/style-film.tsx` → `out/style-film.mp4`，900 帧 / 30.0 秒 / 1920×1080）：从 14 块里挑 10 块，按"明暗与力度"交替排（包豪斯 → 瑞士编辑 → 动态字排 → 孔版 → 构成主义 → 数据即艺术 → 和纸与墨 → 电影片头 → 扫描线终端 → 剪纸分层），每块 99 帧、段间 10 帧交叉切边，左下角常驻 `STYLE REEL 03/10 名称` 角标、底部一条 2px 进度线。它不回答"这张卡怎么做"，只回答"我们的美术范围有多宽"——给客户看 30 秒比翻 14 张图快。
+**30 秒风格片**（`scenes/style-film.tsx` → `out/style-film.mp4`，视频流 900 帧 / 30.000 秒 / 1920×1080；容器里另有一条静音 AAC 轨，所以播放器显示的时长是 30.06 秒）：从 14 块里挑 10 块，按"明暗与力度"交替排（包豪斯 → 瑞士编辑 → 动态字排 → 孔版 → 构成主义 → 数据即艺术 → 和纸与墨 → 电影片头 → 扫描线终端 → 剪纸分层），每块 99 帧、段间 10 帧交叉切边，左下角常驻 `STYLE REEL 03/10 名称` 角标、底部一条 2px 进度线。它不回答"这张卡怎么做"，只回答"我们的美术范围有多宽"——给客户看 30 秒比翻 14 张图快。
 两个实现约束写在这里，免得下次又踩：① 本机 headless 不支持 html-in-canvas 的 `captureElementImage`，`@remotion/transitions` 里 film-burn / dissolve / zoom-blur / crosswarp / book-flip / swap / ripple / dreamy-zoom / cross-zoom / zoom-in-out / linear-blur 一律抛 `DOMException`，能用的只有 wipe / fade / slide / flip / iris / clock-wipe / none（判据：该 `*.mjs` 里有没有 `captureElementImage`）；② 角标不能在段首翻——10 帧切边期间画面还是上一块，角标要等切边过半（`frame - XFADE/2`）才换名字，否则会看到"角标写着下一块、画面还是上一块"。
 
 **皮肤对照实验**（`scenes/skin-probe.tsx`，产物 `out/skin-probe.png` / `.mp4`）：同一张卡的骨架逐字相同（同一个 kicker、同一个两行标题、同样四根柱、同一个数字），只换 token——底色 / 字族 / 强调色 / 描边 / 纹理。
