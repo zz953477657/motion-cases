@@ -4341,6 +4341,22 @@
    }
   ]
  },
+ "mitosis-steps": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "cyber-neon",
+    "name": "算法朋克",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "liquid-glass",
+    "name": "液态玻璃",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "p5-drawing-machine": {
   "themes": [
    {
@@ -6473,6 +6489,22 @@
    }
   ]
  },
+ "birefringence-bands": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "brake-reticle-lock": {
   "themes": [
    {
@@ -7010,6 +7042,22 @@
   ]
  },
  "hash-merkle-proof": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "lattice-diffraction": {
   "themes": [
    {
     "mode": "freeform",

@@ -865,5 +865,8 @@
  "word-relay-geometry": 2.67,
  "map-choropleth-step": 4.2,
  "map-contour-fill": 4.2,
- "map-label-fit": 4.9
+ "map-label-fit": 4.9,
+ "lattice-diffraction": 3.3,
+ "mitosis-steps": 4.6,
+ "birefringence-bands": 3.7
 }

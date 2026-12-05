@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 32
+   "count": 33
   },
   {
    "key": "impact",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 150
+   "count": 152
   },
   {
    "key": "ui-mockup",
@@ -1018,6 +1018,9 @@
   "mech-ratchet": [
    "cinematic"
   ],
+  "mitosis-steps": [
+   "cinematic"
+  ],
   "p5-drawing-machine": [
    "procedural"
   ],
@@ -1453,6 +1456,9 @@
   "before-after-slider-scrub": [
    "data-viz"
   ],
+  "birefringence-bands": [
+   "data-viz"
+  ],
   "brake-reticle-lock": [
    "data-viz"
   ],
@@ -1559,6 +1565,9 @@
    "data-viz"
   ],
   "hash-merkle-proof": [
+   "data-viz"
+  ],
+  "lattice-diffraction": [
    "data-viz"
   ],
   "map-choropleth-step": [
