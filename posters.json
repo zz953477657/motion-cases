@@ -892,5 +892,8 @@
  "morphogen-bands": 4.6,
  "signal-greenwave": 4.6,
  "route-convergence": 4.6,
- "queue-littles-law": 4.8
+ "queue-littles-law": 4.8,
+ "parallax-distance": 4.6,
+ "blackbody-spectrum": 4.4,
+ "kepler-third-law": 4.6
 }

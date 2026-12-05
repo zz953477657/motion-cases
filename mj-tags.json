@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 175
+   "count": 178
   },
   {
    "key": "ui-mockup",
@@ -1468,6 +1468,9 @@
   "birefringence-bands": [
    "data-viz"
   ],
+  "blackbody-spectrum": [
+   "data-viz"
+  ],
   "brake-reticle-lock": [
    "data-viz"
   ],
@@ -1597,6 +1600,9 @@
   "hash-merkle-proof": [
    "data-viz"
   ],
+  "kepler-third-law": [
+   "data-viz"
+  ],
   "lattice-diffraction": [
    "data-viz"
   ],
@@ -1648,6 +1654,9 @@
   "p5-pixel-mosaic": [
    "paper",
    "procedural"
+  ],
+  "parallax-distance": [
+   "data-viz"
   ],
   "pathfind-astar-grid": [
    "data-viz"
