@@ -904,5 +904,8 @@
  "syntax-tree": 4.6,
  "sidereal-day": 4.6,
  "timezone-date-line": 4.6,
- "leap-year-rule": 4.8
+ "leap-year-rule": 4.8,
+ "clt-means": 4.6,
+ "bayes-base-rate": 4.6,
+ "simpson-paradox": 4.6
 }

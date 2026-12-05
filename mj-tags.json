@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 187
+   "count": 190
   },
   {
    "key": "ui-mockup",
@@ -1456,6 +1456,9 @@
   "axis-rescale-shock": [
    "data-viz"
   ],
+  "bayes-base-rate": [
+   "data-viz"
+  ],
   "beam-moment": [
    "data-viz"
   ],
@@ -1481,6 +1484,9 @@
    "data-viz"
   ],
   "cloud-base": [
+   "data-viz"
+  ],
+  "clt-means": [
    "data-viz"
   ],
   "codec-delta-quant": [
@@ -1854,6 +1860,9 @@
    "data-viz"
   ],
   "signal-moving-avg": [
+   "data-viz"
+  ],
+  "simpson-paradox": [
    "data-viz"
   ],
   "spectrogram-print": [
