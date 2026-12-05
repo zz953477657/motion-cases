@@ -30,6 +30,20 @@
   .dhead-actions{display:flex;gap:8px;align-items:center;margin-right:10px}
   .dhead-actions .ghost{font-size:12px;padding:5px 10px;white-space:nowrap}
   @media (max-width:720px){
+    header{padding:8px 14px}
+    .toprow{gap:8px}
+    .toprow h1{font-size:16px}
+    /* 390 宽下五个 tab 原本会被 flex 压到换行竖排（「形/式/卡」一字一行），改成一条可横滑的扁条 */
+    .tabs{order:10;flex:1 1 100%;overflow-x:auto;flex-wrap:nowrap;gap:6px;margin:2px -14px 0;padding:0 14px 3px;scrollbar-width:none;
+      -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 30px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 30px),transparent 100%)}
+    .tabs::-webkit-scrollbar{display:none}
+    .tab{flex:0 0 auto;white-space:nowrap;padding:7px 12px;font-size:13px}
+    .toprow .search{order:9;flex:1 1 100%;min-width:0;font-size:13px}
+    .filterToggle{padding:6px 10px;font-size:12.5px}
+    /* 手机上筛选区默认收起；用户主动展开时就不要再用 44vh 截断——截断会把最后一行芯片切一半 */
+    #filterPanel{padding:10px 14px 10px;max-height:none;overflow:visible}
+    main{padding:14px 14px 72px}
+    .grid{grid-template-columns:1fr;gap:12px}
     .drawer-head{flex-wrap:wrap;position:relative;padding-right:46px}
     .dhead-actions{order:3;width:100%;justify-content:flex-start;margin:8px 0 2px}
     .dhead-actions .ghost{font-size:13px;padding:6px 12px}
@@ -342,7 +356,7 @@
     var card = el('div', 'gcard');
     card.appendChild(el('div', 'geyebrow', '形 式 案 例 库'));
     card.appendChild(el('h1', '', '这个链接需要密码'));
-    var hint = el('p', 'ghint', '解锁后 ' + DAYS + ' 天内不用再输。');
+    var hint = el('p', 'ghint', '解锁后 ' + DAYS + ' 天内不用再输；没有口令就找发你链接的人要。');
     hint.appendChild(document.createElement('br'));
     var untilText = el('span');
     untilText.textContent = '链接有效期至 ' + '2026-12-10 00:21' + '。';
@@ -1783,15 +1797,23 @@ $('#iCopy').onclick = async () => {
     FILM_OK = true;
   } catch { FILM = { title: '我的成片', form: null, clips: [] }; }
   renderTimeline();
+  // 这四个 JSON 只服务「灵感参考 / 整片画风 / 去重 / 画风推荐」几个次要面板，
+  // 以前是串行 await（一个接一个，慢的时候首屏要多等四五轮往返）。改成并行：
+  // 字节数不变，但把「串行瀑布」变成「并发一轮」，首屏更早开始画网格。
+  const [riP, tcP, dupP, chP] = [
+    fetch('inspiration.json').catch(() => null),
+    fetch('theme-cards.json').catch(() => null),
+    fetch('dupes.json').catch(() => null),
+    fetch('card-themes.json').catch(() => null),
+  ];
   try {
-    const ri = await fetch('inspiration.json');
-    INSP = await ri.json();
-    $('#nInsp').textContent = INSP.length;
-    refreshAfterLoad();
+    const ri = await riP;
+    if (ri && ri.ok) { INSP = await ri.json(); $('#nInsp').textContent = INSP.length; refreshAfterLoad(); }
+    else { $('#nInsp').textContent = '0'; }
   } catch (e) { $('#nInsp').textContent = '0'; }
-  try { TC = await (await fetch('theme-cards.json')).json(); } catch { TC = {}; }
-  try { DUPES = await (await fetch('dupes.json')).json(); } catch { DUPES = {}; }
-  try { CARDTH = await (await fetch('card-themes.json')).json(); } catch { CARDTH = {}; }
+  try { TC = tcP ? await (await tcP).json() : {}; } catch { TC = {}; }
+  try { DUPES = dupP ? await (await dupP).json() : {}; } catch { DUPES = {}; }
+  try { CARDTH = chP ? await (await chP).json() : {}; } catch { CARDTH = {}; }
   try {
     const mj = await MJ_P;
     if (mj) { MJ = mj.cards || {}; MJTAGS = mj.tags || []; MJORD = {}; (mj.order || []).forEach((k, i) => MJORD[k] = i); }
