@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 184
+   "count": 187
   },
   {
    "key": "ui-mockup",
@@ -1621,6 +1621,9 @@
   "lattice-diffraction": [
    "data-viz"
   ],
+  "leap-year-rule": [
+   "data-viz"
+  ],
   "map-choropleth-step": [
    "data-viz"
   ],
@@ -1838,6 +1841,9 @@
   "scale-zoom": [
    "data-viz"
   ],
+  "sidereal-day": [
+   "data-viz"
+  ],
   "signal-ema-lag": [
    "data-viz"
   ],
@@ -1941,6 +1947,9 @@
    "data-viz"
   ],
   "timeline-travel": [
+   "data-viz"
+  ],
+  "timezone-date-line": [
    "data-viz"
   ],
   "truss-paths": [

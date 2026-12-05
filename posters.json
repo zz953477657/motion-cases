@@ -901,5 +901,8 @@
  "diversification-risk": 4.6,
  "glyph-evolution": 4.6,
  "consonant-shift": 4.6,
- "syntax-tree": 4.6
+ "syntax-tree": 4.6,
+ "sidereal-day": 4.6,
+ "timezone-date-line": 4.6,
+ "leap-year-rule": 4.8
 }
