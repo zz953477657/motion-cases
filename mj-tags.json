@@ -82,14 +82,14 @@
    "count": 6
   },
   {
-   "key": "editorial",
-   "zh": "杂志版式",
-   "count": 7
-  },
-  {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 109
+   "count": 112
+  },
+  {
+   "key": "editorial",
+   "zh": "杂志版式",
+   "count": 8
   },
   {
    "key": "data-viz",
@@ -138,6 +138,7 @@
   "glitch",
   "grain",
   "swiss-grid",
+  "kinetic-type",
   "editorial",
   "minimal-vector",
   "procedural",
@@ -145,8 +146,7 @@
   "spotlight",
   "cinematic",
   "data-viz",
-  "ui-mockup",
-  "kinetic-type"
+  "ui-mockup"
  ],
  "cards": {
   "brand-ink-open": [
@@ -286,6 +286,16 @@
    "kinetic-type"
   ],
   "karaoke-fill-sync": [
+   "kinetic-type"
+  ],
+  "kinetic-glyph-slices": [
+   "kinetic-type"
+  ],
+  "kinetic-solid-cells": [
+   "kinetic-type",
+   "editorial"
+  ],
+  "kinetic-weight-shift": [
    "kinetic-type"
   ],
   "layout-text-justify": [
