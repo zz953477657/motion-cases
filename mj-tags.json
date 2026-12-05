@@ -4,7 +4,7 @@
   {
    "key": "3d-render",
    "zh": "三维渲染",
-   "count": 131
+   "count": 125
   },
   {
    "key": "shader",
@@ -79,22 +79,22 @@
   {
    "key": "swiss-grid",
    "zh": "瑞士网格",
-   "count": 3
+   "count": 6
   },
   {
    "key": "editorial",
    "zh": "杂志版式",
-   "count": 4
+   "count": 7
   },
   {
    "key": "kinetic-type",
    "zh": "动态字体",
-   "count": 108
+   "count": 109
   },
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 142
+   "count": 144
   },
   {
    "key": "ui-mockup",
@@ -454,6 +454,18 @@
   "split-text-stagger": [
    "kinetic-type"
   ],
+  "swiss-headline-span": [
+   "swiss-grid",
+   "editorial"
+  ],
+  "swiss-table-bleed": [
+   "swiss-grid",
+   "editorial"
+  ],
+  "swiss-toc-rhythm": [
+   "swiss-grid",
+   "editorial"
+  ],
   "text-column-converge": [
    "kinetic-type"
   ],
@@ -499,7 +511,7 @@
    "halftone"
   ],
   "vb-weisuo": [
-   "3d-render"
+   "kinetic-type"
   ],
   "vb2-doodle": [
    "shader",
@@ -1528,10 +1540,10 @@
    "data-viz"
   ],
   "map-projection-morph": [
-   "3d-render"
+   "data-viz"
   ],
   "map-route-arcs": [
-   "3d-render"
+   "data-viz"
   ],
   "needle-sweep-selftest": [
    "data-viz"
@@ -1742,7 +1754,6 @@
    "data-viz"
   ],
   "story-map-projection-lie": [
-   "3d-render",
    "data-viz"
   ],
   "story-maze-and-beacon": [
@@ -1755,7 +1766,6 @@
    "data-viz"
   ],
   "story-mercator-distortion": [
-   "3d-render",
    "data-viz"
   ],
   "story-merkle-proof": [
@@ -1850,7 +1860,6 @@
    "data-viz"
   ],
   "vk-iso": [
-   "3d-render",
    "minimal-vector"
   ],
   "anim-easing-compare": [

@@ -1341,6 +1341,54 @@
    }
   ]
  },
+ "swiss-headline-span": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "swiss-table-bleed": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "swiss-toc-rhythm": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "serious-dark",
+    "name": "严肃深色",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "text-column-converge": {
   "themes": [
    {

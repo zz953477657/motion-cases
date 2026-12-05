@@ -847,5 +847,8 @@
  "plotter-scatter-errors": 5.3,
  "dataart-radial-tree": 4.6,
  "dataart-community-split": 4.9,
- "dataart-treemap-reflow": 4.6
+ "dataart-treemap-reflow": 4.6,
+ "swiss-headline-span": 4.4,
+ "swiss-toc-rhythm": 4.3,
+ "swiss-table-bleed": 4.8
 }
