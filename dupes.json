@@ -1,1 +1,1204 @@
-{}
+{
+ "plotter-contour-scan": {
+  "group": "等高线与填色",
+  "siblings": [
+   {
+    "id": "map-contour-fill",
+    "name": "等高线填色 · 高度被切成一层层"
+   },
+   {
+    "id": "p5-contour-lines",
+    "name": "等值线 · 地形扫描"
+   },
+   {
+    "id": "three-iso-contour",
+    "name": "等值线曲面 · 自下而上显影"
+   },
+   {
+    "id": "rm-topo-lines",
+    "name": "等高线 · 山体显形"
+   }
+  ]
+ },
+ "map-contour-fill": {
+  "group": "等高线与填色",
+  "siblings": [
+   {
+    "id": "plotter-contour-scan",
+    "name": "等高线 · 每隔二十米一圈"
+   },
+   {
+    "id": "p5-contour-lines",
+    "name": "等值线 · 地形扫描"
+   },
+   {
+    "id": "three-iso-contour",
+    "name": "等值线曲面 · 自下而上显影"
+   },
+   {
+    "id": "rm-topo-lines",
+    "name": "等高线 · 山体显形"
+   }
+  ]
+ },
+ "p5-contour-lines": {
+  "group": "等高线与填色",
+  "siblings": [
+   {
+    "id": "plotter-contour-scan",
+    "name": "等高线 · 每隔二十米一圈"
+   },
+   {
+    "id": "map-contour-fill",
+    "name": "等高线填色 · 高度被切成一层层"
+   },
+   {
+    "id": "three-iso-contour",
+    "name": "等值线曲面 · 自下而上显影"
+   },
+   {
+    "id": "rm-topo-lines",
+    "name": "等高线 · 山体显形"
+   }
+  ]
+ },
+ "three-iso-contour": {
+  "group": "等高线与填色",
+  "siblings": [
+   {
+    "id": "plotter-contour-scan",
+    "name": "等高线 · 每隔二十米一圈"
+   },
+   {
+    "id": "map-contour-fill",
+    "name": "等高线填色 · 高度被切成一层层"
+   },
+   {
+    "id": "p5-contour-lines",
+    "name": "等值线 · 地形扫描"
+   },
+   {
+    "id": "rm-topo-lines",
+    "name": "等高线 · 山体显形"
+   }
+  ]
+ },
+ "rm-topo-lines": {
+  "group": "等高线与填色",
+  "siblings": [
+   {
+    "id": "plotter-contour-scan",
+    "name": "等高线 · 每隔二十米一圈"
+   },
+   {
+    "id": "map-contour-fill",
+    "name": "等高线填色 · 高度被切成一层层"
+   },
+   {
+    "id": "p5-contour-lines",
+    "name": "等值线 · 地形扫描"
+   },
+   {
+    "id": "three-iso-contour",
+    "name": "等值线曲面 · 自下而上显影"
+   }
+  ]
+ },
+ "story-mercator-distortion": {
+  "group": "地图投影与失真",
+  "siblings": [
+   {
+    "id": "map-projection-morph",
+    "name": "投影变形 · 同一张网，两种铺法"
+   },
+   {
+    "id": "story-map-projection-lie",
+    "name": "叙事长片 · 世界地图为什么一直在骗你？"
+   }
+  ]
+ },
+ "map-projection-morph": {
+  "group": "地图投影与失真",
+  "siblings": [
+   {
+    "id": "story-mercator-distortion",
+    "name": "叙事长片 · 为什么格陵兰在世界地图上看起来和非洲一样大"
+   },
+   {
+    "id": "story-map-projection-lie",
+    "name": "叙事长片 · 世界地图为什么一直在骗你？"
+   }
+  ]
+ },
+ "story-map-projection-lie": {
+  "group": "地图投影与失真",
+  "siblings": [
+   {
+    "id": "story-mercator-distortion",
+    "name": "叙事长片 · 为什么格陵兰在世界地图上看起来和非洲一样大"
+   },
+   {
+    "id": "map-projection-morph",
+    "name": "投影变形 · 同一张网，两种铺法"
+   }
+  ]
+ },
+ "audio-spectrum": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-waveform",
+    "name": "波形 · 最后 0.875 秒"
+   },
+   {
+    "id": "oscilloscope-stream",
+    "name": "示波流线 · 右端实时写入"
+   },
+   {
+    "id": "voice-waveform-live",
+    "name": "录音胶囊实时声纹"
+   },
+   {
+    "id": "karaoke-fill-sync",
+    "name": "跟唱填色 · 词随声亮"
+   },
+   {
+    "id": "spectrogram-print",
+    "name": "短时傅里叶 · 把声音摊成一张纸"
+   },
+   {
+    "id": "vu-needles",
+    "name": "电平表 · 指针追不上电平"
+   }
+  ]
+ },
+ "audio-waveform": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-spectrum",
+    "name": "频谱 · 低频到高频在说什么"
+   },
+   {
+    "id": "oscilloscope-stream",
+    "name": "示波流线 · 右端实时写入"
+   },
+   {
+    "id": "voice-waveform-live",
+    "name": "录音胶囊实时声纹"
+   },
+   {
+    "id": "karaoke-fill-sync",
+    "name": "跟唱填色 · 词随声亮"
+   },
+   {
+    "id": "spectrogram-print",
+    "name": "短时傅里叶 · 把声音摊成一张纸"
+   },
+   {
+    "id": "vu-needles",
+    "name": "电平表 · 指针追不上电平"
+   }
+  ]
+ },
+ "oscilloscope-stream": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-spectrum",
+    "name": "频谱 · 低频到高频在说什么"
+   },
+   {
+    "id": "audio-waveform",
+    "name": "波形 · 最后 0.875 秒"
+   },
+   {
+    "id": "voice-waveform-live",
+    "name": "录音胶囊实时声纹"
+   },
+   {
+    "id": "karaoke-fill-sync",
+    "name": "跟唱填色 · 词随声亮"
+   },
+   {
+    "id": "spectrogram-print",
+    "name": "短时傅里叶 · 把声音摊成一张纸"
+   },
+   {
+    "id": "vu-needles",
+    "name": "电平表 · 指针追不上电平"
+   }
+  ]
+ },
+ "voice-waveform-live": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-spectrum",
+    "name": "频谱 · 低频到高频在说什么"
+   },
+   {
+    "id": "audio-waveform",
+    "name": "波形 · 最后 0.875 秒"
+   },
+   {
+    "id": "oscilloscope-stream",
+    "name": "示波流线 · 右端实时写入"
+   },
+   {
+    "id": "karaoke-fill-sync",
+    "name": "跟唱填色 · 词随声亮"
+   },
+   {
+    "id": "spectrogram-print",
+    "name": "短时傅里叶 · 把声音摊成一张纸"
+   },
+   {
+    "id": "vu-needles",
+    "name": "电平表 · 指针追不上电平"
+   }
+  ]
+ },
+ "karaoke-fill-sync": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-spectrum",
+    "name": "频谱 · 低频到高频在说什么"
+   },
+   {
+    "id": "audio-waveform",
+    "name": "波形 · 最后 0.875 秒"
+   },
+   {
+    "id": "oscilloscope-stream",
+    "name": "示波流线 · 右端实时写入"
+   },
+   {
+    "id": "voice-waveform-live",
+    "name": "录音胶囊实时声纹"
+   },
+   {
+    "id": "spectrogram-print",
+    "name": "短时傅里叶 · 把声音摊成一张纸"
+   },
+   {
+    "id": "vu-needles",
+    "name": "电平表 · 指针追不上电平"
+   }
+  ]
+ },
+ "spectrogram-print": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-spectrum",
+    "name": "频谱 · 低频到高频在说什么"
+   },
+   {
+    "id": "audio-waveform",
+    "name": "波形 · 最后 0.875 秒"
+   },
+   {
+    "id": "oscilloscope-stream",
+    "name": "示波流线 · 右端实时写入"
+   },
+   {
+    "id": "voice-waveform-live",
+    "name": "录音胶囊实时声纹"
+   },
+   {
+    "id": "karaoke-fill-sync",
+    "name": "跟唱填色 · 词随声亮"
+   },
+   {
+    "id": "vu-needles",
+    "name": "电平表 · 指针追不上电平"
+   }
+  ]
+ },
+ "vu-needles": {
+  "group": "声音成图",
+  "siblings": [
+   {
+    "id": "audio-spectrum",
+    "name": "频谱 · 低频到高频在说什么"
+   },
+   {
+    "id": "audio-waveform",
+    "name": "波形 · 最后 0.875 秒"
+   },
+   {
+    "id": "oscilloscope-stream",
+    "name": "示波流线 · 右端实时写入"
+   },
+   {
+    "id": "voice-waveform-live",
+    "name": "录音胶囊实时声纹"
+   },
+   {
+    "id": "karaoke-fill-sync",
+    "name": "跟唱填色 · 词随声亮"
+   },
+   {
+    "id": "spectrogram-print",
+    "name": "短时傅里叶 · 把声音摊成一张纸"
+   }
+  ]
+ },
+ "three-dof-bokeh": {
+  "group": "景深与失焦",
+  "siblings": [
+   {
+    "id": "three-dof-layers",
+    "name": "景深 · 三层不同的糊"
+   },
+   {
+    "id": "rm2-focus-pan-text",
+    "name": "镜头逐行下移对焦"
+   }
+  ]
+ },
+ "three-dof-layers": {
+  "group": "景深与失焦",
+  "siblings": [
+   {
+    "id": "three-dof-bokeh",
+    "name": "景深推焦 · 前景实背景虚"
+   },
+   {
+    "id": "rm2-focus-pan-text",
+    "name": "镜头逐行下移对焦"
+   }
+  ]
+ },
+ "rm2-focus-pan-text": {
+  "group": "景深与失焦",
+  "siblings": [
+   {
+    "id": "three-dof-bokeh",
+    "name": "景深推焦 · 前景实背景虚"
+   },
+   {
+    "id": "three-dof-layers",
+    "name": "景深 · 三层不同的糊"
+   }
+  ]
+ },
+ "print-overprint": {
+  "group": "套印与错版",
+  "siblings": [
+   {
+    "id": "canvas-riso-overprint",
+    "name": "双色叠印 · 网点与套准"
+   },
+   {
+    "id": "riso-misreg-type",
+    "name": "套色错位 · 三版对不齐才叫套印"
+   }
+  ]
+ },
+ "canvas-riso-overprint": {
+  "group": "套印与错版",
+  "siblings": [
+   {
+    "id": "print-overprint",
+    "name": "叠印 · 两版错了位"
+   },
+   {
+    "id": "riso-misreg-type",
+    "name": "套色错位 · 三版对不齐才叫套印"
+   }
+  ]
+ },
+ "riso-misreg-type": {
+  "group": "套印与错版",
+  "siblings": [
+   {
+    "id": "print-overprint",
+    "name": "叠印 · 两版错了位"
+   },
+   {
+    "id": "canvas-riso-overprint",
+    "name": "双色叠印 · 网点与套准"
+   }
+  ]
+ },
+ "print-foil": {
+  "group": "压凸与烫金",
+  "siblings": [
+   {
+    "id": "print-emboss",
+    "name": "压凸 · 两笔错位"
+   }
+  ]
+ },
+ "print-emboss": {
+  "group": "压凸与烫金",
+  "siblings": [
+   {
+    "id": "print-foil",
+    "name": "烫金 · 光里翻面"
+   }
+  ]
+ },
+ "riso-halftone-figure": {
+  "group": "半调网点",
+  "siblings": [
+   {
+    "id": "rm2-halftone-print",
+    "name": "印刷网点套色"
+   },
+   {
+    "id": "three-halftone-solid",
+    "name": "实体网点 · 印刷化立体"
+   }
+  ]
+ },
+ "rm2-halftone-print": {
+  "group": "半调网点",
+  "siblings": [
+   {
+    "id": "riso-halftone-figure",
+    "name": "双色半调 · 人像只用点说话"
+   },
+   {
+    "id": "three-halftone-solid",
+    "name": "实体网点 · 印刷化立体"
+   }
+  ]
+ },
+ "three-halftone-solid": {
+  "group": "半调网点",
+  "siblings": [
+   {
+    "id": "riso-halftone-figure",
+    "name": "双色半调 · 人像只用点说话"
+   },
+   {
+    "id": "rm2-halftone-print",
+    "name": "印刷网点套色"
+   }
+  ]
+ },
+ "swiss-table-bleed": {
+  "group": "版式网格",
+  "siblings": [
+   {
+    "id": "swiss-headline-span",
+    "name": "跨栏标题 · 四十号四行，一百三十二号一行"
+   },
+   {
+    "id": "swiss-toc-rhythm",
+    "name": "目录节奏 · 六行等距，靠行距自己读"
+   },
+   {
+    "id": "vk-swiss-grid",
+    "name": "瑞士网格 · 齐左标题"
+   },
+   {
+    "id": "rm2-layout-guides",
+    "name": "版式参考线铺开"
+   },
+   {
+    "id": "autolayout-gap-dial",
+    "name": "间距拨盘驱动布局"
+   }
+  ]
+ },
+ "swiss-headline-span": {
+  "group": "版式网格",
+  "siblings": [
+   {
+    "id": "swiss-table-bleed",
+    "name": "跨页数据表 · 列距穿过装订线"
+   },
+   {
+    "id": "swiss-toc-rhythm",
+    "name": "目录节奏 · 六行等距，靠行距自己读"
+   },
+   {
+    "id": "vk-swiss-grid",
+    "name": "瑞士网格 · 齐左标题"
+   },
+   {
+    "id": "rm2-layout-guides",
+    "name": "版式参考线铺开"
+   },
+   {
+    "id": "autolayout-gap-dial",
+    "name": "间距拨盘驱动布局"
+   }
+  ]
+ },
+ "swiss-toc-rhythm": {
+  "group": "版式网格",
+  "siblings": [
+   {
+    "id": "swiss-table-bleed",
+    "name": "跨页数据表 · 列距穿过装订线"
+   },
+   {
+    "id": "swiss-headline-span",
+    "name": "跨栏标题 · 四十号四行，一百三十二号一行"
+   },
+   {
+    "id": "vk-swiss-grid",
+    "name": "瑞士网格 · 齐左标题"
+   },
+   {
+    "id": "rm2-layout-guides",
+    "name": "版式参考线铺开"
+   },
+   {
+    "id": "autolayout-gap-dial",
+    "name": "间距拨盘驱动布局"
+   }
+  ]
+ },
+ "vk-swiss-grid": {
+  "group": "版式网格",
+  "siblings": [
+   {
+    "id": "swiss-table-bleed",
+    "name": "跨页数据表 · 列距穿过装订线"
+   },
+   {
+    "id": "swiss-headline-span",
+    "name": "跨栏标题 · 四十号四行，一百三十二号一行"
+   },
+   {
+    "id": "swiss-toc-rhythm",
+    "name": "目录节奏 · 六行等距，靠行距自己读"
+   },
+   {
+    "id": "rm2-layout-guides",
+    "name": "版式参考线铺开"
+   },
+   {
+    "id": "autolayout-gap-dial",
+    "name": "间距拨盘驱动布局"
+   }
+  ]
+ },
+ "rm2-layout-guides": {
+  "group": "版式网格",
+  "siblings": [
+   {
+    "id": "swiss-table-bleed",
+    "name": "跨页数据表 · 列距穿过装订线"
+   },
+   {
+    "id": "swiss-headline-span",
+    "name": "跨栏标题 · 四十号四行，一百三十二号一行"
+   },
+   {
+    "id": "swiss-toc-rhythm",
+    "name": "目录节奏 · 六行等距，靠行距自己读"
+   },
+   {
+    "id": "vk-swiss-grid",
+    "name": "瑞士网格 · 齐左标题"
+   },
+   {
+    "id": "autolayout-gap-dial",
+    "name": "间距拨盘驱动布局"
+   }
+  ]
+ },
+ "autolayout-gap-dial": {
+  "group": "版式网格",
+  "siblings": [
+   {
+    "id": "swiss-table-bleed",
+    "name": "跨页数据表 · 列距穿过装订线"
+   },
+   {
+    "id": "swiss-headline-span",
+    "name": "跨栏标题 · 四十号四行，一百三十二号一行"
+   },
+   {
+    "id": "swiss-toc-rhythm",
+    "name": "目录节奏 · 六行等距，靠行距自己读"
+   },
+   {
+    "id": "vk-swiss-grid",
+    "name": "瑞士网格 · 齐左标题"
+   },
+   {
+    "id": "rm2-layout-guides",
+    "name": "版式参考线铺开"
+   }
+  ]
+ },
+ "rapier-domino-chain": {
+  "group": "多米诺连锁",
+  "siblings": [
+   {
+    "id": "rapier-domino-ramp",
+    "name": "台阶骨牌 · 三级连锁"
+   },
+   {
+    "id": "rm2-domino-run",
+    "name": "骨牌连锁 · 数字定格"
+   }
+  ]
+ },
+ "rapier-domino-ramp": {
+  "group": "多米诺连锁",
+  "siblings": [
+   {
+    "id": "rapier-domino-chain",
+    "name": "骨牌连锁 · 26 块"
+   },
+   {
+    "id": "rm2-domino-run",
+    "name": "骨牌连锁 · 数字定格"
+   }
+  ]
+ },
+ "rm2-domino-run": {
+  "group": "多米诺连锁",
+  "siblings": [
+   {
+    "id": "rapier-domino-chain",
+    "name": "骨牌连锁 · 26 块"
+   },
+   {
+    "id": "rapier-domino-ramp",
+    "name": "台阶骨牌 · 三级连锁"
+   }
+  ]
+ },
+ "rapier-pendulum-array": {
+  "group": "钟摆与链",
+  "siblings": [
+   {
+    "id": "rapier-double-pendulum",
+    "name": "双摆 · 两根杆的混沌"
+   },
+   {
+    "id": "rm-pendulum-wave",
+    "name": "钟摆波 · 相位差"
+   }
+  ]
+ },
+ "rapier-double-pendulum": {
+  "group": "钟摆与链",
+  "siblings": [
+   {
+    "id": "rapier-pendulum-array",
+    "name": "九摆 · 相位铺开"
+   },
+   {
+    "id": "rm-pendulum-wave",
+    "name": "钟摆波 · 相位差"
+   }
+  ]
+ },
+ "rm-pendulum-wave": {
+  "group": "钟摆与链",
+  "siblings": [
+   {
+    "id": "rapier-pendulum-array",
+    "name": "九摆 · 相位铺开"
+   },
+   {
+    "id": "rapier-double-pendulum",
+    "name": "双摆 · 两根杆的混沌"
+   }
+  ]
+ },
+ "canvas-paper-grain": {
+  "group": "纸与织物",
+  "siblings": [
+   {
+    "id": "glsl-paper-fiber",
+    "name": "纸纤维 · 掠射光"
+   },
+   {
+    "id": "rm-shader-weave",
+    "name": "织物编织 · 经纬起伏"
+   }
+  ]
+ },
+ "glsl-paper-fiber": {
+  "group": "纸与织物",
+  "siblings": [
+   {
+    "id": "canvas-paper-grain",
+    "name": "纸纹 · 掠光压痕"
+   },
+   {
+    "id": "rm-shader-weave",
+    "name": "织物编织 · 经纬起伏"
+   }
+  ]
+ },
+ "rm-shader-weave": {
+  "group": "纸与织物",
+  "siblings": [
+   {
+    "id": "canvas-paper-grain",
+    "name": "纸纹 · 掠光压痕"
+   },
+   {
+    "id": "glsl-paper-fiber",
+    "name": "纸纤维 · 掠射光"
+   }
+  ]
+ },
+ "dataart-treemap-reflow": {
+  "group": "树图与层级",
+  "siblings": [
+   {
+    "id": "rm2-treemap-split",
+    "name": "树图分裂 · 高亮计数"
+   },
+   {
+    "id": "dataart-sunburst-drift",
+    "name": "旭日重排 · 换一种分组，图形自己散开"
+   },
+   {
+    "id": "dataart-radial-tree",
+    "name": "径向树图 · 三枝九叶，各占一度"
+   }
+  ]
+ },
+ "rm2-treemap-split": {
+  "group": "树图与层级",
+  "siblings": [
+   {
+    "id": "dataart-treemap-reflow",
+    "name": "树图重排 · 面积不变，只换位置"
+   },
+   {
+    "id": "dataart-sunburst-drift",
+    "name": "旭日重排 · 换一种分组，图形自己散开"
+   },
+   {
+    "id": "dataart-radial-tree",
+    "name": "径向树图 · 三枝九叶，各占一度"
+   }
+  ]
+ },
+ "dataart-sunburst-drift": {
+  "group": "树图与层级",
+  "siblings": [
+   {
+    "id": "dataart-treemap-reflow",
+    "name": "树图重排 · 面积不变，只换位置"
+   },
+   {
+    "id": "rm2-treemap-split",
+    "name": "树图分裂 · 高亮计数"
+   },
+   {
+    "id": "dataart-radial-tree",
+    "name": "径向树图 · 三枝九叶，各占一度"
+   }
+  ]
+ },
+ "dataart-radial-tree": {
+  "group": "树图与层级",
+  "siblings": [
+   {
+    "id": "dataart-treemap-reflow",
+    "name": "树图重排 · 面积不变，只换位置"
+   },
+   {
+    "id": "rm2-treemap-split",
+    "name": "树图分裂 · 高亮计数"
+   },
+   {
+    "id": "dataart-sunburst-drift",
+    "name": "旭日重排 · 换一种分组，图形自己散开"
+   }
+  ]
+ },
+ "data-force-graph": {
+  "group": "网络图",
+  "siblings": [
+   {
+    "id": "three-graph-network",
+    "name": "关系网 · 脉冲沿边走"
+   },
+   {
+    "id": "plotter-network-map",
+    "name": "关系图 · 先有线，才有点"
+   },
+   {
+    "id": "rm2-graph-relayout",
+    "name": "节点图自己重排"
+   }
+  ]
+ },
+ "three-graph-network": {
+  "group": "网络图",
+  "siblings": [
+   {
+    "id": "data-force-graph",
+    "name": "力导向 · 节点自己找到位置"
+   },
+   {
+    "id": "plotter-network-map",
+    "name": "关系图 · 先有线，才有点"
+   },
+   {
+    "id": "rm2-graph-relayout",
+    "name": "节点图自己重排"
+   }
+  ]
+ },
+ "plotter-network-map": {
+  "group": "网络图",
+  "siblings": [
+   {
+    "id": "data-force-graph",
+    "name": "力导向 · 节点自己找到位置"
+   },
+   {
+    "id": "three-graph-network",
+    "name": "关系网 · 脉冲沿边走"
+   },
+   {
+    "id": "rm2-graph-relayout",
+    "name": "节点图自己重排"
+   }
+  ]
+ },
+ "rm2-graph-relayout": {
+  "group": "网络图",
+  "siblings": [
+   {
+    "id": "data-force-graph",
+    "name": "力导向 · 节点自己找到位置"
+   },
+   {
+    "id": "three-graph-network",
+    "name": "关系网 · 脉冲沿边走"
+   },
+   {
+    "id": "plotter-network-map",
+    "name": "关系图 · 先有线，才有点"
+   }
+  ]
+ },
+ "rm-animated-bar-chart": {
+  "group": "条形与变化",
+  "siblings": [
+   {
+    "id": "rm2-waterfall-chart",
+    "name": "瀑布累加 · 总计落位"
+   },
+   {
+    "id": "rm2-slope-chart",
+    "name": "斜率抬升 · 主线上扬"
+   }
+  ]
+ },
+ "rm2-waterfall-chart": {
+  "group": "条形与变化",
+  "siblings": [
+   {
+    "id": "rm-animated-bar-chart",
+    "name": "柱状图逐根长出来"
+   },
+   {
+    "id": "rm2-slope-chart",
+    "name": "斜率抬升 · 主线上扬"
+   }
+  ]
+ },
+ "rm2-slope-chart": {
+  "group": "条形与变化",
+  "siblings": [
+   {
+    "id": "rm-animated-bar-chart",
+    "name": "柱状图逐根长出来"
+   },
+   {
+    "id": "rm2-waterfall-chart",
+    "name": "瀑布累加 · 总计落位"
+   }
+  ]
+ },
+ "dataart-flow-ribbon": {
+  "group": "流带与桑基",
+  "siblings": [
+   {
+    "id": "rm2-streamgraph",
+    "name": "流图展开 · 份额落定"
+   }
+  ]
+ },
+ "rm2-streamgraph": {
+  "group": "流带与桑基",
+  "siblings": [
+   {
+    "id": "dataart-flow-ribbon",
+    "name": "桑基流带 · 粗细全是流量自己"
+   }
+  ]
+ },
+ "plotter-scatter-errors": {
+  "group": "散点与象限",
+  "siblings": [
+   {
+    "id": "rm2-quadrant-plot",
+    "name": "象限落点 · 品牌占角"
+   }
+  ]
+ },
+ "rm2-quadrant-plot": {
+  "group": "散点与象限",
+  "siblings": [
+   {
+    "id": "plotter-scatter-errors",
+    "name": "散点与误差 · 点不诚实，区间诚实"
+   }
+  ]
+ },
+ "three-explode-view": {
+  "group": "剖切与爆炸",
+  "siblings": [
+   {
+    "id": "three-clip-section",
+    "name": "剖切 · 外壳与内芯"
+   },
+   {
+    "id": "three-city-cutaway",
+    "name": "城市体量 · 剖切线"
+   },
+   {
+    "id": "three-csg-carve",
+    "name": "CSG 挖削 · 布尔减法"
+   }
+  ]
+ },
+ "three-clip-section": {
+  "group": "剖切与爆炸",
+  "siblings": [
+   {
+    "id": "three-explode-view",
+    "name": "爆炸视图 · 镜头模组"
+   },
+   {
+    "id": "three-city-cutaway",
+    "name": "城市体量 · 剖切线"
+   },
+   {
+    "id": "three-csg-carve",
+    "name": "CSG 挖削 · 布尔减法"
+   }
+  ]
+ },
+ "three-city-cutaway": {
+  "group": "剖切与爆炸",
+  "siblings": [
+   {
+    "id": "three-explode-view",
+    "name": "爆炸视图 · 镜头模组"
+   },
+   {
+    "id": "three-clip-section",
+    "name": "剖切 · 外壳与内芯"
+   },
+   {
+    "id": "three-csg-carve",
+    "name": "CSG 挖削 · 布尔减法"
+   }
+  ]
+ },
+ "three-csg-carve": {
+  "group": "剖切与爆炸",
+  "siblings": [
+   {
+    "id": "three-explode-view",
+    "name": "爆炸视图 · 镜头模组"
+   },
+   {
+    "id": "three-clip-section",
+    "name": "剖切 · 外壳与内芯"
+   },
+   {
+    "id": "three-city-cutaway",
+    "name": "城市体量 · 剖切线"
+   }
+  ]
+ },
+ "three-cloth-flag": {
+  "group": "布料模拟",
+  "siblings": [
+   {
+    "id": "three-cloth-sim",
+    "name": "布帘解算 · 风里垂落"
+   },
+   {
+    "id": "three-cloth-selfcollide",
+    "name": "布料解算 · 裹住球面"
+   }
+  ]
+ },
+ "three-cloth-sim": {
+  "group": "布料模拟",
+  "siblings": [
+   {
+    "id": "three-cloth-flag",
+    "name": "顶点动画 · 旗帜"
+   },
+   {
+    "id": "three-cloth-selfcollide",
+    "name": "布料解算 · 裹住球面"
+   }
+  ]
+ },
+ "three-cloth-selfcollide": {
+  "group": "布料模拟",
+  "siblings": [
+   {
+    "id": "three-cloth-flag",
+    "name": "顶点动画 · 旗帜"
+   },
+   {
+    "id": "three-cloth-sim",
+    "name": "布帘解算 · 风里垂落"
+   }
+  ]
+ },
+ "three-displace-relief": {
+  "group": "位移浮雕",
+  "siblings": [
+   {
+    "id": "three-displace-variants",
+    "name": "置换变体 · 三种噪声并排"
+   },
+   {
+    "id": "three-wire-terrain",
+    "name": "线框地形 · 低空掠过"
+   }
+  ]
+ },
+ "three-displace-variants": {
+  "group": "位移浮雕",
+  "siblings": [
+   {
+    "id": "three-displace-relief",
+    "name": "噪声置换 · 同心浮雕板"
+   },
+   {
+    "id": "three-wire-terrain",
+    "name": "线框地形 · 低空掠过"
+   }
+  ]
+ },
+ "three-wire-terrain": {
+  "group": "位移浮雕",
+  "siblings": [
+   {
+    "id": "three-displace-relief",
+    "name": "噪声置换 · 同心浮雕板"
+   },
+   {
+    "id": "three-displace-variants",
+    "name": "置换变体 · 三种噪声并排"
+   }
+  ]
+ },
+ "outline-word-fill": {
+  "group": "描边与标记",
+  "siblings": [
+   {
+    "id": "rm2-ink-underline",
+    "name": "毛笔分步画下划线"
+   },
+   {
+    "id": "rough-marker-doodle",
+    "name": "马克笔涂鸦 · 三道高亮"
+   }
+  ]
+ },
+ "rm2-ink-underline": {
+  "group": "描边与标记",
+  "siblings": [
+   {
+    "id": "outline-word-fill",
+    "name": "描边字 · 实心填入"
+   },
+   {
+    "id": "rough-marker-doodle",
+    "name": "马克笔涂鸦 · 三道高亮"
+   }
+  ]
+ },
+ "rough-marker-doodle": {
+  "group": "描边与标记",
+  "siblings": [
+   {
+    "id": "outline-word-fill",
+    "name": "描边字 · 实心填入"
+   },
+   {
+    "id": "rm2-ink-underline",
+    "name": "毛笔分步画下划线"
+   }
+  ]
+ },
+ "rc-abacus-count": {
+  "group": "计数与累加",
+  "siblings": [
+   {
+    "id": "rm2-abacus-count",
+    "name": "算珠进位 · 计数定格"
+   },
+   {
+    "id": "hit-counter",
+    "name": "连招计数 · 顿帧跳字"
+   }
+  ]
+ },
+ "rm2-abacus-count": {
+  "group": "计数与累加",
+  "siblings": [
+   {
+    "id": "rc-abacus-count",
+    "name": "算盘进位 · 数字跟着拨"
+   },
+   {
+    "id": "hit-counter",
+    "name": "连招计数 · 顿帧跳字"
+   }
+  ]
+ },
+ "hit-counter": {
+  "group": "计数与累加",
+  "siblings": [
+   {
+    "id": "rc-abacus-count",
+    "name": "算盘进位 · 数字跟着拨"
+   },
+   {
+    "id": "rm2-abacus-count",
+    "name": "算珠进位 · 计数定格"
+   }
+  ]
+ },
+ "mat-chrome-orb": {
+  "group": "金属与流体金属",
+  "siblings": [
+   {
+    "id": "three-metal-splash",
+    "name": "金属熔滴 · 喷溅回池"
+   }
+  ]
+ },
+ "three-metal-splash": {
+  "group": "金属与流体金属",
+  "siblings": [
+   {
+    "id": "mat-chrome-orb",
+    "name": "镜面球 · 影棚灯箱"
+   }
+  ]
+ }
+}
