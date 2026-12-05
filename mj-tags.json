@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 155
+   "count": 158
   },
   {
    "key": "ui-mockup",
@@ -1477,6 +1477,9 @@
   "codec-rle-strip": [
    "data-viz"
   ],
+  "coriolis-deflect": [
+   "data-viz"
+  ],
   "data-boxplot-iqr": [
    "data-viz"
   ],
@@ -1537,6 +1540,9 @@
   "dataart-treemap-reflow": [
    "data-viz"
   ],
+  "dew-point-rh": [
+   "data-viz"
+  ],
   "flow-cache-hit-path": [
    "data-viz"
   ],
@@ -1556,6 +1562,9 @@
    "data-viz"
   ],
   "geom-line-clip": [
+   "data-viz"
+  ],
+  "geostrophic-balance": [
    "data-viz"
   ],
   "harmonic-synthesis": [
