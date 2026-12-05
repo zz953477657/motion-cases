@@ -883,5 +883,8 @@
  "scale-zoom": 4.85,
  "beam-moment": 4.75,
  "truss-paths": 4.95,
- "arch-thrust": 4.85
+ "arch-thrust": 4.85,
+ "standing-wave": 4.2,
+ "beat-frequency": 4.8,
+ "doppler-shift": 4.3
 }

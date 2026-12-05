@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 166
+   "count": 169
   },
   {
    "key": "ui-mockup",
@@ -1459,6 +1459,9 @@
   "beam-moment": [
    "data-viz"
   ],
+  "beat-frequency": [
+   "data-viz"
+  ],
   "before-after-slider-scrub": [
    "data-viz"
   ],
@@ -1550,6 +1553,9 @@
    "data-viz"
   ],
   "dew-point-rh": [
+   "data-viz"
+  ],
+  "doppler-shift": [
    "data-viz"
   ],
   "fault-offset": [
@@ -1803,6 +1809,9 @@
    "data-viz"
   ],
   "spectrogram-print": [
+   "data-viz"
+  ],
+  "standing-wave": [
    "data-viz"
   ],
   "star-magnitude": [

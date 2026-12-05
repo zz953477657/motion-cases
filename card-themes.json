@@ -6535,6 +6535,22 @@
    }
   ]
  },
+ "beat-frequency": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "before-after-slider-scrub": {
   "themes": [
    {
@@ -6992,6 +7008,22 @@
   ]
  },
  "dew-point-rh": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "doppler-shift": {
   "themes": [
    {
     "mode": "freeform",
@@ -8342,6 +8374,22 @@
     "theme": "pixel",
     "name": "像素艺术",
     "why": "与「跟唱填色 · 词随声亮」同机制，整片调子可以通用"
+   }
+  ]
+ },
+ "standing-wave": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
