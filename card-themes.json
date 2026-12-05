@@ -6711,6 +6711,22 @@
    }
   ]
  },
+ "compound-growth": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "coriolis-deflect": {
   "themes": [
    {
@@ -7024,6 +7040,38 @@
   ]
  },
  "dew-point-rh": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "discount-npv": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "diversification-risk": {
   "themes": [
    {
     "mode": "freeform",

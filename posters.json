@@ -895,5 +895,8 @@
  "queue-littles-law": 4.8,
  "parallax-distance": 4.6,
  "blackbody-spectrum": 4.4,
- "kepler-third-law": 4.6
+ "kepler-third-law": 4.6,
+ "compound-growth": 4.6,
+ "discount-npv": 4.6,
+ "diversification-risk": 4.6
 }

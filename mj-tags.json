@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 178
+   "count": 181
   },
   {
    "key": "ui-mockup",
@@ -1492,6 +1492,9 @@
   "codec-rle-strip": [
    "data-viz"
   ],
+  "compound-growth": [
+   "data-viz"
+  ],
   "coriolis-deflect": [
    "data-viz"
   ],
@@ -1556,6 +1559,12 @@
    "data-viz"
   ],
   "dew-point-rh": [
+   "data-viz"
+  ],
+  "discount-npv": [
+   "data-viz"
+  ],
+  "diversification-risk": [
    "data-viz"
   ],
   "doppler-shift": [
