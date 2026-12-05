@@ -6457,6 +6457,22 @@
    }
   ]
  },
+ "arch-thrust": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "audio-beat-grid": {
   "themes": [
    {
@@ -6500,6 +6516,22 @@
     "theme": "nutrition",
     "name": "营养图鉴",
     "why": "同调：信息图表·健康医疗"
+   }
+  ]
+ },
+ "beam-moment": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
    }
   ]
  },
@@ -8734,6 +8766,22 @@
   ]
  },
  "timeline-travel": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "truss-paths": {
   "themes": [
    {
     "mode": "freeform",

@@ -880,5 +880,8 @@
  "river-terraces": 4.85,
  "calendar-convert": 4.8,
  "unit-slide": 4.8,
- "scale-zoom": 4.85
+ "scale-zoom": 4.85,
+ "beam-moment": 4.75,
+ "truss-paths": 4.95,
+ "arch-thrust": 4.85
 }
