@@ -9,12 +9,12 @@
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 48
+   "count": 49
   },
   {
    "key": "physics",
    "zh": "物理仿真",
-   "count": 25
+   "count": 26
   },
   {
    "key": "neon-cyber",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 230
+   "count": 231
   },
   {
    "key": "ui-mockup",
@@ -1681,6 +1681,9 @@
   "heat-conduction": [
    "data-viz"
   ],
+  "hydrogen-levels": [
+   "data-viz"
+  ],
   "kepler-third-law": [
    "data-viz"
   ],
@@ -1772,6 +1775,9 @@
   "phase-diagram": [
    "shader"
   ],
+  "photoelectric-effect": [
+   "shader"
+  ],
   "phylogeny-tree": [
    "data-viz"
   ],
@@ -1795,6 +1801,9 @@
   ],
   "pythagorean-comma": [
    "data-viz"
+  ],
+  "quantum-tunneling": [
+   "physics"
   ],
   "queue-littles-law": [
    "data-viz"
