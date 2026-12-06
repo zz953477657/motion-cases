@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 224
+   "count": 227
   },
   {
    "key": "ui-mockup",
@@ -1609,6 +1609,9 @@
   "ecg-pqrst": [
    "data-viz"
   ],
+  "euler-buckling": [
+   "data-viz"
+  ],
   "fatigue-sn": [
    "data-viz"
   ],
@@ -1706,6 +1709,9 @@
    "data-viz"
   ],
   "map-route-arcs": [
+   "data-viz"
+  ],
+  "mohr-circle": [
    "data-viz"
   ],
   "morphogen-bands": [
@@ -2058,6 +2064,9 @@
    "data-viz"
   ],
   "titration-curve": [
+   "data-viz"
+  ],
+  "torsion-shaft": [
    "data-viz"
   ],
   "total-internal-reflection": [
