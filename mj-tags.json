@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 198
+   "count": 201
   },
   {
    "key": "ui-mockup",
@@ -1477,6 +1477,9 @@
   "blackbody-spectrum": [
    "data-viz"
   ],
+  "boundary-layer": [
+   "data-viz"
+  ],
   "brake-reticle-lock": [
    "data-viz"
   ],
@@ -1634,6 +1637,9 @@
    "data-viz"
   ],
   "hash-merkle-proof": [
+   "data-viz"
+  ],
+  "heat-conduction": [
    "data-viz"
   ],
   "kepler-third-law": [
@@ -2045,6 +2051,9 @@
   ],
   "vb2-shangwu": [
    "swiss-grid"
+  ],
+  "venturi-bernoulli": [
+   "data-viz"
   ],
   "vk-infographic": [
    "data-viz"

@@ -916,5 +916,8 @@
  "oxygen-dissociation": 4.8,
  "phase-diagram": 4.8,
  "fatigue-sn": 4.8,
- "cct-curve": 4.8
+ "cct-curve": 4.8,
+ "venturi-bernoulli": 4.8,
+ "boundary-layer": 4.8,
+ "heat-conduction": 4.8
 }
