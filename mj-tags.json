@@ -9,7 +9,7 @@
   {
    "key": "shader",
    "zh": "着色器材质",
-   "count": 47
+   "count": 48
   },
   {
    "key": "physics",
@@ -94,12 +94,12 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 216
+   "count": 218
   },
   {
    "key": "ui-mockup",
    "zh": "界面模拟",
-   "count": 72
+   "count": 73
   },
   {
    "key": "glitch",
@@ -1435,6 +1435,9 @@
   "weather-snow": [
    "cinematic"
   ],
+  "airy-resolution": [
+   "data-viz"
+  ],
   "algo-insertion-sort": [
    "data-viz"
   ],
@@ -1934,6 +1937,9 @@
   "simpson-paradox": [
    "data-viz"
   ],
+  "soap-film-interference": [
+   "data-viz"
+  ],
   "spectrogram-print": [
    "data-viz"
   ],
@@ -2035,6 +2041,10 @@
   ],
   "titration-curve": [
    "data-viz"
+  ],
+  "total-internal-reflection": [
+   "shader",
+   "ui-mockup"
   ],
   "tragedy-commons": [
    "data-viz"
