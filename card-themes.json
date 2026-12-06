@@ -7295,6 +7295,22 @@
    }
   ]
  },
+ "dose-response-curve": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "drug-half-life": {
   "themes": [
    {
@@ -9773,6 +9789,22 @@
    }
   ]
  },
+ "therapeutic-index": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
  "timeline-travel": {
   "themes": [
    {
@@ -9870,6 +9902,22 @@
   ]
  },
  "truss-paths": {
+  "themes": [
+   {
+    "mode": "freeform",
+    "theme": "deep-serene",
+    "name": "沉静雅致",
+    "why": "按这一类的内容气质挑的调子"
+   },
+   {
+    "mode": "canvas",
+    "theme": "swiss",
+    "name": "瑞士网格",
+    "why": "按这一类的内容气质挑的调子"
+   }
+  ]
+ },
+ "two-compartment-pk": {
   "themes": [
    {
     "mode": "freeform",

@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 231
+   "count": 234
   },
   {
    "key": "ui-mockup",
@@ -1606,6 +1606,9 @@
   "doppler-shift": [
    "data-viz"
   ],
+  "dose-response-curve": [
+   "data-viz"
+  ],
   "drug-half-life": [
    "data-viz"
   ],
@@ -2075,6 +2078,9 @@
   "tape-scroll-fixed-pointer": [
    "data-viz"
   ],
+  "therapeutic-index": [
+   "data-viz"
+  ],
   "timeline-travel": [
    "data-viz"
   ],
@@ -2095,6 +2101,9 @@
    "data-viz"
   ],
   "truss-paths": [
+   "data-viz"
+  ],
+  "two-compartment-pk": [
    "data-viz"
   ],
   "unit-dot-swarm-regroup": [
