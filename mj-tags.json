@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 234
+   "count": 237
   },
   {
    "key": "ui-mockup",
@@ -1627,6 +1627,9 @@
   "fault-offset": [
    "ui-mockup"
   ],
+  "fermentation-profile": [
+   "data-viz"
+  ],
   "fisher-real-rate": [
    "data-viz"
   ],
@@ -1705,6 +1708,9 @@
   "lotka-volterra": [
    "data-viz"
   ],
+  "maillard-browning": [
+   "data-viz"
+  ],
   "map-choropleth-step": [
    "data-viz"
   ],
@@ -1721,6 +1727,9 @@
    "data-viz"
   ],
   "map-route-arcs": [
+   "data-viz"
+  ],
+  "microbial-growth": [
    "data-viz"
   ],
   "mohr-circle": [
