@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 227
+   "count": 230
   },
   {
    "key": "ui-mockup",
@@ -1501,6 +1501,9 @@
   "cct-curve": [
    "data-viz"
   ],
+  "cents-ladder": [
+   "data-viz"
+  ],
   "changelog-scroll-brake": [
    "data-viz"
   ],
@@ -1607,6 +1610,9 @@
    "data-viz"
   ],
   "ecg-pqrst": [
+   "data-viz"
+  ],
+  "equal-temperament": [
    "data-viz"
   ],
   "euler-buckling": [
@@ -1785,6 +1791,9 @@
    "data-viz"
   ],
   "prisoners-dilemma": [
+   "data-viz"
+  ],
+  "pythagorean-comma": [
    "data-viz"
   ],
   "queue-littles-law": [
