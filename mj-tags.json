@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 207
+   "count": 210
   },
   {
    "key": "ui-mockup",
@@ -1618,6 +1618,9 @@
   "flow-topology-heal": [
    "data-viz"
   ],
+  "front-passage": [
+   "data-viz"
+  ],
   "geom-convex-hull": [
    "data-viz"
   ],
@@ -1628,6 +1631,9 @@
    "data-viz"
   ],
   "geostrophic-balance": [
+   "data-viz"
+  ],
+  "geostrophic-wind": [
    "data-viz"
   ],
   "glyph-evolution": [
@@ -1911,6 +1917,9 @@
    "data-viz"
   ],
   "spectrogram-print": [
+   "data-viz"
+  ],
+  "spring-neap-tide": [
    "data-viz"
   ],
   "standing-wave": [
