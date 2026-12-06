@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 210
+   "count": 213
   },
   {
    "key": "ui-mockup",
@@ -1474,6 +1474,9 @@
   "before-after-slider-scrub": [
    "data-viz"
   ],
+  "ber-waterfall": [
+   "data-viz"
+  ],
   "birefringence-bands": [
    "data-viz"
   ],
@@ -1637,6 +1640,9 @@
    "data-viz"
   ],
   "glyph-evolution": [
+   "data-viz"
+  ],
+  "hamming-74": [
    "data-viz"
   ],
   "harmonic-synthesis": [
@@ -1896,6 +1902,9 @@
    "data-viz"
   ],
   "scale-zoom": [
+   "data-viz"
+  ],
+  "shannon-capacity": [
    "data-viz"
   ],
   "sidereal-day": [
