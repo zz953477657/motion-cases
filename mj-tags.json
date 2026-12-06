@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 204
+   "count": 207
   },
   {
    "key": "ui-mockup",
@@ -1519,6 +1519,9 @@
   "coriolis-deflect": [
    "data-viz"
   ],
+  "cournot-duopoly": [
+   "data-viz"
+  ],
   "data-boxplot-iqr": [
    "data-viz"
   ],
@@ -1737,6 +1740,9 @@
    "data-viz"
   ],
   "plotter-section-profile": [
+   "data-viz"
+  ],
+  "prisoners-dilemma": [
    "data-viz"
   ],
   "queue-littles-law": [
@@ -2001,6 +2007,9 @@
    "data-viz"
   ],
   "titration-curve": [
+   "data-viz"
+  ],
+  "tragedy-commons": [
    "data-viz"
   ],
   "truss-paths": [
