@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 221
+   "count": 224
   },
   {
    "key": "ui-mockup",
@@ -1615,6 +1615,9 @@
   "fault-offset": [
    "ui-mockup"
   ],
+  "fisher-real-rate": [
+   "data-viz"
+  ],
   "flow-cache-hit-path": [
    "data-viz"
   ],
@@ -1721,6 +1724,9 @@
    "data-viz"
   ],
   "ode-verlet-orbit": [
+   "data-viz"
+  ],
+  "option-payoff": [
    "data-viz"
   ],
   "orbit-precession": [
@@ -2034,6 +2040,9 @@
    "data-viz"
   ],
   "strata-section": [
+   "data-viz"
+  ],
+  "supply-demand-equilibrium": [
    "data-viz"
   ],
   "syntax-tree": [
