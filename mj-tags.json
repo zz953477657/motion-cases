@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 218
+   "count": 221
   },
   {
    "key": "ui-mockup",
@@ -1480,6 +1480,9 @@
   "ber-waterfall": [
    "data-viz"
   ],
+  "bifurcation-diagram": [
+   "data-viz"
+  ],
   "birefringence-bands": [
    "data-viz"
   ],
@@ -1766,6 +1769,9 @@
   "plotter-section-profile": [
    "data-viz"
   ],
+  "prime-counting": [
+   "data-viz"
+  ],
   "prisoners-dilemma": [
    "data-viz"
   ],
@@ -1788,6 +1794,9 @@
    "data-viz"
   ],
   "rhythm-swing-groove": [
+   "data-viz"
+  ],
+  "riemann-sum": [
    "data-viz"
   ],
   "river-terraces": [
