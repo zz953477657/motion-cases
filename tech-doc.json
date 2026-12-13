@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-13",
  "stacks": [
   {
    "key": "three",
    "zh": "Three.js",
-   "count": 104,
+   "count": 106,
    "good": [
     "真三维空间、相机与透视",
     "金属 / 玻璃 / 透射这类材质",
@@ -18,6 +18,23 @@
    ],
    "code": "// Remotion 里跑 three.js：每帧按下标显式渲染，不用 rAF\nconst ref = useRef<HTMLCanvasElement>(null);\nuseLayoutEffect(() => {\n  const renderer = new THREE.WebGLRenderer({ canvas: ref.current!, antialias: true });\n  renderer.setPixelRatio(1);\n  renderer.setSize(width, height, false);\n  const scene = new THREE.Scene();\n  const camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);\n  camera.position.set(0, 0.6, 5);\n  scene.add(new THREE.Mesh(new THREE.TorusKnotGeometry(1, 0.32, 200, 24),\n    new THREE.MeshStandardMaterial({ metalness: 1, roughness: 0.12 })));\n  scene.add(new THREE.HemisphereLight(0xbcd4f2, 0x2a2a30, 1.6));\n  return () => renderer.dispose();\n}, []);\nuseLayoutEffect(() => {\n  const t = frame / Math.max(1, durationInFrames - 1);\n  mesh.rotation.y = t * Math.PI * 2;\n  renderer.render(scene, camera);   // ← 关键：显式渲染\n}, [frame]);",
    "reps": [
+    {
+     "id": "story-weightless-clockmaker",
+     "name": "奇幻长片 · 失重钟表匠：当一秒钟变成会碎的玻璃",
+     "secs": 20.0,
+     "stack": "Three.js",
+     "facts": [
+      "后处理链 RenderPass + UnrealBloomPass + OutputPass",
+      "320 个点/粒子",
+      "320 粒粒子",
+      "金属度 0.92"
+     ],
+     "methods": [
+      "bloom",
+      "pmrem",
+      "points"
+     ]
+    },
     {
      "id": "three-composite-scene",
      "name": "综合场景 · 材质叠光",
@@ -35,33 +52,19 @@
      ]
     },
     {
-     "id": "three-grass-field",
-     "name": "实例化草场 · 万株",
-     "secs": 5.0,
+     "id": "story-lighthouse-paperboat",
+     "name": "奇幻长片 · 一座会做梦的灯塔，把失眠的星星折成纸船",
+     "secs": 20.0,
      "stack": "Three.js",
      "facts": [
-      "110×110 = 12100 个单元",
-      "程序化贴图 运行时（不加载图片）",
+      "1200 个点/粒子",
       "2 盏光源",
-      "粗糙度 0.78"
+      "粗糙度 0.25"
      ],
      "methods": [
-      "instance"
-     ]
-    },
-    {
-     "id": "three-lens-distortion",
-     "name": "镜头畸变 · 枕形与桶形",
-     "secs": 5.0,
-     "stack": "Three.js",
-     "facts": [
-      "后处理链 RenderPass + ShaderPass",
-      "程序化贴图 运行时（不加载图片）",
-      "2 盏光源",
-      "金属度 0.2"
-     ],
-     "methods": [
-      "pmrem"
+      "water",
+      "sky",
+      "points"
      ]
     }
    ]
@@ -69,7 +72,7 @@
   {
    "key": "glsl",
    "zh": "自写 GLSL",
-   "count": 13,
+   "count": 12,
    "good": [
     "液体、烟雾、玻璃、金属这类连续介质",
     "光线步进做的隐式几何（球、融合、扭结）",
@@ -104,9 +107,9 @@
      "methods": []
     },
     {
-     "id": "rm-rush-type",
-     "name": "疾速报词 · 一秒一词",
-     "secs": 3.5,
+     "id": "mat-lava-flow",
+     "name": "熔岩流 · 结壳裂缝",
+     "secs": 5.0,
      "stack": "自写 GLSL",
      "facts": [],
      "methods": []
@@ -135,7 +138,7 @@
      "secs": 5.0,
      "stack": "p5.js 草图",
      "facts": [
-      "顶点网格 48×27 = 1296 个顶点"
+      "栅格 48×27 = 1296 格（逐格填色）"
      ],
      "methods": []
     },
@@ -324,7 +327,7 @@
   {
    "key": "canvas2d",
    "zh": "Canvas 2D",
-   "count": 142,
+   "count": 135,
    "good": [
     "逐帧绘制：点阵、地图、曲线、粒子",
     "像素化 / 抖色 / 网点这类需要操控单个像素的效果",
@@ -379,7 +382,7 @@
   {
    "key": "svg",
    "zh": "SVG + CSS 排版",
-   "count": 358,
+   "count": 465,
    "good": [
     "大段中文排版与字卡（换行、字距、描边都可控）",
     "图标、矢量图形、界面模拟",
@@ -421,12 +424,12 @@
      ]
     },
     {
-     "id": "rm2-sankey-flow",
-     "name": "桑基汇流 · 总量落定",
-     "secs": 5.0,
+     "id": "icon-field-colorize",
+     "name": "图标阵 · 逐格翻色",
+     "secs": 5.7,
      "stack": "SVG + CSS 排版",
      "facts": [
-      "136 个点/粒子"
+      "栅格 17×10 = 170 格（逐格填色）"
      ],
      "methods": [
       "spring",
@@ -438,7 +441,7 @@
   {
    "key": "dom",
    "zh": "React 排版",
-   "count": 100,
+   "count": 75,
    "good": [
     "组件化排版与微交互（按钮、卡片、列表）",
     "需要按数据变化的文案与结构",

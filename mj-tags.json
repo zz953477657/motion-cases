@@ -24,7 +24,7 @@
   {
    "key": "cinematic",
    "zh": "电影镜头",
-   "count": 33
+   "count": 50
   },
   {
    "key": "impact",
@@ -74,7 +74,7 @@
   {
    "key": "minimal-vector",
    "zh": "极简矢量",
-   "count": 9
+   "count": 127
   },
   {
    "key": "swiss-grid",
@@ -94,7 +94,7 @@
   {
    "key": "data-viz",
    "zh": "数据图表",
-   "count": 237
+   "count": 102
   },
   {
    "key": "ui-mockup",
@@ -149,6 +149,85 @@
   "ui-mockup"
  ],
  "cards": {
+  "story-astar-vs-bfs": [
+   "cinematic"
+  ],
+  "story-bloom-filter": [
+   "cinematic"
+  ],
+  "story-camera-eye-zoom": [
+   "cinematic"
+  ],
+  "story-consistent-hash": [
+   "cinematic"
+  ],
+  "story-convex-hull": [
+   "data-viz"
+  ],
+  "story-dijkstra-detour": [
+   "cinematic"
+  ],
+  "story-echo-of-a-beat": [
+   "cinematic"
+  ],
+  "story-euler-vs-rk4": [
+   "physics"
+  ],
+  "story-huffman-coding": [
+   "cinematic"
+  ],
+  "story-lighthouse-paperboat": [
+   "3d-render"
+  ],
+  "story-map-projection-lie": [
+   "data-viz"
+  ],
+  "story-maze-and-beacon": [
+   "cinematic"
+  ],
+  "story-median-vs-mean": [
+   "cinematic"
+  ],
+  "story-memory-of-light": [
+   "cinematic"
+  ],
+  "story-mercator-distortion": [
+   "data-viz"
+  ],
+  "story-merkle-proof": [
+   "cinematic"
+  ],
+  "story-orbit-and-epidemic": [
+   "cinematic"
+  ],
+  "story-pipeline-orchestra": [
+   "cinematic"
+  ],
+  "story-pixel-odyssey": [
+   "cinematic"
+  ],
+  "story-reversible-time": [
+   "physics"
+  ],
+  "story-rle-compression": [
+   "cinematic"
+  ],
+  "story-token-bucket": [
+   "cinematic"
+  ],
+  "story-trust-by-hash": [
+   "cinematic"
+  ],
+  "story-typography-gravity": [
+   "cinematic"
+  ],
+  "story-undersea-packet": [
+   "cinematic"
+  ],
+  "story-weightless-clockmaker": [
+   "shader",
+   "3d-render"
+  ],
   "brand-ink-open": [
    "ink"
   ],
@@ -1006,9 +1085,6 @@
   "mat-weathering": [
    "shader"
   ],
-  "math-construction": [
-   "cinematic"
-  ],
   "mech-cam": [
    "cinematic"
   ],
@@ -1016,9 +1092,6 @@
    "cinematic"
   ],
   "mech-ratchet": [
-   "cinematic"
-  ],
-  "mitosis-steps": [
    "cinematic"
   ],
   "p5-drawing-machine": [
@@ -1065,13 +1138,6 @@
   ],
   "rough-pencil-sketch": [
    "hand-drawn"
-  ],
-  "story-lighthouse-paperboat": [
-   "3d-render"
-  ],
-  "story-weightless-clockmaker": [
-   "shader",
-   "3d-render"
   ],
   "swarm-boids": [
    "cinematic"
@@ -1435,24 +1501,6 @@
   "weather-snow": [
    "cinematic"
   ],
-  "airy-resolution": [
-   "data-viz"
-  ],
-  "algo-insertion-sort": [
-   "data-viz"
-  ],
-  "algo-recursion-tree": [
-   "data-viz"
-  ],
-  "am-sidebands": [
-   "data-viz"
-  ],
-  "arch-thrust": [
-   "data-viz"
-  ],
-  "arrhenius": [
-   "data-viz"
-  ],
   "audio-beat-grid": [
    "data-viz"
   ],
@@ -1465,73 +1513,13 @@
   "axis-rescale-shock": [
    "data-viz"
   ],
-  "bayes-base-rate": [
-   "data-viz"
-  ],
-  "beam-moment": [
-   "data-viz"
-  ],
-  "beat-frequency": [
-   "data-viz"
-  ],
   "before-after-slider-scrub": [
-   "data-viz"
-  ],
-  "ber-waterfall": [
-   "data-viz"
-  ],
-  "bifurcation-diagram": [
-   "data-viz"
-  ],
-  "birefringence-bands": [
-   "data-viz"
-  ],
-  "blackbody-spectrum": [
-   "data-viz"
-  ],
-  "boundary-layer": [
    "data-viz"
   ],
   "brake-reticle-lock": [
    "data-viz"
   ],
-  "calendar-convert": [
-   "data-viz"
-  ],
-  "cct-curve": [
-   "data-viz"
-  ],
-  "cents-ladder": [
-   "data-viz"
-  ],
   "changelog-scroll-brake": [
-   "data-viz"
-  ],
-  "cloud-base": [
-   "data-viz"
-  ],
-  "clt-means": [
-   "data-viz"
-  ],
-  "codec-delta-quant": [
-   "data-viz"
-  ],
-  "codec-huffman-tree": [
-   "data-viz"
-  ],
-  "codec-rle-strip": [
-   "data-viz"
-  ],
-  "compound-growth": [
-   "data-viz"
-  ],
-  "consonant-shift": [
-   "data-viz"
-  ],
-  "coriolis-deflect": [
-   "data-viz"
-  ],
-  "cournot-duopoly": [
    "data-viz"
   ],
   "data-boxplot-iqr": [
@@ -1594,123 +1582,6 @@
   "dataart-treemap-reflow": [
    "data-viz"
   ],
-  "dew-point-rh": [
-   "data-viz"
-  ],
-  "discount-npv": [
-   "data-viz"
-  ],
-  "diversification-risk": [
-   "data-viz"
-  ],
-  "doppler-shift": [
-   "data-viz"
-  ],
-  "dose-response-curve": [
-   "data-viz"
-  ],
-  "drug-half-life": [
-   "data-viz"
-  ],
-  "ecg-pqrst": [
-   "data-viz"
-  ],
-  "equal-temperament": [
-   "data-viz"
-  ],
-  "euler-buckling": [
-   "data-viz"
-  ],
-  "fatigue-sn": [
-   "data-viz"
-  ],
-  "fault-offset": [
-   "ui-mockup"
-  ],
-  "fermentation-profile": [
-   "data-viz"
-  ],
-  "fisher-real-rate": [
-   "data-viz"
-  ],
-  "flow-cache-hit-path": [
-   "data-viz"
-  ],
-  "flow-packet-travel": [
-   "data-viz"
-  ],
-  "flow-queue-buffer": [
-   "data-viz"
-  ],
-  "flow-topology-heal": [
-   "data-viz"
-  ],
-  "front-passage": [
-   "data-viz"
-  ],
-  "genetic-drift": [
-   "data-viz"
-  ],
-  "geom-convex-hull": [
-   "data-viz"
-  ],
-  "geom-de-casteljau": [
-   "data-viz"
-  ],
-  "geom-line-clip": [
-   "data-viz"
-  ],
-  "geostrophic-balance": [
-   "data-viz"
-  ],
-  "geostrophic-wind": [
-   "data-viz"
-  ],
-  "glyph-evolution": [
-   "data-viz"
-  ],
-  "hamming-74": [
-   "data-viz"
-  ],
-  "harmonic-synthesis": [
-   "data-viz"
-  ],
-  "hash-bloom-filter": [
-   "data-viz"
-  ],
-  "hash-consistent-ring": [
-   "data-viz"
-  ],
-  "hash-merkle-proof": [
-   "data-viz"
-  ],
-  "heat-conduction": [
-   "data-viz"
-  ],
-  "hydrogen-levels": [
-   "data-viz"
-  ],
-  "kepler-third-law": [
-   "data-viz"
-  ],
-  "lattice-diffraction": [
-   "data-viz"
-  ],
-  "le-chatelier": [
-   "data-viz"
-  ],
-  "leap-year-rule": [
-   "data-viz"
-  ],
-  "logistic-growth": [
-   "data-viz"
-  ],
-  "lotka-volterra": [
-   "data-viz"
-  ],
-  "maillard-browning": [
-   "data-viz"
-  ],
   "map-choropleth-step": [
    "data-viz"
   ],
@@ -1729,40 +1600,10 @@
   "map-route-arcs": [
    "data-viz"
   ],
-  "microbial-growth": [
-   "data-viz"
-  ],
-  "mohr-circle": [
-   "data-viz"
-  ],
-  "morphogen-bands": [
-   "data-viz"
-  ],
-  "natural-selection-shift": [
-   "data-viz"
-  ],
   "needle-sweep-selftest": [
    "data-viz"
   ],
-  "ode-euler-rk4": [
-   "data-viz"
-  ],
-  "ode-sir-epidemic": [
-   "data-viz"
-  ],
-  "ode-verlet-orbit": [
-   "data-viz"
-  ],
-  "option-payoff": [
-   "data-viz"
-  ],
-  "orbit-precession": [
-   "data-viz"
-  ],
   "oscilloscope-stream": [
-   "data-viz"
-  ],
-  "oxygen-dissociation": [
    "data-viz"
   ],
   "p5-contour-lines": [
@@ -1771,27 +1612,6 @@
   "p5-pixel-mosaic": [
    "paper",
    "procedural"
-  ],
-  "parallax-distance": [
-   "data-viz"
-  ],
-  "pathfind-astar-grid": [
-   "data-viz"
-  ],
-  "pathfind-dijkstra-cost": [
-   "data-viz"
-  ],
-  "pathfind-quadtree-split": [
-   "data-viz"
-  ],
-  "phase-diagram": [
-   "shader"
-  ],
-  "photoelectric-effect": [
-   "shader"
-  ],
-  "phylogeny-tree": [
-   "data-viz"
   ],
   "plotter-contour-scan": [
    "data-viz"
@@ -1805,43 +1625,10 @@
   "plotter-section-profile": [
    "data-viz"
   ],
-  "prime-counting": [
-   "data-viz"
-  ],
-  "prisoners-dilemma": [
-   "data-viz"
-  ],
-  "pythagorean-comma": [
-   "data-viz"
-  ],
-  "quantum-tunneling": [
-   "physics"
-  ],
-  "queue-littles-law": [
-   "data-viz"
-  ],
   "rc-abacus-count": [
    "data-viz"
   ],
-  "rc-filter-bode": [
-   "data-viz"
-  ],
   "rc-galton-stack": [
-   "data-viz"
-  ],
-  "rhythm-beat-quantize": [
-   "data-viz"
-  ],
-  "rhythm-poly-lcm": [
-   "data-viz"
-  ],
-  "rhythm-swing-groove": [
-   "data-viz"
-  ],
-  "riemann-sum": [
-   "data-viz"
-  ],
-  "river-terraces": [
    "data-viz"
   ],
   "rm-animated-bar-chart": [
@@ -1958,167 +1745,13 @@
   "rm2-waterfall-chart": [
    "data-viz"
   ],
-  "route-convergence": [
-   "data-viz"
-  ],
-  "sampling-alias": [
-   "data-viz"
-  ],
-  "scale-zoom": [
-   "data-viz"
-  ],
-  "shannon-capacity": [
-   "data-viz"
-  ],
-  "sidereal-day": [
-   "data-viz"
-  ],
-  "signal-ema-lag": [
-   "data-viz"
-  ],
-  "signal-greenwave": [
-   "data-viz"
-  ],
-  "signal-median-spike": [
-   "data-viz"
-  ],
-  "signal-moving-avg": [
-   "data-viz"
-  ],
-  "simpson-paradox": [
-   "data-viz"
-  ],
-  "soap-film-interference": [
-   "data-viz"
-  ],
-  "spectrogram-print": [
-   "data-viz"
-  ],
-  "spring-neap-tide": [
-   "data-viz"
-  ],
-  "standing-wave": [
-   "data-viz"
-  ],
-  "star-magnitude": [
-   "data-viz"
-  ],
-  "story-astar-vs-bfs": [
-   "data-viz"
-  ],
-  "story-bloom-filter": [
-   "data-viz"
-  ],
-  "story-camera-eye-zoom": [
-   "data-viz"
-  ],
-  "story-consistent-hash": [
-   "data-viz"
-  ],
-  "story-convex-hull": [
-   "data-viz"
-  ],
-  "story-dijkstra-detour": [
-   "data-viz"
-  ],
-  "story-echo-of-a-beat": [
-   "data-viz"
-  ],
-  "story-euler-vs-rk4": [
-   "physics"
-  ],
-  "story-huffman-coding": [
-   "data-viz"
-  ],
-  "story-map-projection-lie": [
-   "data-viz"
-  ],
-  "story-maze-and-beacon": [
-   "data-viz"
-  ],
-  "story-median-vs-mean": [
-   "data-viz"
-  ],
-  "story-memory-of-light": [
-   "data-viz"
-  ],
-  "story-mercator-distortion": [
-   "data-viz"
-  ],
-  "story-merkle-proof": [
-   "data-viz"
-  ],
-  "story-orbit-and-epidemic": [
-   "data-viz"
-  ],
-  "story-pipeline-orchestra": [
-   "data-viz"
-  ],
-  "story-pixel-odyssey": [
-   "data-viz"
-  ],
-  "story-reversible-time": [
-   "physics"
-  ],
-  "story-rle-compression": [
-   "data-viz"
-  ],
-  "story-token-bucket": [
-   "data-viz"
-  ],
-  "story-trust-by-hash": [
-   "data-viz"
-  ],
-  "story-typography-gravity": [
-   "data-viz"
-  ],
-  "story-undersea-packet": [
-   "data-viz"
-  ],
-  "strata-section": [
-   "data-viz"
-  ],
-  "supply-demand-equilibrium": [
-   "data-viz"
-  ],
-  "syntax-tree": [
-   "data-viz"
-  ],
   "tape-scroll-fixed-pointer": [
-   "data-viz"
-  ],
-  "therapeutic-index": [
    "data-viz"
   ],
   "timeline-travel": [
    "data-viz"
   ],
-  "timezone-date-line": [
-   "data-viz"
-  ],
-  "titration-curve": [
-   "data-viz"
-  ],
-  "torsion-shaft": [
-   "data-viz"
-  ],
-  "total-internal-reflection": [
-   "shader",
-   "ui-mockup"
-  ],
-  "tragedy-commons": [
-   "data-viz"
-  ],
-  "truss-paths": [
-   "data-viz"
-  ],
-  "two-compartment-pk": [
-   "data-viz"
-  ],
   "unit-dot-swarm-regroup": [
-   "data-viz"
-  ],
-  "unit-slide": [
    "data-viz"
   ],
   "vb-cascade": [
@@ -2170,17 +1803,384 @@
   "vb2-shangwu": [
    "swiss-grid"
   ],
-  "venturi-bernoulli": [
-   "data-viz"
-  ],
   "vk-infographic": [
    "data-viz"
   ],
   "vk-iso": [
    "minimal-vector"
   ],
-  "vu-needles": [
+  "airy-resolution": [
+   "minimal-vector"
+  ],
+  "algo-insertion-sort": [
+   "minimal-vector"
+  ],
+  "algo-recursion-tree": [
+   "minimal-vector"
+  ],
+  "am-sidebands": [
+   "minimal-vector"
+  ],
+  "arch-thrust": [
+   "minimal-vector"
+  ],
+  "arrhenius": [
+   "minimal-vector"
+  ],
+  "bayes-base-rate": [
+   "minimal-vector"
+  ],
+  "beam-moment": [
+   "minimal-vector"
+  ],
+  "beat-frequency": [
+   "minimal-vector"
+  ],
+  "ber-waterfall": [
+   "minimal-vector"
+  ],
+  "bifurcation-diagram": [
+   "minimal-vector"
+  ],
+  "birefringence-bands": [
+   "minimal-vector"
+  ],
+  "blackbody-spectrum": [
+   "minimal-vector"
+  ],
+  "boundary-layer": [
+   "minimal-vector"
+  ],
+  "calendar-convert": [
+   "minimal-vector"
+  ],
+  "cct-curve": [
+   "minimal-vector"
+  ],
+  "cents-ladder": [
+   "minimal-vector"
+  ],
+  "cloud-base": [
+   "minimal-vector"
+  ],
+  "clt-means": [
+   "minimal-vector"
+  ],
+  "codec-delta-quant": [
+   "minimal-vector"
+  ],
+  "codec-huffman-tree": [
+   "minimal-vector"
+  ],
+  "codec-rle-strip": [
+   "minimal-vector"
+  ],
+  "compound-growth": [
+   "minimal-vector"
+  ],
+  "consonant-shift": [
+   "minimal-vector"
+  ],
+  "coriolis-deflect": [
+   "minimal-vector"
+  ],
+  "cournot-duopoly": [
+   "minimal-vector"
+  ],
+  "dew-point-rh": [
+   "minimal-vector"
+  ],
+  "discount-npv": [
+   "minimal-vector"
+  ],
+  "diversification-risk": [
+   "minimal-vector"
+  ],
+  "doppler-shift": [
+   "minimal-vector"
+  ],
+  "dose-response-curve": [
+   "minimal-vector"
+  ],
+  "drug-half-life": [
+   "minimal-vector"
+  ],
+  "ecg-pqrst": [
+   "minimal-vector"
+  ],
+  "equal-temperament": [
+   "minimal-vector"
+  ],
+  "euler-buckling": [
+   "minimal-vector"
+  ],
+  "fatigue-sn": [
+   "minimal-vector"
+  ],
+  "fault-offset": [
+   "ui-mockup"
+  ],
+  "fermentation-profile": [
+   "minimal-vector"
+  ],
+  "fisher-real-rate": [
+   "minimal-vector"
+  ],
+  "flow-cache-hit-path": [
+   "minimal-vector"
+  ],
+  "flow-packet-travel": [
+   "minimal-vector"
+  ],
+  "flow-queue-buffer": [
+   "minimal-vector"
+  ],
+  "flow-topology-heal": [
+   "minimal-vector"
+  ],
+  "front-passage": [
+   "minimal-vector"
+  ],
+  "genetic-drift": [
+   "minimal-vector"
+  ],
+  "geom-convex-hull": [
    "data-viz"
+  ],
+  "geom-de-casteljau": [
+   "minimal-vector"
+  ],
+  "geom-line-clip": [
+   "minimal-vector"
+  ],
+  "geostrophic-balance": [
+   "minimal-vector"
+  ],
+  "geostrophic-wind": [
+   "minimal-vector"
+  ],
+  "glyph-evolution": [
+   "minimal-vector"
+  ],
+  "hamming-74": [
+   "minimal-vector"
+  ],
+  "harmonic-synthesis": [
+   "minimal-vector"
+  ],
+  "hash-bloom-filter": [
+   "minimal-vector"
+  ],
+  "hash-consistent-ring": [
+   "minimal-vector"
+  ],
+  "hash-merkle-proof": [
+   "minimal-vector"
+  ],
+  "heat-conduction": [
+   "minimal-vector"
+  ],
+  "hydrogen-levels": [
+   "minimal-vector"
+  ],
+  "kepler-third-law": [
+   "minimal-vector"
+  ],
+  "lattice-diffraction": [
+   "minimal-vector"
+  ],
+  "le-chatelier": [
+   "minimal-vector"
+  ],
+  "leap-year-rule": [
+   "minimal-vector"
+  ],
+  "logistic-growth": [
+   "minimal-vector"
+  ],
+  "lotka-volterra": [
+   "minimal-vector"
+  ],
+  "maillard-browning": [
+   "minimal-vector"
+  ],
+  "math-construction": [
+   "minimal-vector"
+  ],
+  "microbial-growth": [
+   "minimal-vector"
+  ],
+  "mitosis-steps": [
+   "minimal-vector"
+  ],
+  "mohr-circle": [
+   "minimal-vector"
+  ],
+  "morphogen-bands": [
+   "minimal-vector"
+  ],
+  "natural-selection-shift": [
+   "minimal-vector"
+  ],
+  "ode-euler-rk4": [
+   "minimal-vector"
+  ],
+  "ode-sir-epidemic": [
+   "minimal-vector"
+  ],
+  "ode-verlet-orbit": [
+   "minimal-vector"
+  ],
+  "option-payoff": [
+   "minimal-vector"
+  ],
+  "orbit-precession": [
+   "minimal-vector"
+  ],
+  "oxygen-dissociation": [
+   "minimal-vector"
+  ],
+  "parallax-distance": [
+   "minimal-vector"
+  ],
+  "pathfind-astar-grid": [
+   "minimal-vector"
+  ],
+  "pathfind-dijkstra-cost": [
+   "minimal-vector"
+  ],
+  "pathfind-quadtree-split": [
+   "minimal-vector"
+  ],
+  "phase-diagram": [
+   "shader"
+  ],
+  "photoelectric-effect": [
+   "shader"
+  ],
+  "phylogeny-tree": [
+   "minimal-vector"
+  ],
+  "prime-counting": [
+   "minimal-vector"
+  ],
+  "prisoners-dilemma": [
+   "minimal-vector"
+  ],
+  "pythagorean-comma": [
+   "minimal-vector"
+  ],
+  "quantum-tunneling": [
+   "physics"
+  ],
+  "queue-littles-law": [
+   "minimal-vector"
+  ],
+  "rc-filter-bode": [
+   "minimal-vector"
+  ],
+  "rhythm-beat-quantize": [
+   "minimal-vector"
+  ],
+  "rhythm-poly-lcm": [
+   "minimal-vector"
+  ],
+  "rhythm-swing-groove": [
+   "minimal-vector"
+  ],
+  "riemann-sum": [
+   "minimal-vector"
+  ],
+  "river-terraces": [
+   "minimal-vector"
+  ],
+  "route-convergence": [
+   "minimal-vector"
+  ],
+  "sampling-alias": [
+   "minimal-vector"
+  ],
+  "scale-zoom": [
+   "minimal-vector"
+  ],
+  "shannon-capacity": [
+   "minimal-vector"
+  ],
+  "sidereal-day": [
+   "minimal-vector"
+  ],
+  "signal-ema-lag": [
+   "minimal-vector"
+  ],
+  "signal-greenwave": [
+   "minimal-vector"
+  ],
+  "signal-median-spike": [
+   "minimal-vector"
+  ],
+  "signal-moving-avg": [
+   "minimal-vector"
+  ],
+  "simpson-paradox": [
+   "minimal-vector"
+  ],
+  "soap-film-interference": [
+   "minimal-vector"
+  ],
+  "spectrogram-print": [
+   "minimal-vector"
+  ],
+  "spring-neap-tide": [
+   "minimal-vector"
+  ],
+  "standing-wave": [
+   "minimal-vector"
+  ],
+  "star-magnitude": [
+   "minimal-vector"
+  ],
+  "strata-section": [
+   "minimal-vector"
+  ],
+  "supply-demand-equilibrium": [
+   "minimal-vector"
+  ],
+  "syntax-tree": [
+   "minimal-vector"
+  ],
+  "therapeutic-index": [
+   "minimal-vector"
+  ],
+  "timezone-date-line": [
+   "minimal-vector"
+  ],
+  "titration-curve": [
+   "minimal-vector"
+  ],
+  "torsion-shaft": [
+   "minimal-vector"
+  ],
+  "total-internal-reflection": [
+   "shader",
+   "ui-mockup"
+  ],
+  "tragedy-commons": [
+   "minimal-vector"
+  ],
+  "truss-paths": [
+   "minimal-vector"
+  ],
+  "two-compartment-pk": [
+   "minimal-vector"
+  ],
+  "unit-slide": [
+   "minimal-vector"
+  ],
+  "venturi-bernoulli": [
+   "minimal-vector"
+  ],
+  "vu-needles": [
+   "minimal-vector"
   ],
   "anim-easing-compare": [
    "kinetic-type"
